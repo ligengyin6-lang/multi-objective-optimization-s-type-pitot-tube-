@@ -1,0 +1,19 @@
+{
+  "n_particles": 100,
+  "n_iterations": 200,
+  "actual_iterations": 99,
+  "early_stopped": true,
+  "max_archive_size": 1000,
+  "boundary_method": "scale",
+  "boundary_scale": 0.05,
+  "boundary_percentiles": null,
+  "clean_outliers": false,
+  "ME_allow_negative": true,
+  "ME_range": [
+    0.004654214365545639,
+    1.199567306945911
+  ],
+  "early_stop_patience": 30,
+  "early_stop_tol": 0.0001,
+  "note": "ME为测量残差，允许负值，未做非负约束"
+}

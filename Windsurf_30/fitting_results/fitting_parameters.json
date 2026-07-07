@@ -1,0 +1,32 @@
+{
+  "forward_fit": {
+    "model": "ME = a·exp(-b·PL) + c (robust)",
+    "r2": 0.9993168478952758,
+    "qualified": true,
+    "success": true,
+    "parameters": {
+      "a": 1.536450175289134,
+      "b": 0.0013336026133071218,
+      "c": -0.49407443447156557
+    }
+  },
+  "reverse_fit": {
+    "model": "PL = d·exp(-e·ME) + f (robust)",
+    "r2": 0.9969809061168904,
+    "qualified": true,
+    "success": true,
+    "parameters": {
+      "d": 1428.7246949330158,
+      "e": 0.8897639683750156,
+      "f": -565.498221633307
+    }
+  },
+  "data_info": {
+    "original_samples": 1000,
+    "clean_outliers_enabled": false,
+    "is_pareto_source": true,
+    "robust_fitting": true,
+    "data_smoothed": false,
+    "smooth_window": null
+  }
+}

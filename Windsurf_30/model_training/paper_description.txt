@@ -1,0 +1,45 @@
+
+MLP模型训练结果说明（改进版 - 取消样本量限制）
+==================
+
+最优模型结构: (10, 3) (即 4-10-3-2)
+总参数量: 91
+
+训练参数:
+  - 激活函数: ReLU
+  - 优化器: Adam
+  - 正则化系数 (alpha): 0.01
+  - 批量大小 (batch_size): 16
+  - 最大迭代次数: 3000
+  - 早停: 启用
+  - 验证集比例: 0.15
+
+性能指标:
+  训练集:
+    - R² (PL): 0.9904
+    - R² (ME): 0.9886
+    - RMSE (PL): 17.1957
+    - RMSE (ME): 0.0291
+  
+  测试集:
+    - R² (PL): 0.9871
+    - R² (ME): 0.9811
+    - RMSE (PL): 22.1187
+    - RMSE (ME): 0.0454
+
+模型筛选策略:
+  0. 单调性约束：测试R²随参数量增加单调非降，RMSE单调非增
+  1. 优先PL测试R²（贴合核心优化目标：PL最小化）
+  2. 其次收敛性（避免过拟合）
+  3. 最后ME测试R²（兼顾双目标预测精度）
+
+收敛状态: 模型已收敛
+
+输出文件说明:
+  - optimal_structure.json: 全局最优结构
+  - training_summary.json: 完整训练总结
+  - best_mlp_model.pkl: 最优模型
+  - model_comparison.csv: 原始全量对比表（成功训练的模型）
+  - model_comparison_filtered.csv: 单调性过滤后对比表
+  - figures/monotonicity_curve_*.png: 单调性曲线图（原始）
+  - figures/monotonicity_curve_*_with_excluded.png: 含末点标注的单调性曲线图

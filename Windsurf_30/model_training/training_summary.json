@@ -1,0 +1,141 @@
+{
+  "best_model": {
+    "structure": [
+      10,
+      3
+    ],
+    "structure_string": "4-10-3-2",
+    "converged": true,
+    "n_iterations": 889,
+    "final_loss": 0.01187971561892073,
+    "train_metrics": {
+      "R2_global": 0.9895025465602189,
+      "RMSE_global": 12.159231803813302,
+      "R2_PL": 0.9904401620640093,
+      "R2_ME": 0.9885649310564284,
+      "RMSE_PL": 17.195725821271644,
+      "RMSE_ME": 0.02914785380626645,
+      "MAE_PL": 13.543612671868349,
+      "MAE_ME": 0.023241256081459216
+    },
+    "test_metrics": {
+      "R2_global": 0.9840820675155246,
+      "RMSE_global": 15.64028629075471,
+      "R2_PL": 0.9871003075877256,
+      "R2_ME": 0.9810638274433238,
+      "RMSE_PL": 22.118658318425595,
+      "RMSE_ME": 0.04543903917930637,
+      "MAE_PL": 17.059347128432165,
+      "MAE_ME": 0.03347943487060154
+    }
+  },
+  "all_models_summary": [
+    {
+      "index": 0,
+      "structure": "(2, 2)",
+      "layer1": 2,
+      "layer2": 2,
+      "converged": true,
+      "n_iterations": 209,
+      "train_R2_PL": 0.5242348111232624,
+      "train_R2_ME": 0.5938273142078102,
+      "test_R2_PL": 0.5858967950814127,
+      "test_R2_ME": 0.5776271352721246,
+      "train_RMSE_PL": 121.30859645183452,
+      "train_RMSE_ME": 0.17371709022593104,
+      "test_RMSE_PL": 125.32086916138611,
+      "test_RMSE_ME": 0.2146006548715806,
+      "final_loss": 0.2248273067843743,
+      "total_params": 22
+    },
+    {
+      "index": 1,
+      "structure": "(2, 3)",
+      "layer1": 2,
+      "layer2": 3,
+      "converged": true,
+      "n_iterations": 1163,
+      "train_R2_PL": 0.9602750797948031,
+      "train_R2_ME": 0.9629540542752238,
+      "test_R2_PL": 0.9691127052564117,
+      "test_R2_ME": 0.9529319383343995,
+      "train_RMSE_PL": 35.05312678369793,
+      "train_RMSE_ME": 0.05246353281667967,
+      "test_RMSE_PL": 34.22622796101829,
+      "test_RMSE_ME": 0.07163845238833323,
+      "final_loss": 0.02420259746323644,
+      "total_params": 27
+    },
+    {
+      "index": 5,
+      "structure": "(4, 4)",
+      "layer1": 4,
+      "layer2": 4,
+      "converged": true,
+      "n_iterations": 1036,
+      "train_R2_PL": 0.9840671827083288,
+      "train_R2_ME": 0.9862333888716414,
+      "test_R2_PL": 0.9839505580282911,
+      "test_R2_ME": 0.9777288935590803,
+      "train_RMSE_PL": 22.199415245597034,
+      "train_RMSE_ME": 0.03198163860203156,
+      "test_RMSE_PL": 24.67169973473817,
+      "test_RMSE_ME": 0.049278097792918966,
+      "final_loss": 0.012596372370679917,
+      "total_params": 50
+    },
+    {
+      "index": 13,
+      "structure": "(10, 3)",
+      "layer1": 10,
+      "layer2": 3,
+      "converged": true,
+      "n_iterations": 889,
+      "train_R2_PL": 0.9904401620640093,
+      "train_R2_ME": 0.9885649310564284,
+      "test_R2_PL": 0.9871003075877256,
+      "test_R2_ME": 0.9810638274433238,
+      "train_RMSE_PL": 17.195725821271644,
+      "train_RMSE_ME": 0.02914785380626645,
+      "test_RMSE_PL": 22.118658318425595,
+      "test_RMSE_ME": 0.04543903917930637,
+      "final_loss": 0.01187971561892073,
+      "total_params": 91
+    }
+  ],
+  "training_config": {
+    "n_train_samples": 85,
+    "n_test_samples": 37,
+    "n_candidate_structures": 21,
+    "n_successful_trained": 21,
+    "adaptive_params": {
+      "batch_size": 16,
+      "validation_fraction": 0.15,
+      "alpha": 0.01,
+      "max_iter": 3000,
+      "n_iter_no_change": 30,
+      "learning_rate_init": 0.001,
+      "early_stopping": true
+    },
+    "fixed_params": {
+      "activation": "relu",
+      "solver": "adam",
+      "learning_rate": "adaptive",
+      "random_state": 42
+    },
+    "input_dim": 4,
+    "output_dim": 2
+  },
+  "selection_criteria": {
+    "strategy": "单调性过滤 + 三级筛选：PL测试R² → 收敛性 → ME测试R²",
+    "level0": "单调性约束（R²↑, RMSE↓）",
+    "level1": "PL测试R²最高的前3个",
+    "level2": "其中优先收敛的模型",
+    "level3": "最后选ME测试R²最高的"
+  },
+  "export_info": {
+    "optimal_structure_json": "optimal_structure.json",
+    "training_summary_json": "training_summary.json",
+    "model_pkl": "best_mlp_model.pkl"
+  }
+}

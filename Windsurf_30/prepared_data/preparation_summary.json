@@ -1,0 +1,23 @@
+{
+  "input_file": "data.txt",
+  "total_samples": 124,
+  "clean_samples": 124,
+  "removed_samples": 0,
+  "n_features": 4,
+  "n_targets": 2,
+  "feature_columns": [
+    "pitch",
+    "yaw",
+    "T",
+    "Re"
+  ],
+  "target_columns": [
+    "PL",
+    "ME"
+  ],
+  "stratified_bins": 9,
+  "output_dir": "prepared_data",
+  "small_strata_warning": false,
+  "missing_ratio": 0.0,
+  "infinite_ratio": 0.0
+}

@@ -1,0 +1,49 @@
+
+项目数据汇总Excel文件说明（最终优化版）
+================================
+生成时间: 2026-06-30 22:04:30
+工作表数量: 20
+
+工作表列表:
+  1. MLP模型对比
+  2. 训练_best_model
+  3. 训练_training_config
+  4. 训练_selection_criteria
+  5. 训练_all_models_top10
+  6. 验证_train_metrics
+  7. 验证_test_metrics
+  8. 验证_train_stratified
+  9. 验证_test_stratified
+  10. Pareto最优解
+  11. 推荐工况
+  12. 拟合_forward_fit_details
+  13. 拟合_reverse_fit_details
+  14. 拟合_fitting_data
+  15. 预处理_basic_stats
+  16. 预处理_exponential_analysis
+  17. 预处理_outlier_statistics
+  18. 预处理_standardization
+  19. 预处理_used_parameters
+  20. 最优结构
+
+数据来源:
+  - MLP模型对比、训练总结: ./model_training
+  - 验证指标、分层误差: ./validation_results
+  - Pareto解集、推荐工况: ./optimization_results
+  - PL-ME拟合: ./fitting_results
+  - 预处理统计: ./preprocessed_data
+
+使用说明:
+  该Excel文件包含项目全流程核心数据，涵盖模型结构、训练参数、
+  验证指标、Pareto前沿、拟合参数、预处理统计等，可直接用于论文制表、
+  数据校验和结果分析。
+
+增强内容（相比基础版）:
+  - 异常处理: 缺失文件时跳过而非中断
+  - 工作表名称自动清理非法字符
+  - Excel写入增加重试机制
+  - 训练总结展平超参数、筛选策略、最佳模型详情
+  - 验证指标提取分层误差
+  - 拟合参数包含完整a,b,c,d,e,f系数
+  - 预处理统计包含指数分析、异常统计、标准化参数
+  - 控制台输出数据收集状态汇总

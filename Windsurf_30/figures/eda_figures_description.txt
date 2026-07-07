@@ -1,0 +1,19 @@
+EDA可视化图表说明（优化版）
+===================================
+生成时间: 2026-06-30 22:04:46
+输出格式: PNG
+
+图表列表:
+  - eda_data_distribution.png
+  - eda_correlation_heatmap.png
+  - eda_pareto_frontier.png
+  - eda_scatter_matrix.png
+  - eda_boxplots.png
+
+优化说明:
+  - 统一配色方案，符合论文要求
+  - 增加数据有效性检查（无穷值、缺失值）
+  - Pareto 前沿增加指数拟合曲线（可选）
+  - 散点矩阵图对角改为直方图
+  - 箱线图 x 轴标签旋转优化
+  - 增加异常处理，单图失败不影响整体

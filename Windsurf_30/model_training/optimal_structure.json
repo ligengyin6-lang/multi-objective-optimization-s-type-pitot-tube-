@@ -1,0 +1,34 @@
+{
+  "model_type": "MLPRegressor",
+  "architecture": {
+    "input_dim": 4,
+    "input_features": [
+      "pitch",
+      "yaw",
+      "T",
+      "Re"
+    ],
+    "hidden_layers": [
+      10,
+      3
+    ],
+    "output_dim": 2,
+    "output_targets": [
+      "PL (绝对压损)",
+      "ME (测量误差)"
+    ]
+  },
+  "structure_string": "4-10-3-2",
+  "total_params": 91,
+  "performance": {
+    "test_R2_PL": 0.9871003075877256,
+    "test_R2_ME": 0.9810638274433238,
+    "converged": true,
+    "n_iterations": 889
+  },
+  "export_info": {
+    "export_time": "2026-06-30T22:41:49.270938",
+    "source_script": "train_mlp_compare.py",
+    "purpose": "供绘图脚本读取真实最优结构"
+  }
+}

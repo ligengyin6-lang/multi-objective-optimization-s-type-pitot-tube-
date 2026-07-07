@@ -1,0 +1,1899 @@
+2026-05-19 22:02:05,288 - INFO - 工作目录: D:\A-pdf\Windsurf_30
+2026-05-19 22:02:05,289 - INFO - 开始运行: prepare_data.py (超时=300)
+2026-05-19 22:02:07,440 - INFO - [prepare_data.py] 2026-05-19 22:02:07,440 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:02:07,443 - INFO - [prepare_data.py] 未指定输入文件，自动使用: data.txt
+2026-05-19 22:02:07,443 - INFO - [prepare_data.py] ============================================================
+2026-05-19 22:02:07,443 - INFO - [prepare_data.py] 数据预处理入口: prepare_data.py (优化版)
+2026-05-19 22:02:07,443 - INFO - [prepare_data.py] ============================================================
+2026-05-19 22:02:07,444 - INFO - [prepare_data.py] 2026-05-19 22:02:07,444 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:02:07,444 - INFO - [prepare_data.py] [1/6] 随机种子已固定为42
+2026-05-19 22:02:07,444 - INFO - [prepare_data.py] [2/6] 输出目录已存在，将强制覆盖: prepared_data
+2026-05-19 22:02:07,449 - INFO - [prepare_data.py] [3/6] 正在加载原始数据: data.txt
+2026-05-19 22:02:07,454 - INFO - [prepare_data.py] 2026-05-19 22:02:07,454 - data_utils - WARNING - 检测到无列名数据，已自动分配标准列名
+2026-05-19 22:02:07,455 - INFO - [prepare_data.py] 2026-05-19 22:02:07,454 - data_utils - INFO - 数据加载完成：93行 × 6列
+2026-05-19 22:02:07,455 - INFO - [prepare_data.py]       成功加载 93 条样本，6 列数据
+2026-05-19 22:02:07,455 - INFO - [prepare_data.py] [4/6] 正在校验数据格式...
+2026-05-19 22:02:07,455 - INFO - [prepare_data.py]       数据格式校验通过
+2026-05-19 22:02:07,456 - INFO - [prepare_data.py]       特征维度: 4, 目标维度: 2
+2026-05-19 22:02:07,456 - INFO - [prepare_data.py] [5/6] 正在执行数据质量排查...
+2026-05-19 22:02:07,459 - INFO - [prepare_data.py]       总样本数: 93
+2026-05-19 22:02:07,459 - INFO - [prepare_data.py]       缺失值: {'pitch': 0, 'yaw': 0, 'T': 0, 'Re': 0, 'PL': 0, 'ME': 0} (缺失率: 0.00%)
+2026-05-19 22:02:07,459 - INFO - [prepare_data.py]       无穷值: {'pitch': 0, 'yaw': 0, 'T': 0, 'Re': 0, 'PL': 0, 'ME': 0} (无穷率: 0.00%)
+2026-05-19 22:02:07,461 - INFO - [prepare_data.py] 数据清洗报告:
+2026-05-19 22:02:07,462 - INFO - [prepare_data.py]   原始样本数: 93
+2026-05-19 22:02:07,462 - INFO - [prepare_data.py]   删除缺失值后: 93 (删除 0 个)
+2026-05-19 22:02:07,462 - INFO - [prepare_data.py]   删除无穷值后: 93 (删除 0 个)
+2026-05-19 22:02:07,462 - INFO - [prepare_data.py]   删除重复值后: 93 (删除 0 个)
+2026-05-19 22:02:07,462 - INFO - [prepare_data.py]   最终有效样本数: 93
+2026-05-19 22:02:07,463 - INFO - [prepare_data.py]       输入特征X形状: (93, 4)
+2026-05-19 22:02:07,463 - INFO - [prepare_data.py]       目标变量Y形状: (93, 2)
+2026-05-19 22:02:07,463 - INFO - [prepare_data.py]       正在生成分层标签...
+2026-05-19 22:02:07,466 - INFO - [prepare_data.py] 2026-05-19 22:02:07,466 - data_utils - INFO - 分层标签生成完成：共4个分层
+2026-05-19 22:02:07,466 - INFO - [prepare_data.py]       分层标签类别数: 4
+2026-05-19 22:02:07,467 - INFO - [prepare_data.py] [6/6] 正在生成统计报告...
+2026-05-19 22:02:07,488 - INFO - [prepare_data.py] 2026-05-19 22:02:07,488 - data_utils - INFO - 数据统计分析完成，结果已缓存
+2026-05-19 22:02:07,504 - INFO - [prepare_data.py]       正在保存处理后的数据...
+2026-05-19 22:02:07,517 - INFO - [prepare_data.py] ============================================================
+2026-05-19 22:02:07,517 - INFO - [prepare_data.py] 数据预处理完成!
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py] 输出目录: prepared_data
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py] 保存文件:
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py]   - X_prepared.npy (输入特征)
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py]   - Y_prepared.npy (目标变量)
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py]   - stratified_labels.npy (分层标签)
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py]   - data_prepared.csv (完整数据CSV)
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py]   - statistics_report.csv (统计报告)
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py]   - preparation_summary.json (处理摘要)
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py] ============================================================
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py] 
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py] 预处理摘要:
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py]   原始样本数: 93
+2026-05-19 22:02:07,518 - INFO - [prepare_data.py]   清洗后样本数: 93
+2026-05-19 22:02:07,519 - INFO - [prepare_data.py]   删除样本数: 0
+2026-05-19 22:02:07,519 - INFO - [prepare_data.py]   输出目录: prepared_data
+2026-05-19 22:02:07,701 - INFO - 脚本 prepare_data.py 执行成功
+2026-05-19 22:02:07,702 - INFO - 开始运行: preprocess_data.py (超时=300)
+2026-05-19 22:02:09,663 - INFO - [preprocess_data.py] 2026-05-19 22:02:09,663 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:02:09,665 - INFO - [preprocess_data.py] ============================================================
+2026-05-19 22:02:09,665 - INFO - [preprocess_data.py] 数据净化与标准化（最终优化版）
+2026-05-19 22:02:09,666 - INFO - [preprocess_data.py] ============================================================
+2026-05-19 22:02:09,667 - INFO - [preprocess_data.py] 2026-05-19 22:02:09,666 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:02:09,667 - INFO - [preprocess_data.py] [1/7] 随机种子已固定为42
+2026-05-19 22:02:09,667 - INFO - [preprocess_data.py] [2/7] 输出目录: preprocessed_data
+2026-05-19 22:02:09,667 - INFO - [preprocess_data.py] [3/7] 正在加载数据: ./prepared_data
+2026-05-19 22:02:09,668 - INFO - [preprocess_data.py]       原始数据: X(93, 4), Y(93, 2)
+2026-05-19 22:02:09,668 - INFO - [preprocess_data.py] 
+2026-05-19 22:02:09,669 - INFO - [preprocess_data.py] [4/7] 指数特征检测与过滤...
+2026-05-19 22:02:09,669 - INFO - [preprocess_data.py] 
+2026-05-19 22:02:09,669 - INFO - [preprocess_data.py]     [指数特征分析] PL-ME 单一指数衰减模型全局拟合
+2026-05-19 22:02:09,675 - INFO - [preprocess_data.py]     残差均值: 0.0288, 标准差: 0.0197
+2026-05-19 22:02:09,675 - INFO - [preprocess_data.py]     残差阈值 = 0.0877 (基于 3.0σ 原则)
+2026-05-19 22:02:09,675 - INFO - [preprocess_data.py]     保留样本：93 / 93 (100.0%)
+2026-05-19 22:02:10,899 - INFO - [preprocess_data.py]     图表已保存: preprocessed_data\figures\pl_me_exponential_check.png
+2026-05-19 22:02:10,899 - INFO - [preprocess_data.py]       指数过滤后: 93 / 93 (剔除 0 个)
+2026-05-19 22:02:10,899 - INFO - [preprocess_data.py] 
+2026-05-19 22:02:10,899 - INFO - [preprocess_data.py] [5/7] 双重异常过滤...
+2026-05-19 22:02:10,899 - INFO - [preprocess_data.py] 2026-05-19 22:02:10,899 - data_utils - INFO - 3σ检测完成：发现2个异常值
+2026-05-19 22:02:10,900 - INFO - [preprocess_data.py] 2026-05-19 22:02:10,899 - data_utils - INFO - IQR检测完成：发现0个异常值
+2026-05-19 22:02:10,900 - INFO - [preprocess_data.py]       输入特征异常(3σ): 2 个
+2026-05-19 22:02:10,900 - INFO - [preprocess_data.py]       目标变量异常(IQR): 0 个
+2026-05-19 22:02:10,900 - INFO - [preprocess_data.py]       异常剔除后: 91 / 93 (剔除 2 个)
+2026-05-19 22:02:10,900 - INFO - [preprocess_data.py]       总保留样本: 91 / 93 (97.8%)
+2026-05-19 22:02:10,901 - INFO - [preprocess_data.py] 
+2026-05-19 22:02:10,901 - INFO - [preprocess_data.py] [6/7] 分层划分训练/测试集...
+2026-05-19 22:02:10,901 - INFO - [preprocess_data.py]       训练集: 63 样本 (69.2%)
+2026-05-19 22:02:10,901 - INFO - [preprocess_data.py]       测试集: 28 样本 (30.8%)
+2026-05-19 22:02:10,901 - INFO - [preprocess_data.py] 
+2026-05-19 22:02:10,901 - INFO - [preprocess_data.py] [7/7] 独立标准化...
+2026-05-19 22:02:10,904 - INFO - [preprocess_data.py]       输入标准化完成: 均值=[1.88095000e+01 1.14290000e+00 3.07114300e+02 1.45717181e+04], 标准差=[18.3163 26.8404  2.6227 50.0463]
+2026-05-19 22:02:10,904 - INFO - [preprocess_data.py]       输出标准化完成: 均值=[5.976372e+02 3.414000e-01], 标准差=[197.836    0.3087]
+2026-05-19 22:02:10,904 - INFO - [preprocess_data.py] 
+2026-05-19 22:02:10,904 - INFO - [preprocess_data.py]       标准化后极端值检查:
+2026-05-19 22:02:10,905 - INFO - [preprocess_data.py] 
+2026-05-19 22:02:10,905 - INFO - [preprocess_data.py]       保存数据文件...
+2026-05-19 22:02:10,924 - INFO - [preprocess_data.py]     预处理报告已保存: preprocessed_data\preprocessing_report.json
+2026-05-19 22:02:10,924 - INFO - [preprocess_data.py] 
+2026-05-19 22:02:10,924 - INFO - [preprocess_data.py] ============================================================
+2026-05-19 22:02:10,924 - INFO - [preprocess_data.py] ✅ 数据净化与标准化完成!
+2026-05-19 22:02:10,924 - INFO - [preprocess_data.py]    输出目录: preprocessed_data
+2026-05-19 22:02:10,925 - INFO - [preprocess_data.py] ============================================================
+2026-05-19 22:02:10,925 - INFO - [preprocess_data.py] 
+2026-05-19 22:02:10,925 - INFO - [preprocess_data.py] 最终结果: 训练集 63 样本, 测试集 28 样本
+2026-05-19 22:02:11,162 - INFO - 脚本 preprocess_data.py 执行成功
+2026-05-19 22:02:11,163 - INFO - 开始运行: train_mlp_compare.py (超时=300)
+2026-05-19 22:02:13,488 - INFO - [train_mlp_compare.py] 2026-05-19 22:02:13,488 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:02:13,495 - INFO - [train_mlp_compare.py] ======================================================================
+2026-05-19 22:02:13,495 - INFO - [train_mlp_compare.py] MLP模型训练与筛选: train_mlp_compare.py (改进版 - 取消样本量限制)
+2026-05-19 22:02:13,495 - INFO - [train_mlp_compare.py] ======================================================================
+2026-05-19 22:02:13,496 - INFO - [train_mlp_compare.py] 2026-05-19 22:02:13,496 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:02:13,497 - INFO - [train_mlp_compare.py] [1/7] 随机种子已固定为42
+2026-05-19 22:02:13,497 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:13,497 - INFO - [train_mlp_compare.py] [2/7] 正在加载预处理数据...
+2026-05-19 22:02:13,499 - INFO - [train_mlp_compare.py]       训练集: (63, 4) (63 samples)
+2026-05-19 22:02:13,499 - INFO - [train_mlp_compare.py]       测试集: (28, 4) (28 samples)
+2026-05-19 22:02:13,499 - INFO - [train_mlp_compare.py]       输入维度: 4, 输出维度: 2
+2026-05-19 22:02:13,499 - INFO - [train_mlp_compare.py]       使用全部候选结构：21 个（已取消样本量限制）
+2026-05-19 22:02:13,500 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:13,500 - INFO - [train_mlp_compare.py] [3/7] 自适应网络结构选择...
+2026-05-19 22:02:13,500 - INFO - [train_mlp_compare.py]       训练样本数: 63
+2026-05-19 22:02:13,500 - INFO - [train_mlp_compare.py]       候选结构数: 21
+2026-05-19 22:02:13,500 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:13,500 - INFO - [train_mlp_compare.py] [4/7] 批量训练21组MLP模型...
+2026-05-19 22:02:13,500 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:13,500 - INFO - [train_mlp_compare.py]     模型 1/21: 结构 (2, 2)
+2026-05-19 22:02:14,159 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 326
+2026-05-19 22:02:14,159 - INFO - [train_mlp_compare.py]       训练R²: PL=0.6163, ME=0.7139
+2026-05-19 22:02:14,159 - INFO - [train_mlp_compare.py]       测试R²: PL=0.6540, ME=0.6723
+2026-05-19 22:02:14,160 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:14,160 - INFO - [train_mlp_compare.py]     模型 2/21: 结构 (2, 3)
+2026-05-19 22:02:14,395 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 116
+2026-05-19 22:02:14,396 - INFO - [train_mlp_compare.py]       训练R²: PL=0.2444, ME=0.0286
+2026-05-19 22:02:14,396 - INFO - [train_mlp_compare.py]       测试R²: PL=-0.0140, ME=-0.0734
+2026-05-19 22:02:14,396 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:14,396 - INFO - [train_mlp_compare.py]     模型 3/21: 结构 (2, 4)
+2026-05-19 22:02:15,368 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 488
+2026-05-19 22:02:15,369 - INFO - [train_mlp_compare.py]       训练R²: PL=0.7148, ME=0.8352
+2026-05-19 22:02:15,369 - INFO - [train_mlp_compare.py]       测试R²: PL=0.7933, ME=0.8254
+2026-05-19 22:02:15,369 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:15,369 - INFO - [train_mlp_compare.py]     模型 4/21: 结构 (4, 2)
+2026-05-19 22:02:18,340 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1502
+2026-05-19 22:02:18,340 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9778, ME=0.9557
+2026-05-19 22:02:18,341 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9840, ME=0.9492
+2026-05-19 22:02:18,341 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:18,341 - INFO - [train_mlp_compare.py]     模型 5/21: 结构 (4, 3)
+2026-05-19 22:02:20,147 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 890
+2026-05-19 22:02:20,147 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9492, ME=0.9634
+2026-05-19 22:02:20,147 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9692, ME=0.9498
+2026-05-19 22:02:20,148 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:20,148 - INFO - [train_mlp_compare.py]     模型 6/21: 结构 (4, 4)
+2026-05-19 22:02:21,677 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 777
+2026-05-19 22:02:21,677 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9848, ME=0.9803
+2026-05-19 22:02:21,678 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9793, ME=0.9670
+2026-05-19 22:02:21,678 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:21,678 - INFO - [train_mlp_compare.py]     模型 7/21: 结构 (6, 2)
+2026-05-19 22:02:21,917 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 117
+2026-05-19 22:02:21,917 - INFO - [train_mlp_compare.py]       训练R²: PL=0.6476, ME=0.7273
+2026-05-19 22:02:21,917 - INFO - [train_mlp_compare.py]       测试R²: PL=0.6220, ME=0.6423
+2026-05-19 22:02:21,918 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:21,918 - INFO - [train_mlp_compare.py]     模型 8/21: 结构 (6, 3)
+2026-05-19 22:02:23,484 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 716
+2026-05-19 22:02:23,484 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9804, ME=0.9779
+2026-05-19 22:02:23,485 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9659, ME=0.9618
+2026-05-19 22:02:23,485 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:23,485 - INFO - [train_mlp_compare.py]     模型 9/21: 结构 (6, 4)
+2026-05-19 22:02:25,227 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 828
+2026-05-19 22:02:25,228 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9798, ME=0.9651
+2026-05-19 22:02:25,228 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9799, ME=0.9596
+2026-05-19 22:02:25,228 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:25,228 - INFO - [train_mlp_compare.py]     模型 10/21: 结构 (8, 2)
+2026-05-19 22:02:27,069 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 888
+2026-05-19 22:02:27,069 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9716, ME=0.9734
+2026-05-19 22:02:27,069 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9737, ME=0.9497
+2026-05-19 22:02:27,069 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:27,070 - INFO - [train_mlp_compare.py]     模型 11/21: 结构 (8, 3)
+2026-05-19 22:02:27,628 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 274
+2026-05-19 22:02:27,628 - INFO - [train_mlp_compare.py]       训练R²: PL=0.6700, ME=0.3760
+2026-05-19 22:02:27,628 - INFO - [train_mlp_compare.py]       测试R²: PL=0.7126, ME=0.2305
+2026-05-19 22:02:27,629 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:27,629 - INFO - [train_mlp_compare.py]     模型 12/21: 结构 (8, 4)
+2026-05-19 22:02:30,854 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1567
+2026-05-19 22:02:30,855 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9944, ME=0.9804
+2026-05-19 22:02:30,855 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9906, ME=0.9805
+2026-05-19 22:02:30,855 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:30,855 - INFO - [train_mlp_compare.py]     模型 13/21: 结构 (10, 2)
+2026-05-19 22:02:31,101 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 120
+2026-05-19 22:02:31,101 - INFO - [train_mlp_compare.py]       训练R²: PL=0.5283, ME=0.5217
+2026-05-19 22:02:31,101 - INFO - [train_mlp_compare.py]       测试R²: PL=0.1553, ME=0.0828
+2026-05-19 22:02:31,102 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:31,102 - INFO - [train_mlp_compare.py]     模型 14/21: 结构 (10, 3)
+2026-05-19 22:02:32,288 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 574
+2026-05-19 22:02:32,288 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9633, ME=0.9845
+2026-05-19 22:02:32,288 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9569, ME=0.9788
+2026-05-19 22:02:32,288 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:32,288 - INFO - [train_mlp_compare.py]     模型 15/21: 结构 (10, 4)
+2026-05-19 22:02:34,607 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1153
+2026-05-19 22:02:34,607 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9743, ME=0.9682
+2026-05-19 22:02:34,607 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9752, ME=0.9689
+2026-05-19 22:02:34,608 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:34,608 - INFO - [train_mlp_compare.py]     模型 16/21: 结构 (12, 2)
+2026-05-19 22:02:36,446 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 914
+2026-05-19 22:02:36,446 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9914, ME=0.9833
+2026-05-19 22:02:36,446 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9864, ME=0.9787
+2026-05-19 22:02:36,446 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:36,446 - INFO - [train_mlp_compare.py]     模型 17/21: 结构 (12, 3)
+2026-05-19 22:02:37,211 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 380
+2026-05-19 22:02:37,211 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9461, ME=0.7931
+2026-05-19 22:02:37,211 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9332, ME=0.7441
+2026-05-19 22:02:37,211 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:37,211 - INFO - [train_mlp_compare.py]     模型 18/21: 结构 (12, 4)
+2026-05-19 22:02:38,716 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 754
+2026-05-19 22:02:38,716 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9776, ME=0.9770
+2026-05-19 22:02:38,716 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9836, ME=0.9667
+2026-05-19 22:02:38,716 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:38,717 - INFO - [train_mlp_compare.py]     模型 19/21: 结构 (14, 2)
+2026-05-19 22:02:40,896 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1097
+2026-05-19 22:02:40,896 - INFO - [train_mlp_compare.py]       训练R²: PL=0.7262, ME=0.8480
+2026-05-19 22:02:40,896 - INFO - [train_mlp_compare.py]       测试R²: PL=0.8098, ME=0.8860
+2026-05-19 22:02:40,896 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:40,896 - INFO - [train_mlp_compare.py]     模型 20/21: 结构 (14, 3)
+2026-05-19 22:02:42,015 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 556
+2026-05-19 22:02:42,015 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9743, ME=0.9699
+2026-05-19 22:02:42,016 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9717, ME=0.9726
+2026-05-19 22:02:42,016 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:42,016 - INFO - [train_mlp_compare.py]     模型 21/21: 结构 (14, 4)
+2026-05-19 22:02:43,577 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 773
+2026-05-19 22:02:43,577 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9920, ME=0.9852
+2026-05-19 22:02:43,578 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9832, ME=0.9787
+2026-05-19 22:02:43,578 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:43,578 - INFO - [train_mlp_compare.py] [5/7] 单调性过滤 + 三级筛选最优模型...
+2026-05-19 22:02:43,578 - INFO - [train_mlp_compare.py]       [第0级] 应用单调性约束（R²↑, RMSE↓）...
+2026-05-19 22:02:43,584 - INFO - [train_mlp_compare.py]       单调性过滤前: 21 个结构
+2026-05-19 22:02:43,584 - INFO - [train_mlp_compare.py]       单调性过滤后: 4 个结构
+2026-05-19 22:02:43,585 - INFO - [train_mlp_compare.py]       移除的结构: {'(4, 4)', '(10, 3)', '(6, 4)', '(14, 3)', '(10, 2)', '(14, 2)', '(14, 4)', '(8, 2)', '(12, 2)', '(12, 4)', '(12, 3)', '(6, 2)', '(8, 3)', '(6, 3)', '(10, 4)', '(2, 3)', '(4, 3)'}
+2026-05-19 22:02:43,586 - INFO - [train_mlp_compare.py]       [第1级] PL测试R²最高的前3个模型:
+2026-05-19 22:02:43,586 - INFO - [train_mlp_compare.py]         - 结构(8, 4): PL_R²=0.9906, ME_R²=0.9805, 收敛=True
+2026-05-19 22:02:43,586 - INFO - [train_mlp_compare.py]         - 结构(4, 2): PL_R²=0.9840, ME_R²=0.9492, 收敛=True
+2026-05-19 22:02:43,586 - INFO - [train_mlp_compare.py]         - 结构(2, 4): PL_R²=0.7933, ME_R²=0.8254, 收敛=True
+2026-05-19 22:02:43,587 - INFO - [train_mlp_compare.py]       [第2级] 其中已收敛模型: 3个
+2026-05-19 22:02:43,587 - INFO - [train_mlp_compare.py]       [第3级] 最终选择ME预测最好的模型: 结构(8, 4)
+2026-05-19 22:02:43,587 - INFO - [train_mlp_compare.py]         → PL测试R²=0.9906, ME测试R²=0.9805
+2026-05-19 22:02:43,587 - INFO - [train_mlp_compare.py]       ✓ 最优模型结构: (8, 4)
+2026-05-19 22:02:43,587 - INFO - [train_mlp_compare.py]       ✓ PL测试R²: 0.9906
+2026-05-19 22:02:43,588 - INFO - [train_mlp_compare.py]       ✓ ME测试R²: 0.9805
+2026-05-19 22:02:43,588 - INFO - [train_mlp_compare.py]       ✓ 收敛状态: 已收敛
+2026-05-19 22:02:43,588 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:43,588 - INFO - [train_mlp_compare.py] [6/7] 正在保存模型和对比数据...
+2026-05-19 22:02:43,591 - INFO - [train_mlp_compare.py]       ✓ 原始模型对比表: model_training\model_comparison.csv (包含成功训练的 21 个结构)
+2026-05-19 22:02:43,592 - INFO - [train_mlp_compare.py]       ✓ 单调性过滤后对比表: model_training\model_comparison_filtered.csv
+2026-05-19 22:02:43,617 - INFO - [train_mlp_compare.py]       ✓ 最优模型: model_training\best_mlp_model.pkl
+2026-05-19 22:02:43,618 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:43,618 - INFO - [train_mlp_compare.py] [附加] 绘制单调性曲线...
+2026-05-19 22:02:43,620 - INFO - [train_mlp_compare.py]       将标注被排除的最后一个结构: (14, 4) (参数量 140)
+2026-05-19 22:02:45,791 - INFO - [train_mlp_compare.py]       原始单调性曲线已保存至: figures
+2026-05-19 22:02:47,459 - INFO - [train_mlp_compare.py]       含末点标注的单调性曲线已保存至: figures (文件名含 _with_excluded)
+2026-05-19 22:02:47,459 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:47,459 - INFO - [train_mlp_compare.py] [7/7] 正在生成训练总结...
+2026-05-19 22:02:47,462 - INFO - [train_mlp_compare.py]       ✓ 训练总结: model_training\training_summary.json
+2026-05-19 22:02:47,462 - INFO - [train_mlp_compare.py]       ✓ 全局最优结构已导出: model_training\optimal_structure.json
+2026-05-19 22:02:47,462 - INFO - [train_mlp_compare.py]         结构: 4-8-4-2, 参数量: 86
+2026-05-19 22:02:47,463 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:47,463 - INFO - [train_mlp_compare.py] ======================================================================
+2026-05-19 22:02:47,463 - INFO - [train_mlp_compare.py] MLP模型训练与筛选完成!
+2026-05-19 22:02:47,463 - INFO - [train_mlp_compare.py] ======================================================================
+2026-05-19 22:02:47,463 - INFO - [train_mlp_compare.py] 输出目录: model_training
+2026-05-19 22:02:47,463 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:47,464 - INFO - [train_mlp_compare.py] 核心输出文件:
+2026-05-19 22:02:47,464 - INFO - [train_mlp_compare.py]   ✓ optimal_structure.json
+2026-05-19 22:02:47,464 - INFO - [train_mlp_compare.py]   ✓ best_mlp_model.pkl
+2026-05-19 22:02:47,464 - INFO - [train_mlp_compare.py]   ✓ model_comparison.csv (成功训练的模型)
+2026-05-19 22:02:47,464 - INFO - [train_mlp_compare.py]   ✓ model_comparison_filtered.csv (单调过滤后)
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py]   ✓ training_summary.json
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py]   ✓ best_model_loss_curve.npy
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py]   ✓ paper_description.txt
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py]   ✓ figures/monotonicity_curve_*.png
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py]   ✓ figures/monotonicity_curve_*_with_excluded.png (若存在被排除末点)
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py] ======================================================================
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py] 
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py] 最优模型摘要:
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py]   结构: (8, 4)
+2026-05-19 22:02:47,465 - INFO - [train_mlp_compare.py]   测试R²(PL): 0.9906
+2026-05-19 22:02:47,466 - INFO - [train_mlp_compare.py]   测试R²(ME): 0.9805
+2026-05-19 22:02:47,466 - INFO - [train_mlp_compare.py]   收敛: True
+2026-05-19 22:02:47,704 - INFO - 脚本 train_mlp_compare.py 执行成功
+2026-05-19 22:02:47,704 - INFO - 开始运行: mlp_prediction_analysis.py (超时=300)
+2026-05-19 22:02:49,599 - INFO - [mlp_prediction_analysis.py] 2026-05-19 22:02:49,599 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:02:49,600 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-05-19 22:02:49,600 - INFO - [mlp_prediction_analysis.py] MLP模型性能验证: mlp_prediction_analysis.py (优化版)
+2026-05-19 22:02:49,600 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-05-19 22:02:49,601 - INFO - [mlp_prediction_analysis.py] 2026-05-19 22:02:49,601 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:02:49,601 - INFO - [mlp_prediction_analysis.py] [1/7] 随机种子已固定为42
+2026-05-19 22:02:49,601 - INFO - [mlp_prediction_analysis.py]       最优模型结构: 4-8-4-2 (参数量 86)
+2026-05-19 22:02:49,601 - INFO - [mlp_prediction_analysis.py] [2/7] 正在加载模型和数据...
+2026-05-19 22:02:49,620 - INFO - [mlp_prediction_analysis.py]       训练样本: 63
+2026-05-19 22:02:49,620 - INFO - [mlp_prediction_analysis.py]       测试样本: 28
+2026-05-19 22:02:49,620 - INFO - [mlp_prediction_analysis.py]       检查数据有效性...
+2026-05-19 22:02:49,620 - INFO - [mlp_prediction_analysis.py] [3/7] 正在执行模型预测...
+2026-05-19 22:02:49,620 - INFO - [mlp_prediction_analysis.py]       预测完成，已反归一化
+2026-05-19 22:02:49,621 - INFO - [mlp_prediction_analysis.py] [4/7] 正在计算评估指标...
+2026-05-19 22:02:49,630 - INFO - [mlp_prediction_analysis.py]       训练集 R² (PL/ME): 0.9944/0.9804
+2026-05-19 22:02:49,630 - INFO - [mlp_prediction_analysis.py]       测试集 R² (PL/ME): 0.9906/0.9805
+2026-05-19 22:02:49,631 - INFO - [mlp_prediction_analysis.py] [5/7] 正在执行分层误差分析...
+2026-05-19 22:02:49,654 - INFO - [mlp_prediction_analysis.py]       训练集有效分层: 4
+2026-05-19 22:02:49,654 - INFO - [mlp_prediction_analysis.py]       测试集有效分层: 4
+2026-05-19 22:02:49,655 - INFO - [mlp_prediction_analysis.py] [6/7] 正在生成验证图表...
+2026-05-19 22:02:49,655 - INFO - [mlp_prediction_analysis.py] 2026-05-19 22:02:49,655 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:02:49,856 - INFO - [mlp_prediction_analysis.py]       PL: 训练集剔除1个异常点，测试集剔除2个异常点
+2026-05-19 22:02:49,863 - INFO - [mlp_prediction_analysis.py]       ME: 训练集剔除34个异常点，测试集剔除13个异常点
+2026-05-19 22:02:50,864 - INFO - [mlp_prediction_analysis.py]       图表已保存: validation_results\figures\prediction_comparison.png
+2026-05-19 22:02:51,315 - INFO - [mlp_prediction_analysis.py]       有效数据已导出Excel: validation_results\figures\prediction_comparison_valid_data.xlsx
+2026-05-19 22:02:51,317 - INFO - [mlp_prediction_analysis.py] 2026-05-19 22:02:51,317 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:02:53,321 - INFO - [mlp_prediction_analysis.py]       图表已保存: validation_results\figures\residual_analysis.png
+2026-05-19 22:02:53,350 - INFO - [mlp_prediction_analysis.py] [7/7] 正在保存验证结果...
+2026-05-19 22:02:53,360 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-05-19 22:02:53,360 - INFO - [mlp_prediction_analysis.py] MLP模型验证完成!
+2026-05-19 22:02:53,360 - INFO - [mlp_prediction_analysis.py] 输出目录: validation_results
+2026-05-19 22:02:53,361 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-05-19 22:02:53,361 - INFO - [mlp_prediction_analysis.py] 
+2026-05-19 22:02:53,361 - INFO - [mlp_prediction_analysis.py] 验证摘要:
+2026-05-19 22:02:53,361 - INFO - [mlp_prediction_analysis.py]   训练集 R² (PL): 0.9944
+2026-05-19 22:02:53,361 - INFO - [mlp_prediction_analysis.py]   测试集 R² (PL): 0.9906
+2026-05-19 22:02:53,361 - INFO - [mlp_prediction_analysis.py]   训练集 R² (ME): 0.9804
+2026-05-19 22:02:53,361 - INFO - [mlp_prediction_analysis.py]   测试集 R² (ME): 0.9805
+2026-05-19 22:02:53,570 - INFO - 脚本 mlp_prediction_analysis.py 执行成功
+2026-05-19 22:02:53,571 - INFO - 开始运行: mopso_optimize.py (超时=300)
+2026-05-19 22:02:55,525 - INFO - [mopso_optimize.py] 2026-05-19 22:02:55,525 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:02:55,525 - INFO - [mopso_optimize.py] ============================================================
+2026-05-19 22:02:55,526 - INFO - [mopso_optimize.py] 双目标MOPSO优化：PL & ME 最小化（ME允许负值，符合测量残差定义）
+2026-05-19 22:02:55,526 - INFO - [mopso_optimize.py] ============================================================
+2026-05-19 22:02:55,527 - INFO - [mopso_optimize.py] 2026-05-19 22:02:55,527 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:02:55,528 - INFO - [mopso_optimize.py] [1/7] 随机种子已固定
+2026-05-19 22:02:55,528 - INFO - [mopso_optimize.py] [2/7] 加载模型、标准化器、干净数据
+2026-05-19 22:02:55,545 - INFO - [mopso_optimize.py]       干净工况数量：91
+2026-05-19 22:02:55,547 - INFO - [mopso_optimize.py]       标准化器已保存至 optimization_results
+2026-05-19 22:02:55,548 - INFO - [mopso_optimize.py] [3/7] 设置优化边界
+2026-05-19 22:02:55,548 - INFO - [mopso_optimize.py]       边界方法: 基于极值扩展 5.0%
+2026-05-19 22:02:55,548 - INFO - [mopso_optimize.py]         pitch : [-2.25, 47.25]
+2026-05-19 22:02:55,548 - INFO - [mopso_optimize.py]         yaw   : [-49.50, 49.50]
+2026-05-19 22:02:55,548 - INFO - [mopso_optimize.py]         T     : [302.65, 310.05]
+2026-05-19 22:02:55,549 - INFO - [mopso_optimize.py]         Re    : [14470.93, 14748.57]
+2026-05-19 22:02:55,549 - INFO - [mopso_optimize.py] [4/7] 定义批量目标函数（高速预测，ME保留原始值）
+2026-05-19 22:02:55,549 - INFO - [mopso_optimize.py] [5/7] 启动MOPSO优化
+2026-05-19 22:02:55,549 - INFO - [mopso_optimize.py]       粒子数: 100, 最大迭代: 200
+2026-05-19 22:02:55,549 - INFO - [mopso_optimize.py]       自适应权重: 0.9 → 0.4
+2026-05-19 22:02:55,550 - INFO - [mopso_optimize.py]       自适应变异率: 0.2 → 0.05
+2026-05-19 22:02:55,550 - INFO - [mopso_optimize.py]       档案最大容量: 1000
+2026-05-19 22:02:55,550 - INFO - [mopso_optimize.py]       早停耐心: 30 代, 容忍度: 0.0001
+2026-05-19 22:02:56,835 - INFO - [mopso_optimize.py]         迭代  10 | 档案大小= 149 | avg PL=495.33 avg ME=0.3950
+2026-05-19 22:02:57,727 - INFO - [mopso_optimize.py]         迭代  20 | 档案大小= 142 | avg PL=503.58 avg ME=0.3738
+2026-05-19 22:02:58,565 - INFO - [mopso_optimize.py]         迭代  30 | 档案大小= 145 | avg PL=530.83 avg ME=0.3277
+2026-05-19 22:02:59,523 - INFO - [mopso_optimize.py]         迭代  40 | 档案大小= 195 | avg PL=524.84 avg ME=0.3324
+2026-05-19 22:03:00,700 - INFO - [mopso_optimize.py]         迭代  50 | 档案大小= 249 | avg PL=519.23 avg ME=0.3326
+2026-05-19 22:03:01,394 - INFO - [mopso_optimize.py]         ⏹ 早停触发：连续30代档案平均适应度无明显改进
+2026-05-19 22:03:01,395 - INFO - [mopso_optimize.py]         🔚 优化完成，最终Pareto解数量：280
+2026-05-19 22:03:01,395 - INFO - [mopso_optimize.py] [6/7] 可选数据清洗
+2026-05-19 22:03:01,395 - INFO - [mopso_optimize.py]       跳过异常值清洗（clean_outliers=False）
+2026-05-19 22:03:01,395 - INFO - [mopso_optimize.py]       最终解集：280个
+2026-05-19 22:03:01,396 - INFO - [mopso_optimize.py]       PL范围：264.34 ~ 919.96
+2026-05-19 22:03:01,396 - INFO - [mopso_optimize.py]       ME范围：-0.0854 ~ 0.9105
+2026-05-19 22:03:01,396 - INFO - [mopso_optimize.py]       ME含负值：是
+2026-05-19 22:03:01,396 - INFO - [mopso_optimize.py] [7/7] Pareto决策（LINMAP + TOPSIS）
+2026-05-19 22:03:01,396 - INFO - [mopso_optimize.py]       LINMAP 推荐：PL=264.34  ME=0.9105
+2026-05-19 22:03:01,396 - INFO - [mopso_optimize.py]       TOPSIS 推荐：PL=577.96  ME=0.1011
+2026-05-19 22:03:01,397 - INFO - [mopso_optimize.py]       正在保存结果...
+2026-05-19 22:03:01,404 - INFO - [mopso_optimize.py] ============================================================
+2026-05-19 22:03:01,404 - INFO - [mopso_optimize.py] ✅ MOPSO 优化完成！
+2026-05-19 22:03:01,405 - INFO - [mopso_optimize.py] 📊 Pareto 解数量：280
+2026-05-19 22:03:01,405 - INFO - [mopso_optimize.py] 📉 PL 范围：264.34 ~ 919.96
+2026-05-19 22:03:01,405 - INFO - [mopso_optimize.py] 📉 ME 范围：-0.0854 ~ 0.9105
+2026-05-19 22:03:01,405 - INFO - [mopso_optimize.py] ============================================================
+2026-05-19 22:03:01,405 - INFO - [mopso_optimize.py] 
+2026-05-19 22:03:01,406 - INFO - [mopso_optimize.py] 优化完成！Pareto解集：280个
+2026-05-19 22:03:01,575 - INFO - 脚本 mopso_optimize.py 执行成功
+2026-05-19 22:03:01,576 - INFO - 开始运行: exp_fit_pl_me.py (超时=300)
+2026-05-19 22:03:03,504 - INFO - [exp_fit_pl_me.py] 2026-05-19 22:03:03,503 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:03:03,505 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-05-19 22:03:03,505 - INFO - [exp_fit_pl_me.py] 双目标关联量化: 优化指数拟合（支持稳健模式）
+2026-05-19 22:03:03,505 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-05-19 22:03:03,506 - INFO - [exp_fit_pl_me.py] 2026-05-19 22:03:03,506 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:03,506 - INFO - [exp_fit_pl_me.py] [1/7] 随机种子已固定为42
+2026-05-19 22:03:03,506 - INFO - [exp_fit_pl_me.py] [2/7] 正在加载拟合数据...
+2026-05-19 22:03:03,511 - INFO - [exp_fit_pl_me.py]       数据样本数: 280, 来源: Pareto前沿
+2026-05-19 22:03:03,511 - INFO - [exp_fit_pl_me.py] [3/7] 数据净化（可选）...
+2026-05-19 22:03:03,511 - INFO - [exp_fit_pl_me.py]       跳过异常剔除 (clean_outliers=False)
+2026-05-19 22:03:03,511 - INFO - [exp_fit_pl_me.py] [4/7] 正在执行指数拟合（改进算法）...
+2026-05-19 22:03:03,539 - INFO - [exp_fit_pl_me.py]       正向拟合 R² = 0.9950 (合格阈值 0.8)
+2026-05-19 22:03:03,539 - INFO - [exp_fit_pl_me.py]       反向拟合 R² = 0.9881
+2026-05-19 22:03:03,539 - INFO - [exp_fit_pl_me.py] [5/7] 正在生成拟合图表...
+2026-05-19 22:03:03,540 - INFO - [exp_fit_pl_me.py] 2026-05-19 22:03:03,540 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:04,379 - INFO - [exp_fit_pl_me.py]       图表已保存: fitting_results\figures\pl_me_fitting_curve_pl_x_me_y.png
+2026-05-19 22:03:04,382 - INFO - [exp_fit_pl_me.py] 2026-05-19 22:03:04,381 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:05,102 - INFO - [exp_fit_pl_me.py]       图表已保存: fitting_results\figures\pl_me_fitting_curve_me_x_pl_y.png
+2026-05-19 22:03:05,102 - INFO - [exp_fit_pl_me.py] [6/7] 正在保存拟合结果...
+2026-05-19 22:03:05,104 - INFO - [exp_fit_pl_me.py]       拟合参数已保存: fitting_results\fitting_parameters.json
+2026-05-19 22:03:05,108 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-05-19 22:03:05,109 - INFO - [exp_fit_pl_me.py] ✅ 双目标关联量化完成（优化版）
+2026-05-19 22:03:05,109 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-05-19 22:03:05,109 - INFO - [exp_fit_pl_me.py] 
+2026-05-19 22:03:05,109 - INFO - [exp_fit_pl_me.py] 正向拟合 R² = 0.9950
+2026-05-19 22:03:05,540 - INFO - 脚本 exp_fit_pl_me.py 执行成功
+2026-05-19 22:03:05,540 - INFO - 开始运行: export_chart_data_to_excel.py (超时=300)
+2026-05-19 22:03:07,810 - INFO - [export_chart_data_to_excel.py] 2026-05-19 22:03:07,809 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:03:07,810 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-05-19 22:03:07,811 - INFO - [export_chart_data_to_excel.py] 数据汇总导出: export_chart_data_to_excel.py (最终优化版)
+2026-05-19 22:03:07,811 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-05-19 22:03:07,812 - INFO - [export_chart_data_to_excel.py] 2026-05-19 22:03:07,812 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:07,812 - INFO - [export_chart_data_to_excel.py] [1/2] 随机种子已固定为42
+2026-05-19 22:03:07,812 - INFO - [export_chart_data_to_excel.py] [2/2] 正在收集项目数据...
+2026-05-19 22:03:07,812 - INFO - [export_chart_data_to_excel.py]     收集MLP模型对比数据...
+2026-05-19 22:03:07,816 - INFO - [export_chart_data_to_excel.py]     收集训练总结数据...
+2026-05-19 22:03:07,819 - INFO - [export_chart_data_to_excel.py]     收集验证指标数据...
+2026-05-19 22:03:07,821 - INFO - [export_chart_data_to_excel.py]     收集Pareto最优解集...
+2026-05-19 22:03:07,823 - INFO - [export_chart_data_to_excel.py]     收集推荐工况数据...
+2026-05-19 22:03:07,824 - INFO - [export_chart_data_to_excel.py]     收集PL-ME拟合数据...
+2026-05-19 22:03:07,827 - INFO - [export_chart_data_to_excel.py]     收集预处理统计数据...
+2026-05-19 22:03:07,829 - INFO - [export_chart_data_to_excel.py]     收集最优模型结构...
+2026-05-19 22:03:07,830 - INFO - [export_chart_data_to_excel.py] 
+2026-05-19 22:03:07,830 - INFO - [export_chart_data_to_excel.py] 数据收集汇总:
+2026-05-19 22:03:07,830 - INFO - [export_chart_data_to_excel.py]   - MLP模型对比: 21行
+2026-05-19 22:03:07,830 - INFO - [export_chart_data_to_excel.py]   - 训练_best_model: 1行
+2026-05-19 22:03:07,830 - INFO - [export_chart_data_to_excel.py]   - 训练_training_config: 1行
+2026-05-19 22:03:07,830 - INFO - [export_chart_data_to_excel.py]   - 训练_selection_criteria: 1行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - 训练_all_models_top10: 4行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - 验证_train_metrics: 1行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - 验证_test_metrics: 1行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - 验证_train_stratified: 4行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - 验证_test_stratified: 4行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - Pareto最优解: 280行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - 推荐工况: 2行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - 拟合_forward_fit_details: 1行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - 拟合_reverse_fit_details: 1行
+2026-05-19 22:03:07,831 - INFO - [export_chart_data_to_excel.py]   - 拟合_fitting_data: 280行
+2026-05-19 22:03:07,832 - INFO - [export_chart_data_to_excel.py]   - 预处理_basic_stats: 1行
+2026-05-19 22:03:07,832 - INFO - [export_chart_data_to_excel.py]   - 预处理_exponential_analysis: 1行
+2026-05-19 22:03:07,832 - INFO - [export_chart_data_to_excel.py]   - 预处理_outlier_statistics: 1行
+2026-05-19 22:03:07,832 - INFO - [export_chart_data_to_excel.py]   - 预处理_standardization: 6行
+2026-05-19 22:03:07,832 - INFO - [export_chart_data_to_excel.py]   - 预处理_used_parameters: 1行
+2026-05-19 22:03:07,833 - INFO - [export_chart_data_to_excel.py]   - 最优结构: 1行
+2026-05-19 22:03:07,833 - INFO - [export_chart_data_to_excel.py] 
+2026-05-19 22:03:07,833 - INFO - [export_chart_data_to_excel.py] 正在生成Excel文件: project_summary.xlsx...
+2026-05-19 22:03:08,117 - INFO - [export_chart_data_to_excel.py]       已创建工作表: MLP模型对比
+2026-05-19 22:03:08,120 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_best_model
+2026-05-19 22:03:08,124 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_training_config
+2026-05-19 22:03:08,125 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_selection_criteria
+2026-05-19 22:03:08,128 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_all_models_top10
+2026-05-19 22:03:08,130 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_train_metrics
+2026-05-19 22:03:08,133 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_test_metrics
+2026-05-19 22:03:08,135 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_train_stratified
+2026-05-19 22:03:08,137 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_test_stratified
+2026-05-19 22:03:08,150 - INFO - [export_chart_data_to_excel.py]       已创建工作表: Pareto最优解
+2026-05-19 22:03:08,151 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 推荐工况
+2026-05-19 22:03:08,153 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 拟合_forward_fit_details
+2026-05-19 22:03:08,155 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 拟合_reverse_fit_details
+2026-05-19 22:03:08,159 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 拟合_fitting_data
+2026-05-19 22:03:08,161 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_basic_stats
+2026-05-19 22:03:08,164 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_exponential_analysis
+2026-05-19 22:03:08,165 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_outlier_statistics
+2026-05-19 22:03:08,166 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_standardization
+2026-05-19 22:03:08,167 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_used_parameters
+2026-05-19 22:03:08,170 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 最优结构
+2026-05-19 22:03:08,264 - INFO - [export_chart_data_to_excel.py] 说明文件已保存: excel_description.txt
+2026-05-19 22:03:08,264 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-05-19 22:03:08,264 - INFO - [export_chart_data_to_excel.py] 数据汇总导出完成!
+2026-05-19 22:03:08,265 - INFO - [export_chart_data_to_excel.py] 输出文件: project_summary.xlsx
+2026-05-19 22:03:08,265 - INFO - [export_chart_data_to_excel.py] 工作表数量: 20
+2026-05-19 22:03:08,265 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-05-19 22:03:08,265 - INFO - [export_chart_data_to_excel.py] 
+2026-05-19 22:03:08,265 - INFO - [export_chart_data_to_excel.py] 导出完成: project_summary.xlsx
+2026-05-19 22:03:08,493 - INFO - 脚本 export_chart_data_to_excel.py 执行成功
+2026-05-19 22:03:08,493 - INFO - 开始运行: generate_paper_figures.py (超时=300)
+2026-05-19 22:03:10,516 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:10,516 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:03:10,518 - INFO - [generate_paper_figures.py] ============================================================
+2026-05-19 22:03:10,518 - INFO - [generate_paper_figures.py] EDA可视化: generate_paper_figures.py (优化版)
+2026-05-19 22:03:10,518 - INFO - [generate_paper_figures.py] ============================================================
+2026-05-19 22:03:10,519 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:10,519 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:10,519 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:10,519 - generate_paper_figures - INFO - 随机种子已固定为42
+2026-05-19 22:03:10,520 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:10,519 - generate_paper_figures - INFO - 输出目录: figures
+2026-05-19 22:03:10,522 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:10,522 - generate_paper_figures - INFO - 原始数据加载成功，形状: (93, 6)
+2026-05-19 22:03:10,528 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:10,527 - generate_paper_figures - INFO - Pareto数据加载成功，样本数: 280
+2026-05-19 22:03:10,528 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:10,528 - generate_paper_figures - INFO - 生成数据分布图...
+2026-05-19 22:03:10,529 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:10,529 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:12,798 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:12,798 - generate_paper_figures - INFO - 图表已保存: figures\eda_data_distribution.png
+2026-05-19 22:03:12,799 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:12,798 - generate_paper_figures - INFO - 生成相关性热力图...
+2026-05-19 22:03:12,800 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:12,800 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:14,440 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:14,440 - generate_paper_figures - INFO - 图表已保存: figures\eda_correlation_heatmap.png
+2026-05-19 22:03:14,440 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:14,440 - generate_paper_figures - INFO - 生成Pareto前沿图...
+2026-05-19 22:03:14,442 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:14,441 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:15,425 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:15,424 - generate_paper_figures - INFO - 图表已保存: figures\eda_pareto_frontier.png
+2026-05-19 22:03:15,425 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:15,424 - generate_paper_figures - INFO - 生成散点矩阵图...
+2026-05-19 22:03:15,426 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:15,426 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:21,981 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:21,981 - generate_paper_figures - INFO - 图表已保存: figures\eda_scatter_matrix.png
+2026-05-19 22:03:21,981 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:21,981 - generate_paper_figures - INFO - 生成数据箱线图...
+2026-05-19 22:03:21,984 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:21,983 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:22,617 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:22,617 - generate_paper_figures - INFO - 图表已保存: figures\eda_boxplots.png
+2026-05-19 22:03:22,618 - INFO - [generate_paper_figures.py] 2026-05-19 22:03:22,618 - generate_paper_figures - INFO - 说明文档已保存: figures\eda_figures_description.txt
+2026-05-19 22:03:22,618 - INFO - [generate_paper_figures.py] ============================================================
+2026-05-19 22:03:22,619 - INFO - [generate_paper_figures.py] EDA可视化完成!
+2026-05-19 22:03:22,619 - INFO - [generate_paper_figures.py] 输出目录: figures
+2026-05-19 22:03:22,619 - INFO - [generate_paper_figures.py] 生成图表数量: 5
+2026-05-19 22:03:22,620 - INFO - [generate_paper_figures.py] ============================================================
+2026-05-19 22:03:22,620 - INFO - [generate_paper_figures.py] 
+2026-05-19 22:03:22,620 - INFO - [generate_paper_figures.py] 成功生成 5 个图表文件。
+2026-05-19 22:03:22,898 - INFO - 脚本 generate_paper_figures.py 执行成功
+2026-05-19 22:03:22,898 - INFO - 开始运行: plot_pl_me_structure_dual_axis.py (超时=300)
+2026-05-19 22:03:24,881 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-05-19 22:03:24,881 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:03:24,883 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-05-19 22:03:24,883 - INFO - [plot_pl_me_structure_dual_axis.py] MLP结构对比双轴可视化: plot_pl_me_structure_dual_axis.py (最终优化版)
+2026-05-19 22:03:24,883 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-05-19 22:03:24,884 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-05-19 22:03:24,884 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:24,884 - INFO - [plot_pl_me_structure_dual_axis.py] [1/4] 随机种子已固定为42
+2026-05-19 22:03:24,884 - INFO - [plot_pl_me_structure_dual_axis.py] [2/4] 正在创建输出目录...
+2026-05-19 22:03:24,884 - INFO - [plot_pl_me_structure_dual_axis.py] [3/4] 正在加载模型对比数据...
+2026-05-19 22:03:24,889 - INFO - [plot_pl_me_structure_dual_axis.py]       已加载 21 组 MLP 结构对比数据
+2026-05-19 22:03:24,890 - INFO - [plot_pl_me_structure_dual_axis.py]       最优模型结构: (8, 4)
+2026-05-19 22:03:24,890 - INFO - [plot_pl_me_structure_dual_axis.py] [4/4] 正在绘制双轴对比图表...
+2026-05-19 22:03:24,891 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-05-19 22:03:24,891 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:25,889 - INFO - [plot_pl_me_structure_dual_axis.py]       图表已保存: figures\mlp_comparison_pressure_loss.png
+2026-05-19 22:03:25,918 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-05-19 22:03:25,917 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:27,016 - INFO - [plot_pl_me_structure_dual_axis.py]       图表已保存: figures\mlp_comparison_measurement_error.png
+2026-05-19 22:03:27,038 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-05-19 22:03:27,038 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:28,696 - INFO - [plot_pl_me_structure_dual_axis.py]       图表已保存: figures\mlp_comparison_combined_objectives.png
+2026-05-19 22:03:28,716 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-05-19 22:03:28,716 - INFO - [plot_pl_me_structure_dual_axis.py] MLP结构对比可视化完成!
+2026-05-19 22:03:28,716 - INFO - [plot_pl_me_structure_dual_axis.py] 输出目录: figures
+2026-05-19 22:03:28,716 - INFO - [plot_pl_me_structure_dual_axis.py] 
+2026-05-19 22:03:28,717 - INFO - [plot_pl_me_structure_dual_axis.py] 生成图表:
+2026-05-19 22:03:28,717 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_pressure_loss.png
+2026-05-19 22:03:28,717 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_measurement_error.png
+2026-05-19 22:03:28,717 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_combined_objectives.png
+2026-05-19 22:03:28,717 - INFO - [plot_pl_me_structure_dual_axis.py] 
+2026-05-19 22:03:28,717 - INFO - [plot_pl_me_structure_dual_axis.py] 数据文件:
+2026-05-19 22:03:28,718 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_chart_data.json
+2026-05-19 22:03:28,718 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-05-19 22:03:28,718 - INFO - [plot_pl_me_structure_dual_axis.py] 
+2026-05-19 22:03:28,718 - INFO - [plot_pl_me_structure_dual_axis.py] 可视化摘要:
+2026-05-19 22:03:28,718 - INFO - [plot_pl_me_structure_dual_axis.py]   结构数量: 21
+2026-05-19 22:03:28,718 - INFO - [plot_pl_me_structure_dual_axis.py]   最优结构: (8, 4)
+2026-05-19 22:03:28,937 - INFO - 脚本 plot_pl_me_structure_dual_axis.py 执行成功
+2026-05-19 22:03:28,938 - INFO - 开始运行: plot_mlp_bar_charts.py (超时=300)
+2026-05-19 22:03:30,925 - INFO - [plot_mlp_bar_charts.py] 2026-05-19 22:03:30,925 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-05-19 22:03:30,926 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-05-19 22:03:30,927 - INFO - [plot_mlp_bar_charts.py] MLP结构对比柱状图: plot_mlp_bar_charts.py (优先使用单调性过滤后数据)
+2026-05-19 22:03:30,927 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-05-19 22:03:30,928 - INFO - [plot_mlp_bar_charts.py] 2026-05-19 22:03:30,927 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:30,928 - INFO - [plot_mlp_bar_charts.py] [1/2] 随机种子已固定为42
+2026-05-19 22:03:30,928 - INFO - [plot_mlp_bar_charts.py] [2/2] 正在加载模型对比数据...
+2026-05-19 22:03:30,931 - INFO - [plot_mlp_bar_charts.py]       已加载单调性过滤后数据: model_training\model_comparison_filtered.csv (4 个结构)
+2026-05-19 22:03:30,931 - INFO - [plot_mlp_bar_charts.py]       已加载 4 组 MLP 结构对比数据
+2026-05-19 22:03:30,932 - INFO - [plot_mlp_bar_charts.py]       最优模型结构: 4-8-4-2
+2026-05-19 22:03:30,932 - INFO - [plot_mlp_bar_charts.py] 
+2026-05-19 22:03:30,932 - INFO - [plot_mlp_bar_charts.py]     生成综合对比子图（基于过滤后数据）...
+2026-05-19 22:03:30,933 - INFO - [plot_mlp_bar_charts.py] 2026-05-19 22:03:30,933 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:32,573 - INFO - [plot_mlp_bar_charts.py]       图表已保存: figures\mlp_comparison_combined_objectives_bar.png
+2026-05-19 22:03:32,604 - INFO - [plot_mlp_bar_charts.py]     生成简洁R²对比图（基于过滤后数据）...
+2026-05-19 22:03:32,606 - INFO - [plot_mlp_bar_charts.py] 2026-05-19 22:03:32,606 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:33,329 - INFO - [plot_mlp_bar_charts.py]       图表已保存: figures\mlp_comparison_r2_only_bar.png
+2026-05-19 22:03:33,351 - INFO - [plot_mlp_bar_charts.py]     生成简洁RMSE对比图（基于过滤后数据）...
+2026-05-19 22:03:33,354 - INFO - [plot_mlp_bar_charts.py] 2026-05-19 22:03:33,354 - data_utils - INFO - 全局随机种子已固定：42
+2026-05-19 22:03:34,228 - INFO - [plot_mlp_bar_charts.py]       图表已保存: figures\mlp_comparison_rmse_only_bar.png
+2026-05-19 22:03:34,255 - INFO - [plot_mlp_bar_charts.py] 
+2026-05-19 22:03:34,255 - INFO - [plot_mlp_bar_charts.py]     生成原始全量数据（全部候选结构）柱状图...
+2026-05-19 22:03:34,259 - INFO - [plot_mlp_bar_charts.py]       提示: 原始数据缺少 total_params 列，将按结构字符串排序
+2026-05-19 22:03:35,256 - INFO - [plot_mlp_bar_charts.py]       原始全量 R² 柱状图已保存: figures\raw_all_structures_r2.png
+2026-05-19 22:03:36,241 - INFO - [plot_mlp_bar_charts.py]       原始全量 RMSE 柱状图已保存: figures\raw_all_structures_rmse.png
+2026-05-19 22:03:36,272 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-05-19 22:03:36,272 - INFO - [plot_mlp_bar_charts.py] MLP结构对比柱状图生成完成!
+2026-05-19 22:03:36,272 - INFO - [plot_mlp_bar_charts.py] 输出目录: figures
+2026-05-19 22:03:36,272 - INFO - [plot_mlp_bar_charts.py] 
+2026-05-19 22:03:36,272 - INFO - [plot_mlp_bar_charts.py] 生成柱状图:
+2026-05-19 22:03:36,272 - INFO - [plot_mlp_bar_charts.py]   - mlp_comparison_combined_objectives_bar.png (综合子图，基于过滤后数据)
+2026-05-19 22:03:36,272 - INFO - [plot_mlp_bar_charts.py]   - mlp_comparison_r2_only_bar.png (R²并列图，基于过滤后数据)
+2026-05-19 22:03:36,273 - INFO - [plot_mlp_bar_charts.py]   - mlp_comparison_rmse_only_bar.png (RMSE并列图，基于过滤后数据)
+2026-05-19 22:03:36,273 - INFO - [plot_mlp_bar_charts.py]   - raw_all_structures_r2.png (原始全量21个结构R²对比图)
+2026-05-19 22:03:36,273 - INFO - [plot_mlp_bar_charts.py]   - raw_all_structures_rmse.png (原始全量21个结构RMSE对比图)
+2026-05-19 22:03:36,273 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-05-19 22:03:36,273 - INFO - [plot_mlp_bar_charts.py] 
+2026-05-19 22:03:36,274 - INFO - [plot_mlp_bar_charts.py] 柱状图生成摘要:
+2026-05-19 22:03:36,274 - INFO - [plot_mlp_bar_charts.py]   结构数量: 4
+2026-05-19 22:03:36,274 - INFO - [plot_mlp_bar_charts.py]   最优结构: 4-8-4-2
+2026-05-19 22:03:36,471 - INFO - 脚本 plot_mlp_bar_charts.py 执行成功
+2026-05-19 22:03:36,471 - INFO - 
+======================================================================
+2026-05-19 22:03:36,472 - INFO - 执行摘要
+2026-05-19 22:03:36,472 - INFO - ======================================================================
+2026-05-19 22:03:36,472 - INFO -   ✓ prepare_data.py
+2026-05-19 22:03:36,472 - INFO -   ✓ preprocess_data.py
+2026-05-19 22:03:36,472 - INFO -   ✓ train_mlp_compare.py
+2026-05-19 22:03:36,473 - INFO -   ✓ mlp_prediction_analysis.py
+2026-05-19 22:03:36,473 - INFO -   ✓ mopso_optimize.py
+2026-05-19 22:03:36,473 - INFO -   ✓ exp_fit_pl_me.py
+2026-05-19 22:03:36,473 - INFO -   ✓ export_chart_data_to_excel.py
+2026-05-19 22:03:36,473 - INFO -   ✓ generate_paper_figures.py
+2026-05-19 22:03:36,473 - INFO -   ✓ plot_pl_me_structure_dual_axis.py
+2026-05-19 22:03:36,474 - INFO -   ✓ plot_mlp_bar_charts.py
+2026-05-19 22:03:36,474 - INFO - ----------------------------------------------------------------------
+2026-05-19 22:03:36,474 - INFO - 总计: 10 | 成功: 10 | 失败: 0
+2026-05-19 22:03:36,474 - INFO - 🎉 所有脚本执行成功！
+2026-05-19 22:03:36,474 - INFO - ======================================================================
+2026-06-08 22:08:36,944 - INFO - 工作目录: D:\A-pdf\Windsurf_30
+2026-06-08 22:08:36,946 - INFO - 开始运行: prepare_data.py (超时=300)
+2026-06-08 22:08:40,650 - INFO - [prepare_data.py] 2026-06-08 22:08:40,650 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:08:40,652 - INFO - [prepare_data.py] 未指定输入文件，自动使用: data.txt
+2026-06-08 22:08:40,652 - INFO - [prepare_data.py] ============================================================
+2026-06-08 22:08:40,652 - INFO - [prepare_data.py] 数据预处理入口: prepare_data.py (优化版)
+2026-06-08 22:08:40,652 - INFO - [prepare_data.py] ============================================================
+2026-06-08 22:08:40,654 - INFO - [prepare_data.py] 2026-06-08 22:08:40,654 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:08:40,654 - INFO - [prepare_data.py] [1/6] 随机种子已固定为42
+2026-06-08 22:08:40,654 - INFO - [prepare_data.py] [2/6] 输出目录已存在，将强制覆盖: prepared_data
+2026-06-08 22:08:40,657 - INFO - [prepare_data.py] [3/6] 正在加载原始数据: data.txt
+2026-06-08 22:08:40,662 - INFO - [prepare_data.py] 2026-06-08 22:08:40,662 - data_utils - WARNING - 检测到无列名数据，已自动分配标准列名
+2026-06-08 22:08:40,662 - INFO - [prepare_data.py] 2026-06-08 22:08:40,662 - data_utils - INFO - 数据加载完成：124行 × 6列
+2026-06-08 22:08:40,663 - INFO - [prepare_data.py]       成功加载 124 条样本，6 列数据
+2026-06-08 22:08:40,663 - INFO - [prepare_data.py] [4/6] 正在校验数据格式...
+2026-06-08 22:08:40,663 - INFO - [prepare_data.py]       数据格式校验通过
+2026-06-08 22:08:40,663 - INFO - [prepare_data.py]       特征维度: 4, 目标维度: 2
+2026-06-08 22:08:40,663 - INFO - [prepare_data.py] [5/6] 正在执行数据质量排查...
+2026-06-08 22:08:40,669 - INFO - [prepare_data.py]       总样本数: 124
+2026-06-08 22:08:40,669 - INFO - [prepare_data.py]       缺失值: {'pitch': 0, 'yaw': 0, 'T': 0, 'Re': 0, 'PL': 0, 'ME': 0} (缺失率: 0.00%)
+2026-06-08 22:08:40,669 - INFO - [prepare_data.py]       无穷值: {'pitch': 0, 'yaw': 0, 'T': 0, 'Re': 0, 'PL': 0, 'ME': 0} (无穷率: 0.00%)
+2026-06-08 22:08:40,671 - INFO - [prepare_data.py] 数据清洗报告:
+2026-06-08 22:08:40,672 - INFO - [prepare_data.py]   原始样本数: 124
+2026-06-08 22:08:40,672 - INFO - [prepare_data.py]   删除缺失值后: 124 (删除 0 个)
+2026-06-08 22:08:40,672 - INFO - [prepare_data.py]   删除无穷值后: 124 (删除 0 个)
+2026-06-08 22:08:40,672 - INFO - [prepare_data.py]   删除重复值后: 124 (删除 0 个)
+2026-06-08 22:08:40,672 - INFO - [prepare_data.py]   最终有效样本数: 124
+2026-06-08 22:08:40,673 - INFO - [prepare_data.py]       输入特征X形状: (124, 4)
+2026-06-08 22:08:40,673 - INFO - [prepare_data.py]       目标变量Y形状: (124, 2)
+2026-06-08 22:08:40,673 - INFO - [prepare_data.py]       正在生成分层标签...
+2026-06-08 22:08:40,679 - INFO - [prepare_data.py] 2026-06-08 22:08:40,679 - data_utils - INFO - 分层标签生成完成：共9个分层
+2026-06-08 22:08:40,679 - INFO - [prepare_data.py]       分层标签类别数: 9
+2026-06-08 22:08:40,679 - INFO - [prepare_data.py] [6/6] 正在生成统计报告...
+2026-06-08 22:08:40,702 - INFO - [prepare_data.py] 2026-06-08 22:08:40,702 - data_utils - INFO - 数据统计分析完成，结果已缓存
+2026-06-08 22:08:40,719 - INFO - [prepare_data.py]       正在保存处理后的数据...
+2026-06-08 22:08:40,727 - INFO - [prepare_data.py] ============================================================
+2026-06-08 22:08:40,727 - INFO - [prepare_data.py] 数据预处理完成!
+2026-06-08 22:08:40,728 - INFO - [prepare_data.py] 输出目录: prepared_data
+2026-06-08 22:08:40,728 - INFO - [prepare_data.py] 保存文件:
+2026-06-08 22:08:40,728 - INFO - [prepare_data.py]   - X_prepared.npy (输入特征)
+2026-06-08 22:08:40,728 - INFO - [prepare_data.py]   - Y_prepared.npy (目标变量)
+2026-06-08 22:08:40,728 - INFO - [prepare_data.py]   - stratified_labels.npy (分层标签)
+2026-06-08 22:08:40,728 - INFO - [prepare_data.py]   - data_prepared.csv (完整数据CSV)
+2026-06-08 22:08:40,729 - INFO - [prepare_data.py]   - statistics_report.csv (统计报告)
+2026-06-08 22:08:40,729 - INFO - [prepare_data.py]   - preparation_summary.json (处理摘要)
+2026-06-08 22:08:40,729 - INFO - [prepare_data.py] ============================================================
+2026-06-08 22:08:40,729 - INFO - [prepare_data.py] 
+2026-06-08 22:08:40,729 - INFO - [prepare_data.py] 预处理摘要:
+2026-06-08 22:08:40,729 - INFO - [prepare_data.py]   原始样本数: 124
+2026-06-08 22:08:40,730 - INFO - [prepare_data.py]   清洗后样本数: 124
+2026-06-08 22:08:40,730 - INFO - [prepare_data.py]   删除样本数: 0
+2026-06-08 22:08:40,730 - INFO - [prepare_data.py]   输出目录: prepared_data
+2026-06-08 22:08:40,950 - INFO - 脚本 prepare_data.py 执行成功
+2026-06-08 22:08:40,950 - INFO - 开始运行: preprocess_data.py (超时=300)
+2026-06-08 22:08:43,096 - INFO - [preprocess_data.py] 2026-06-08 22:08:43,096 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:08:43,097 - INFO - [preprocess_data.py] ============================================================
+2026-06-08 22:08:43,097 - INFO - [preprocess_data.py] 数据净化与标准化（最终优化版）
+2026-06-08 22:08:43,097 - INFO - [preprocess_data.py] ============================================================
+2026-06-08 22:08:43,099 - INFO - [preprocess_data.py] 2026-06-08 22:08:43,099 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:08:43,099 - INFO - [preprocess_data.py] [1/7] 随机种子已固定为42
+2026-06-08 22:08:43,099 - INFO - [preprocess_data.py] [2/7] 输出目录: preprocessed_data
+2026-06-08 22:08:43,099 - INFO - [preprocess_data.py] [3/7] 正在加载数据: ./prepared_data
+2026-06-08 22:08:43,100 - INFO - [preprocess_data.py]       原始数据: X(124, 4), Y(124, 2)
+2026-06-08 22:08:43,100 - INFO - [preprocess_data.py] 
+2026-06-08 22:08:43,100 - INFO - [preprocess_data.py] [4/7] 指数特征检测与过滤...
+2026-06-08 22:08:43,100 - INFO - [preprocess_data.py] 
+2026-06-08 22:08:43,100 - INFO - [preprocess_data.py]     [指数特征分析] PL-ME 单一指数衰减模型全局拟合
+2026-06-08 22:08:43,124 - INFO - [preprocess_data.py]     残差均值: 0.0393, 标准差: 0.0294
+2026-06-08 22:08:43,124 - INFO - [preprocess_data.py]     残差阈值 = 0.1274 (基于 3.0σ 原则)
+2026-06-08 22:08:43,124 - INFO - [preprocess_data.py]     保留样本：124 / 124 (100.0%)
+2026-06-08 22:08:44,655 - INFO - [preprocess_data.py]     图表已保存: preprocessed_data\figures\pl_me_exponential_check.png
+2026-06-08 22:08:44,655 - INFO - [preprocess_data.py]       指数过滤后: 124 / 124 (剔除 0 个)
+2026-06-08 22:08:44,655 - INFO - [preprocess_data.py] 
+2026-06-08 22:08:44,655 - INFO - [preprocess_data.py] [5/7] 双重异常过滤...
+2026-06-08 22:08:44,655 - INFO - [preprocess_data.py] 2026-06-08 22:08:44,655 - data_utils - INFO - 3σ检测完成：发现2个异常值
+2026-06-08 22:08:44,656 - INFO - [preprocess_data.py] 2026-06-08 22:08:44,656 - data_utils - INFO - IQR检测完成：发现0个异常值
+2026-06-08 22:08:44,656 - INFO - [preprocess_data.py]       输入特征异常(3σ): 2 个
+2026-06-08 22:08:44,656 - INFO - [preprocess_data.py]       目标变量异常(IQR): 0 个
+2026-06-08 22:08:44,656 - INFO - [preprocess_data.py]       异常剔除后: 122 / 124 (剔除 2 个)
+2026-06-08 22:08:44,656 - INFO - [preprocess_data.py]       总保留样本: 122 / 124 (98.4%)
+2026-06-08 22:08:44,657 - INFO - [preprocess_data.py] 
+2026-06-08 22:08:44,657 - INFO - [preprocess_data.py] [6/7] 分层划分训练/测试集...
+2026-06-08 22:08:44,658 - INFO - [preprocess_data.py]       训练集: 85 样本 (69.7%)
+2026-06-08 22:08:44,658 - INFO - [preprocess_data.py]       测试集: 37 样本 (30.3%)
+2026-06-08 22:08:44,659 - INFO - [preprocess_data.py] 
+2026-06-08 22:08:44,659 - INFO - [preprocess_data.py] [7/7] 独立标准化...
+2026-06-08 22:08:44,661 - INFO - [preprocess_data.py]       输入标准化完成: 均值=[2.13529000e+01 9.88200000e-01 3.06909100e+02 1.45744605e+04], 标准差=[16.9669 26.021   2.3558 46.1554]
+2026-06-08 22:08:44,661 - INFO - [preprocess_data.py]       输出标准化完成: 均值=[5.899223e+02 3.522000e-01], 标准差=[175.8714   0.2726]
+2026-06-08 22:08:44,661 - INFO - [preprocess_data.py] 
+2026-06-08 22:08:44,661 - INFO - [preprocess_data.py]       标准化后极端值检查:
+2026-06-08 22:08:44,661 - INFO - [preprocess_data.py] 
+2026-06-08 22:08:44,662 - INFO - [preprocess_data.py]       保存数据文件...
+2026-06-08 22:08:44,681 - INFO - [preprocess_data.py]     预处理报告已保存: preprocessed_data\preprocessing_report.json
+2026-06-08 22:08:44,681 - INFO - [preprocess_data.py] 
+2026-06-08 22:08:44,681 - INFO - [preprocess_data.py] ============================================================
+2026-06-08 22:08:44,682 - INFO - [preprocess_data.py] ✅ 数据净化与标准化完成!
+2026-06-08 22:08:44,682 - INFO - [preprocess_data.py]    输出目录: preprocessed_data
+2026-06-08 22:08:44,682 - INFO - [preprocess_data.py] ============================================================
+2026-06-08 22:08:44,682 - INFO - [preprocess_data.py] 
+2026-06-08 22:08:44,682 - INFO - [preprocess_data.py] 最终结果: 训练集 85 样本, 测试集 37 样本
+2026-06-08 22:08:44,970 - INFO - 脚本 preprocess_data.py 执行成功
+2026-06-08 22:08:44,970 - INFO - 开始运行: train_mlp_compare.py (超时=300)
+2026-06-08 22:08:47,789 - INFO - [train_mlp_compare.py] 2026-06-08 22:08:47,788 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:08:47,797 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-08 22:08:47,797 - INFO - [train_mlp_compare.py] MLP模型训练与筛选: train_mlp_compare.py (改进版 - 取消样本量限制)
+2026-06-08 22:08:47,797 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-08 22:08:47,798 - INFO - [train_mlp_compare.py] 2026-06-08 22:08:47,798 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:08:47,799 - INFO - [train_mlp_compare.py] [1/7] 随机种子已固定为42
+2026-06-08 22:08:47,799 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:47,799 - INFO - [train_mlp_compare.py] [2/7] 正在加载预处理数据...
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py]       训练集: (85, 4) (85 samples)
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py]       测试集: (37, 4) (37 samples)
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py]       输入维度: 4, 输出维度: 2
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py]       使用全部候选结构：21 个（已取消样本量限制）
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py] [3/7] 自适应网络结构选择...
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py]       训练样本数: 85
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py]       候选结构数: 21
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py] [4/7] 批量训练21组MLP模型...
+2026-06-08 22:08:47,801 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:47,802 - INFO - [train_mlp_compare.py]     模型 1/21: 结构 (2, 2)
+2026-06-08 22:08:48,284 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 209
+2026-06-08 22:08:48,284 - INFO - [train_mlp_compare.py]       训练R²: PL=0.5242, ME=0.5938
+2026-06-08 22:08:48,284 - INFO - [train_mlp_compare.py]       测试R²: PL=0.5859, ME=0.5776
+2026-06-08 22:08:48,284 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:48,284 - INFO - [train_mlp_compare.py]     模型 2/21: 结构 (2, 3)
+2026-06-08 22:08:51,009 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1163
+2026-06-08 22:08:51,009 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9603, ME=0.9630
+2026-06-08 22:08:51,009 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9691, ME=0.9529
+2026-06-08 22:08:51,009 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:51,010 - INFO - [train_mlp_compare.py]     模型 3/21: 结构 (2, 4)
+2026-06-08 22:08:53,115 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 904
+2026-06-08 22:08:53,115 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9534, ME=0.9609
+2026-06-08 22:08:53,116 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9675, ME=0.9589
+2026-06-08 22:08:53,116 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:53,116 - INFO - [train_mlp_compare.py]     模型 4/21: 结构 (4, 2)
+2026-06-08 22:08:55,766 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1173
+2026-06-08 22:08:55,766 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9710, ME=0.9320
+2026-06-08 22:08:55,766 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9748, ME=0.9148
+2026-06-08 22:08:55,766 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:55,766 - INFO - [train_mlp_compare.py]     模型 5/21: 结构 (4, 3)
+2026-06-08 22:08:57,522 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 746
+2026-06-08 22:08:57,522 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9593, ME=0.9518
+2026-06-08 22:08:57,522 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9729, ME=0.9456
+2026-06-08 22:08:57,523 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:57,523 - INFO - [train_mlp_compare.py]     模型 6/21: 结构 (4, 4)
+2026-06-08 22:08:59,888 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1036
+2026-06-08 22:08:59,888 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9841, ME=0.9862
+2026-06-08 22:08:59,888 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9840, ME=0.9777
+2026-06-08 22:08:59,888 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:08:59,888 - INFO - [train_mlp_compare.py]     模型 7/21: 结构 (6, 2)
+2026-06-08 22:09:00,115 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 97
+2026-06-08 22:09:00,115 - INFO - [train_mlp_compare.py]       训练R²: PL=0.5247, ME=0.5973
+2026-06-08 22:09:00,115 - INFO - [train_mlp_compare.py]       测试R²: PL=0.5519, ME=0.5083
+2026-06-08 22:09:00,115 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:00,115 - INFO - [train_mlp_compare.py]     模型 8/21: 结构 (6, 3)
+2026-06-08 22:09:01,842 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 747
+2026-06-08 22:09:01,842 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9771, ME=0.9740
+2026-06-08 22:09:01,842 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9700, ME=0.9584
+2026-06-08 22:09:01,842 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:01,842 - INFO - [train_mlp_compare.py]     模型 9/21: 结构 (6, 4)
+2026-06-08 22:09:03,116 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 543
+2026-06-08 22:09:03,117 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9766, ME=0.9730
+2026-06-08 22:09:03,117 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9848, ME=0.9700
+2026-06-08 22:09:03,117 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:03,117 - INFO - [train_mlp_compare.py]     模型 10/21: 结构 (8, 2)
+2026-06-08 22:09:04,817 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 735
+2026-06-08 22:09:04,818 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9635, ME=0.9690
+2026-06-08 22:09:04,818 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9706, ME=0.9676
+2026-06-08 22:09:04,818 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:04,818 - INFO - [train_mlp_compare.py]     模型 11/21: 结构 (8, 3)
+2026-06-08 22:09:06,921 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 925
+2026-06-08 22:09:06,921 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9872, ME=0.9771
+2026-06-08 22:09:06,922 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9830, ME=0.9727
+2026-06-08 22:09:06,922 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:06,922 - INFO - [train_mlp_compare.py]     模型 12/21: 结构 (8, 4)
+2026-06-08 22:09:09,281 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1021
+2026-06-08 22:09:09,282 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9849, ME=0.9699
+2026-06-08 22:09:09,282 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9824, ME=0.9302
+2026-06-08 22:09:09,282 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:09,282 - INFO - [train_mlp_compare.py]     模型 13/21: 结构 (10, 2)
+2026-06-08 22:09:10,876 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 693
+2026-06-08 22:09:10,876 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9795, ME=0.9786
+2026-06-08 22:09:10,876 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9861, ME=0.9659
+2026-06-08 22:09:10,876 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:10,876 - INFO - [train_mlp_compare.py]     模型 14/21: 结构 (10, 3)
+2026-06-08 22:09:12,991 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 889
+2026-06-08 22:09:12,991 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9904, ME=0.9886
+2026-06-08 22:09:12,991 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9871, ME=0.9811
+2026-06-08 22:09:12,991 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:12,991 - INFO - [train_mlp_compare.py]     模型 15/21: 结构 (10, 4)
+2026-06-08 22:09:13,535 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 221
+2026-06-08 22:09:13,535 - INFO - [train_mlp_compare.py]       训练R²: PL=0.8949, ME=0.9299
+2026-06-08 22:09:13,535 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9212, ME=0.9081
+2026-06-08 22:09:13,535 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:13,535 - INFO - [train_mlp_compare.py]     模型 16/21: 结构 (12, 2)
+2026-06-08 22:09:14,773 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 531
+2026-06-08 22:09:14,774 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9836, ME=0.9795
+2026-06-08 22:09:14,774 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9644, ME=0.9468
+2026-06-08 22:09:14,774 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:14,774 - INFO - [train_mlp_compare.py]     模型 17/21: 结构 (12, 3)
+2026-06-08 22:09:17,956 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1358
+2026-06-08 22:09:17,957 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9824, ME=0.9821
+2026-06-08 22:09:17,957 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9797, ME=0.9774
+2026-06-08 22:09:17,957 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:17,957 - INFO - [train_mlp_compare.py]     模型 18/21: 结构 (12, 4)
+2026-06-08 22:09:20,396 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1060
+2026-06-08 22:09:20,396 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9717, ME=0.9739
+2026-06-08 22:09:20,396 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9792, ME=0.9688
+2026-06-08 22:09:20,396 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:20,397 - INFO - [train_mlp_compare.py]     模型 19/21: 结构 (14, 2)
+2026-06-08 22:09:20,600 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 86
+2026-06-08 22:09:20,601 - INFO - [train_mlp_compare.py]       训练R²: PL=0.3621, ME=0.4646
+2026-06-08 22:09:20,601 - INFO - [train_mlp_compare.py]       测试R²: PL=0.5358, ME=0.4143
+2026-06-08 22:09:20,601 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:20,601 - INFO - [train_mlp_compare.py]     模型 20/21: 结构 (14, 3)
+2026-06-08 22:09:21,473 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 375
+2026-06-08 22:09:21,474 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9671, ME=0.9689
+2026-06-08 22:09:21,474 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9677, ME=0.9530
+2026-06-08 22:09:21,474 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:21,474 - INFO - [train_mlp_compare.py]     模型 21/21: 结构 (14, 4)
+2026-06-08 22:09:22,525 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 451
+2026-06-08 22:09:22,526 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9852, ME=0.9768
+2026-06-08 22:09:22,526 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9810, ME=0.9345
+2026-06-08 22:09:22,526 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:22,526 - INFO - [train_mlp_compare.py] [5/7] 单调性过滤 + 三级筛选最优模型...
+2026-06-08 22:09:22,527 - INFO - [train_mlp_compare.py]       [第0级] 应用单调性约束（R²↑, RMSE↓）...
+2026-06-08 22:09:22,534 - INFO - [train_mlp_compare.py]       单调性过滤前: 21 个结构
+2026-06-08 22:09:22,534 - INFO - [train_mlp_compare.py]       单调性过滤后: 4 个结构
+2026-06-08 22:09:22,534 - INFO - [train_mlp_compare.py]       移除的结构: {'(6, 4)', '(12, 2)', '(12, 3)', '(8, 4)', '(10, 2)', '(6, 3)', '(8, 3)', '(4, 2)', '(6, 2)', '(14, 2)', '(10, 4)', '(12, 4)', '(14, 3)', '(14, 4)', '(2, 4)', '(4, 3)', '(8, 2)'}
+2026-06-08 22:09:22,535 - INFO - [train_mlp_compare.py]       [第1级] PL测试R²最高的前3个模型:
+2026-06-08 22:09:22,535 - INFO - [train_mlp_compare.py]         - 结构(10, 3): PL_R²=0.9871, ME_R²=0.9811, 收敛=True
+2026-06-08 22:09:22,536 - INFO - [train_mlp_compare.py]         - 结构(4, 4): PL_R²=0.9840, ME_R²=0.9777, 收敛=True
+2026-06-08 22:09:22,536 - INFO - [train_mlp_compare.py]         - 结构(2, 3): PL_R²=0.9691, ME_R²=0.9529, 收敛=True
+2026-06-08 22:09:22,536 - INFO - [train_mlp_compare.py]       [第2级] 其中已收敛模型: 3个
+2026-06-08 22:09:22,537 - INFO - [train_mlp_compare.py]       [第3级] 最终选择ME预测最好的模型: 结构(10, 3)
+2026-06-08 22:09:22,537 - INFO - [train_mlp_compare.py]         → PL测试R²=0.9871, ME测试R²=0.9811
+2026-06-08 22:09:22,537 - INFO - [train_mlp_compare.py]       ✓ 最优模型结构: (10, 3)
+2026-06-08 22:09:22,537 - INFO - [train_mlp_compare.py]       ✓ PL测试R²: 0.9871
+2026-06-08 22:09:22,537 - INFO - [train_mlp_compare.py]       ✓ ME测试R²: 0.9811
+2026-06-08 22:09:22,537 - INFO - [train_mlp_compare.py]       ✓ 收敛状态: 已收敛
+2026-06-08 22:09:22,537 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:22,537 - INFO - [train_mlp_compare.py] [6/7] 正在保存模型和对比数据...
+2026-06-08 22:09:22,544 - INFO - [train_mlp_compare.py]       ✓ 原始模型对比表: model_training\model_comparison.csv (包含成功训练的 21 个结构)
+2026-06-08 22:09:22,547 - INFO - [train_mlp_compare.py]       ✓ 单调性过滤后对比表: model_training\model_comparison_filtered.csv
+2026-06-08 22:09:22,567 - INFO - [train_mlp_compare.py]       ✓ 最优模型: model_training\best_mlp_model.pkl
+2026-06-08 22:09:22,567 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:22,568 - INFO - [train_mlp_compare.py] [附加] 绘制单调性曲线...
+2026-06-08 22:09:22,570 - INFO - [train_mlp_compare.py]       将标注被排除的最后一个结构: (14, 4) (参数量 140)
+2026-06-08 22:09:25,154 - INFO - [train_mlp_compare.py]       原始单调性曲线已保存至: figures
+2026-06-08 22:09:26,970 - INFO - [train_mlp_compare.py]       含末点标注的单调性曲线已保存至: figures (文件名含 _with_excluded)
+2026-06-08 22:09:26,971 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:26,971 - INFO - [train_mlp_compare.py] [7/7] 正在生成训练总结...
+2026-06-08 22:09:26,974 - INFO - [train_mlp_compare.py]       ✓ 训练总结: model_training\training_summary.json
+2026-06-08 22:09:26,975 - INFO - [train_mlp_compare.py]       ✓ 全局最优结构已导出: model_training\optimal_structure.json
+2026-06-08 22:09:26,975 - INFO - [train_mlp_compare.py]         结构: 4-10-3-2, 参数量: 91
+2026-06-08 22:09:26,976 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:26,976 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-08 22:09:26,976 - INFO - [train_mlp_compare.py] MLP模型训练与筛选完成!
+2026-06-08 22:09:26,976 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-08 22:09:26,976 - INFO - [train_mlp_compare.py] 输出目录: model_training
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py] 核心输出文件:
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py]   ✓ optimal_structure.json
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py]   ✓ best_mlp_model.pkl
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py]   ✓ model_comparison.csv (成功训练的模型)
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py]   ✓ model_comparison_filtered.csv (单调过滤后)
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py]   ✓ training_summary.json
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py]   ✓ best_model_loss_curve.npy
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py]   ✓ paper_description.txt
+2026-06-08 22:09:26,977 - INFO - [train_mlp_compare.py]   ✓ figures/monotonicity_curve_*.png
+2026-06-08 22:09:26,978 - INFO - [train_mlp_compare.py]   ✓ figures/monotonicity_curve_*_with_excluded.png (若存在被排除末点)
+2026-06-08 22:09:26,978 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-08 22:09:26,978 - INFO - [train_mlp_compare.py] 
+2026-06-08 22:09:26,978 - INFO - [train_mlp_compare.py] 最优模型摘要:
+2026-06-08 22:09:26,978 - INFO - [train_mlp_compare.py]   结构: (10, 3)
+2026-06-08 22:09:26,979 - INFO - [train_mlp_compare.py]   测试R²(PL): 0.9871
+2026-06-08 22:09:26,979 - INFO - [train_mlp_compare.py]   测试R²(ME): 0.9811
+2026-06-08 22:09:26,979 - INFO - [train_mlp_compare.py]   收敛: True
+2026-06-08 22:09:27,244 - INFO - 脚本 train_mlp_compare.py 执行成功
+2026-06-08 22:09:27,244 - INFO - 开始运行: mlp_prediction_analysis.py (超时=300)
+2026-06-08 22:09:29,447 - INFO - [mlp_prediction_analysis.py] 2026-06-08 22:09:29,447 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:09:29,448 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-06-08 22:09:29,448 - INFO - [mlp_prediction_analysis.py] MLP模型性能验证: mlp_prediction_analysis.py (优化版)
+2026-06-08 22:09:29,449 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-06-08 22:09:29,450 - INFO - [mlp_prediction_analysis.py] 2026-06-08 22:09:29,449 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:09:29,450 - INFO - [mlp_prediction_analysis.py] [1/7] 随机种子已固定为42
+2026-06-08 22:09:29,450 - INFO - [mlp_prediction_analysis.py]       最优模型结构: 4-10-3-2 (参数量 91)
+2026-06-08 22:09:29,450 - INFO - [mlp_prediction_analysis.py] [2/7] 正在加载模型和数据...
+2026-06-08 22:09:29,468 - INFO - [mlp_prediction_analysis.py]       训练样本: 85
+2026-06-08 22:09:29,468 - INFO - [mlp_prediction_analysis.py]       测试样本: 37
+2026-06-08 22:09:29,468 - INFO - [mlp_prediction_analysis.py]       检查数据有效性...
+2026-06-08 22:09:29,469 - INFO - [mlp_prediction_analysis.py] [3/7] 正在执行模型预测...
+2026-06-08 22:09:29,469 - INFO - [mlp_prediction_analysis.py]       预测完成，已反归一化
+2026-06-08 22:09:29,470 - INFO - [mlp_prediction_analysis.py] [4/7] 正在计算评估指标...
+2026-06-08 22:09:29,480 - INFO - [mlp_prediction_analysis.py]       训练集 R² (PL/ME): 0.9904/0.9886
+2026-06-08 22:09:29,481 - INFO - [mlp_prediction_analysis.py]       测试集 R² (PL/ME): 0.9871/0.9811
+2026-06-08 22:09:29,481 - INFO - [mlp_prediction_analysis.py] [5/7] 正在执行分层误差分析...
+2026-06-08 22:09:29,536 - INFO - [mlp_prediction_analysis.py]       训练集有效分层: 9
+2026-06-08 22:09:29,537 - INFO - [mlp_prediction_analysis.py]       测试集有效分层: 8
+2026-06-08 22:09:29,537 - INFO - [mlp_prediction_analysis.py] [6/7] 正在生成验证图表...
+2026-06-08 22:09:29,538 - INFO - [mlp_prediction_analysis.py] 2026-06-08 22:09:29,538 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:09:29,786 - INFO - [mlp_prediction_analysis.py]       PL: 训练集剔除0个异常点，测试集剔除1个异常点
+2026-06-08 22:09:29,795 - INFO - [mlp_prediction_analysis.py]       ME: 训练集剔除37个异常点，测试集剔除15个异常点
+2026-06-08 22:09:30,912 - INFO - [mlp_prediction_analysis.py]       图表已保存: validation_results\figures\prediction_comparison.png
+2026-06-08 22:09:31,434 - INFO - [mlp_prediction_analysis.py]       有效数据已导出Excel: validation_results\figures\prediction_comparison_valid_data.xlsx
+2026-06-08 22:09:31,436 - INFO - [mlp_prediction_analysis.py] 2026-06-08 22:09:31,436 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:09:33,688 - INFO - [mlp_prediction_analysis.py]       图表已保存: validation_results\figures\residual_analysis.png
+2026-06-08 22:09:33,721 - INFO - [mlp_prediction_analysis.py] [7/7] 正在保存验证结果...
+2026-06-08 22:09:33,731 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-06-08 22:09:33,731 - INFO - [mlp_prediction_analysis.py] MLP模型验证完成!
+2026-06-08 22:09:33,731 - INFO - [mlp_prediction_analysis.py] 输出目录: validation_results
+2026-06-08 22:09:33,731 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-06-08 22:09:33,732 - INFO - [mlp_prediction_analysis.py] 
+2026-06-08 22:09:33,732 - INFO - [mlp_prediction_analysis.py] 验证摘要:
+2026-06-08 22:09:33,732 - INFO - [mlp_prediction_analysis.py]   训练集 R² (PL): 0.9904
+2026-06-08 22:09:33,732 - INFO - [mlp_prediction_analysis.py]   测试集 R² (PL): 0.9871
+2026-06-08 22:09:33,732 - INFO - [mlp_prediction_analysis.py]   训练集 R² (ME): 0.9886
+2026-06-08 22:09:33,732 - INFO - [mlp_prediction_analysis.py]   测试集 R² (ME): 0.9811
+2026-06-08 22:09:33,997 - INFO - 脚本 mlp_prediction_analysis.py 执行成功
+2026-06-08 22:09:33,998 - INFO - 开始运行: mopso_optimize.py (超时=300)
+2026-06-08 22:09:36,152 - INFO - [mopso_optimize.py] 2026-06-08 22:09:36,152 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:09:36,153 - INFO - [mopso_optimize.py] ============================================================
+2026-06-08 22:09:36,153 - INFO - [mopso_optimize.py] 双目标MOPSO优化：PL & ME 最小化（ME允许负值，符合测量残差定义）
+2026-06-08 22:09:36,153 - INFO - [mopso_optimize.py] ============================================================
+2026-06-08 22:09:36,154 - INFO - [mopso_optimize.py] 2026-06-08 22:09:36,154 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:09:36,154 - INFO - [mopso_optimize.py] [1/7] 随机种子已固定
+2026-06-08 22:09:36,154 - INFO - [mopso_optimize.py] [2/7] 加载模型、标准化器、干净数据
+2026-06-08 22:09:36,169 - INFO - [mopso_optimize.py]       干净工况数量：122
+2026-06-08 22:09:36,171 - INFO - [mopso_optimize.py]       标准化器已保存至 optimization_results
+2026-06-08 22:09:36,171 - INFO - [mopso_optimize.py] [3/7] 设置优化边界
+2026-06-08 22:09:36,171 - INFO - [mopso_optimize.py]       边界方法: 基于极值扩展 5.0%
+2026-06-08 22:09:36,171 - INFO - [mopso_optimize.py]         pitch : [-2.25, 47.25]
+2026-06-08 22:09:36,171 - INFO - [mopso_optimize.py]         yaw   : [-49.50, 49.50]
+2026-06-08 22:09:36,172 - INFO - [mopso_optimize.py]         T     : [302.65, 310.05]
+2026-06-08 22:09:36,172 - INFO - [mopso_optimize.py]         Re    : [14470.93, 14748.57]
+2026-06-08 22:09:36,172 - INFO - [mopso_optimize.py] [4/7] 定义批量目标函数（高速预测，ME保留原始值）
+2026-06-08 22:09:36,172 - INFO - [mopso_optimize.py] [5/7] 启动MOPSO优化
+2026-06-08 22:09:36,172 - INFO - [mopso_optimize.py]       粒子数: 100, 最大迭代: 200
+2026-06-08 22:09:36,172 - INFO - [mopso_optimize.py]       自适应权重: 0.9 → 0.4
+2026-06-08 22:09:36,172 - INFO - [mopso_optimize.py]       自适应变异率: 0.2 → 0.05
+2026-06-08 22:09:36,172 - INFO - [mopso_optimize.py]       档案最大容量: 1000
+2026-06-08 22:09:36,172 - INFO - [mopso_optimize.py]       早停耐心: 30 代, 容忍度: 0.0001
+2026-06-08 22:09:36,898 - INFO - [mopso_optimize.py]         迭代  10 | 档案大小= 122 | avg PL=531.21 avg ME=0.3705
+2026-06-08 22:09:38,179 - INFO - [mopso_optimize.py]         迭代  20 | 档案大小= 216 | avg PL=421.70 avg ME=0.5146
+2026-06-08 22:09:39,960 - INFO - [mopso_optimize.py]         迭代  30 | 档案大小= 318 | avg PL=434.36 avg ME=0.5044
+2026-06-08 22:09:42,392 - INFO - [mopso_optimize.py]         迭代  40 | 档案大小= 437 | avg PL=410.70 avg ME=0.5351
+2026-06-08 22:09:45,276 - INFO - [mopso_optimize.py]         迭代  50 | 档案大小= 529 | avg PL=389.64 avg ME=0.5626
+2026-06-08 22:09:48,846 - INFO - [mopso_optimize.py]         迭代  60 | 档案大小= 644 | avg PL=381.03 avg ME=0.5741
+2026-06-08 22:09:52,935 - INFO - [mopso_optimize.py]         迭代  70 | 档案大小= 744 | avg PL=375.14 avg ME=0.5831
+2026-06-08 22:09:57,586 - INFO - [mopso_optimize.py]         迭代  80 | 档案大小= 844 | avg PL=383.66 avg ME=0.5739
+2026-06-08 22:10:03,101 - INFO - [mopso_optimize.py]         迭代  90 | 档案大小= 954 | avg PL=386.88 avg ME=0.5714
+2026-06-08 22:10:09,563 - INFO - [mopso_optimize.py]         ⏹ 早停触发：连续30代档案平均适应度无明显改进
+2026-06-08 22:10:09,563 - INFO - [mopso_optimize.py]         🔚 优化完成，最终Pareto解数量：1000
+2026-06-08 22:10:09,563 - INFO - [mopso_optimize.py] [6/7] 可选数据清洗
+2026-06-08 22:10:09,564 - INFO - [mopso_optimize.py]       跳过异常值清洗（clean_outliers=False）
+2026-06-08 22:10:09,564 - INFO - [mopso_optimize.py]       最终解集：1000个
+2026-06-08 22:10:09,564 - INFO - [mopso_optimize.py]       PL范围：-74.54 ~ 858.01
+2026-06-08 22:10:09,564 - INFO - [mopso_optimize.py]       ME范围：0.0047 ~ 1.1996
+2026-06-08 22:10:09,565 - INFO - [mopso_optimize.py]       ME含负值：否
+2026-06-08 22:10:09,565 - INFO - [mopso_optimize.py] [7/7] Pareto决策（LINMAP + TOPSIS）
+2026-06-08 22:10:09,565 - INFO - [mopso_optimize.py]       LINMAP 推荐：PL=-74.54  ME=1.1996
+2026-06-08 22:10:09,566 - INFO - [mopso_optimize.py]       TOPSIS 推荐：PL=412.34  ME=0.3652
+2026-06-08 22:10:09,566 - INFO - [mopso_optimize.py]       正在保存结果...
+2026-06-08 22:10:09,595 - INFO - [mopso_optimize.py] ============================================================
+2026-06-08 22:10:09,595 - INFO - [mopso_optimize.py] ✅ MOPSO 优化完成！
+2026-06-08 22:10:09,595 - INFO - [mopso_optimize.py] 📊 Pareto 解数量：1000
+2026-06-08 22:10:09,595 - INFO - [mopso_optimize.py] 📉 PL 范围：-74.54 ~ 858.01
+2026-06-08 22:10:09,596 - INFO - [mopso_optimize.py] 📉 ME 范围：0.0047 ~ 1.1996
+2026-06-08 22:10:09,596 - INFO - [mopso_optimize.py] ============================================================
+2026-06-08 22:10:09,596 - INFO - [mopso_optimize.py] 
+2026-06-08 22:10:09,596 - INFO - [mopso_optimize.py] 优化完成！Pareto解集：1000个
+2026-06-08 22:10:09,813 - INFO - 脚本 mopso_optimize.py 执行成功
+2026-06-08 22:10:09,814 - INFO - 开始运行: exp_fit_pl_me.py (超时=300)
+2026-06-08 22:10:11,967 - INFO - [exp_fit_pl_me.py] 2026-06-08 22:10:11,967 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:10:11,969 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-06-08 22:10:11,969 - INFO - [exp_fit_pl_me.py] 双目标关联量化: 优化指数拟合（支持稳健模式）
+2026-06-08 22:10:11,970 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-06-08 22:10:11,971 - INFO - [exp_fit_pl_me.py] 2026-06-08 22:10:11,971 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:11,971 - INFO - [exp_fit_pl_me.py] [1/7] 随机种子已固定为42
+2026-06-08 22:10:11,971 - INFO - [exp_fit_pl_me.py] [2/7] 正在加载拟合数据...
+2026-06-08 22:10:11,976 - INFO - [exp_fit_pl_me.py]       数据样本数: 1000, 来源: Pareto前沿
+2026-06-08 22:10:11,976 - INFO - [exp_fit_pl_me.py] [3/7] 数据净化（可选）...
+2026-06-08 22:10:11,976 - INFO - [exp_fit_pl_me.py]       跳过异常剔除 (clean_outliers=False)
+2026-06-08 22:10:11,976 - INFO - [exp_fit_pl_me.py] [4/7] 正在执行指数拟合（改进算法）...
+2026-06-08 22:10:12,045 - INFO - [exp_fit_pl_me.py]       正向拟合 R² = 0.9993 (合格阈值 0.8)
+2026-06-08 22:10:12,045 - INFO - [exp_fit_pl_me.py]       反向拟合 R² = 0.9970
+2026-06-08 22:10:12,045 - INFO - [exp_fit_pl_me.py] [5/7] 正在生成拟合图表...
+2026-06-08 22:10:12,047 - INFO - [exp_fit_pl_me.py] 2026-06-08 22:10:12,047 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:12,975 - INFO - [exp_fit_pl_me.py]       图表已保存: fitting_results\figures\pl_me_fitting_curve_pl_x_me_y.png
+2026-06-08 22:10:12,977 - INFO - [exp_fit_pl_me.py] 2026-06-08 22:10:12,977 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:13,926 - INFO - [exp_fit_pl_me.py]       图表已保存: fitting_results\figures\pl_me_fitting_curve_me_x_pl_y.png
+2026-06-08 22:10:13,927 - INFO - [exp_fit_pl_me.py] [6/7] 正在保存拟合结果...
+2026-06-08 22:10:13,928 - INFO - [exp_fit_pl_me.py]       拟合参数已保存: fitting_results\fitting_parameters.json
+2026-06-08 22:10:13,942 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-06-08 22:10:13,943 - INFO - [exp_fit_pl_me.py] ✅ 双目标关联量化完成（优化版）
+2026-06-08 22:10:13,943 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-06-08 22:10:13,943 - INFO - [exp_fit_pl_me.py] 
+2026-06-08 22:10:13,943 - INFO - [exp_fit_pl_me.py] 正向拟合 R² = 0.9993
+2026-06-08 22:10:14,383 - INFO - 脚本 exp_fit_pl_me.py 执行成功
+2026-06-08 22:10:14,384 - INFO - 开始运行: export_chart_data_to_excel.py (超时=300)
+2026-06-08 22:10:16,490 - INFO - [export_chart_data_to_excel.py] 2026-06-08 22:10:16,489 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:10:16,491 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-06-08 22:10:16,491 - INFO - [export_chart_data_to_excel.py] 数据汇总导出: export_chart_data_to_excel.py (最终优化版)
+2026-06-08 22:10:16,491 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-06-08 22:10:16,493 - INFO - [export_chart_data_to_excel.py] 2026-06-08 22:10:16,493 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:16,493 - INFO - [export_chart_data_to_excel.py] [1/2] 随机种子已固定为42
+2026-06-08 22:10:16,493 - INFO - [export_chart_data_to_excel.py] [2/2] 正在收集项目数据...
+2026-06-08 22:10:16,493 - INFO - [export_chart_data_to_excel.py]     收集MLP模型对比数据...
+2026-06-08 22:10:16,497 - INFO - [export_chart_data_to_excel.py]     收集训练总结数据...
+2026-06-08 22:10:16,500 - INFO - [export_chart_data_to_excel.py]     收集验证指标数据...
+2026-06-08 22:10:16,502 - INFO - [export_chart_data_to_excel.py]     收集Pareto最优解集...
+2026-06-08 22:10:16,506 - INFO - [export_chart_data_to_excel.py]     收集推荐工况数据...
+2026-06-08 22:10:16,507 - INFO - [export_chart_data_to_excel.py]     收集PL-ME拟合数据...
+2026-06-08 22:10:16,512 - INFO - [export_chart_data_to_excel.py]     收集预处理统计数据...
+2026-06-08 22:10:16,513 - INFO - [export_chart_data_to_excel.py]     收集最优模型结构...
+2026-06-08 22:10:16,515 - INFO - [export_chart_data_to_excel.py] 
+2026-06-08 22:10:16,515 - INFO - [export_chart_data_to_excel.py] 数据收集汇总:
+2026-06-08 22:10:16,515 - INFO - [export_chart_data_to_excel.py]   - MLP模型对比: 21行
+2026-06-08 22:10:16,515 - INFO - [export_chart_data_to_excel.py]   - 训练_best_model: 1行
+2026-06-08 22:10:16,515 - INFO - [export_chart_data_to_excel.py]   - 训练_training_config: 1行
+2026-06-08 22:10:16,515 - INFO - [export_chart_data_to_excel.py]   - 训练_selection_criteria: 1行
+2026-06-08 22:10:16,515 - INFO - [export_chart_data_to_excel.py]   - 训练_all_models_top10: 4行
+2026-06-08 22:10:16,515 - INFO - [export_chart_data_to_excel.py]   - 验证_train_metrics: 1行
+2026-06-08 22:10:16,515 - INFO - [export_chart_data_to_excel.py]   - 验证_test_metrics: 1行
+2026-06-08 22:10:16,516 - INFO - [export_chart_data_to_excel.py]   - 验证_train_stratified: 9行
+2026-06-08 22:10:16,516 - INFO - [export_chart_data_to_excel.py]   - 验证_test_stratified: 8行
+2026-06-08 22:10:16,516 - INFO - [export_chart_data_to_excel.py]   - Pareto最优解: 1000行
+2026-06-08 22:10:16,516 - INFO - [export_chart_data_to_excel.py]   - 推荐工况: 2行
+2026-06-08 22:10:16,516 - INFO - [export_chart_data_to_excel.py]   - 拟合_forward_fit_details: 1行
+2026-06-08 22:10:16,516 - INFO - [export_chart_data_to_excel.py]   - 拟合_reverse_fit_details: 1行
+2026-06-08 22:10:16,517 - INFO - [export_chart_data_to_excel.py]   - 拟合_fitting_data: 1000行
+2026-06-08 22:10:16,517 - INFO - [export_chart_data_to_excel.py]   - 预处理_basic_stats: 1行
+2026-06-08 22:10:16,517 - INFO - [export_chart_data_to_excel.py]   - 预处理_exponential_analysis: 1行
+2026-06-08 22:10:16,517 - INFO - [export_chart_data_to_excel.py]   - 预处理_outlier_statistics: 1行
+2026-06-08 22:10:16,517 - INFO - [export_chart_data_to_excel.py]   - 预处理_standardization: 6行
+2026-06-08 22:10:16,517 - INFO - [export_chart_data_to_excel.py]   - 预处理_used_parameters: 1行
+2026-06-08 22:10:16,517 - INFO - [export_chart_data_to_excel.py]   - 最优结构: 1行
+2026-06-08 22:10:16,517 - INFO - [export_chart_data_to_excel.py] 
+2026-06-08 22:10:16,517 - INFO - [export_chart_data_to_excel.py] 正在生成Excel文件: project_summary.xlsx...
+2026-06-08 22:10:16,852 - INFO - [export_chart_data_to_excel.py]       已创建工作表: MLP模型对比
+2026-06-08 22:10:16,855 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_best_model
+2026-06-08 22:10:16,859 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_training_config
+2026-06-08 22:10:16,860 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_selection_criteria
+2026-06-08 22:10:16,864 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_all_models_top10
+2026-06-08 22:10:16,866 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_train_metrics
+2026-06-08 22:10:16,869 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_test_metrics
+2026-06-08 22:10:16,871 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_train_stratified
+2026-06-08 22:10:16,873 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_test_stratified
+2026-06-08 22:10:16,912 - INFO - [export_chart_data_to_excel.py]       已创建工作表: Pareto最优解
+2026-06-08 22:10:16,914 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 推荐工况
+2026-06-08 22:10:16,916 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 拟合_forward_fit_details
+2026-06-08 22:10:16,917 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 拟合_reverse_fit_details
+2026-06-08 22:10:16,930 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 拟合_fitting_data
+2026-06-08 22:10:16,933 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_basic_stats
+2026-06-08 22:10:16,936 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_exponential_analysis
+2026-06-08 22:10:16,937 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_outlier_statistics
+2026-06-08 22:10:16,938 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_standardization
+2026-06-08 22:10:16,939 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_used_parameters
+2026-06-08 22:10:16,942 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 最优结构
+2026-06-08 22:10:17,174 - INFO - [export_chart_data_to_excel.py] 说明文件已保存: excel_description.txt
+2026-06-08 22:10:17,175 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-06-08 22:10:17,175 - INFO - [export_chart_data_to_excel.py] 数据汇总导出完成!
+2026-06-08 22:10:17,175 - INFO - [export_chart_data_to_excel.py] 输出文件: project_summary.xlsx
+2026-06-08 22:10:17,175 - INFO - [export_chart_data_to_excel.py] 工作表数量: 20
+2026-06-08 22:10:17,175 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-06-08 22:10:17,175 - INFO - [export_chart_data_to_excel.py] 
+2026-06-08 22:10:17,175 - INFO - [export_chart_data_to_excel.py] 导出完成: project_summary.xlsx
+2026-06-08 22:10:17,429 - INFO - 脚本 export_chart_data_to_excel.py 执行成功
+2026-06-08 22:10:17,429 - INFO - 开始运行: generate_paper_figures.py (超时=300)
+2026-06-08 22:10:19,675 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:19,675 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:10:19,677 - INFO - [generate_paper_figures.py] ============================================================
+2026-06-08 22:10:19,678 - INFO - [generate_paper_figures.py] EDA可视化: generate_paper_figures.py (优化版)
+2026-06-08 22:10:19,678 - INFO - [generate_paper_figures.py] ============================================================
+2026-06-08 22:10:19,679 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:19,679 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:19,679 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:19,679 - generate_paper_figures - INFO - 随机种子已固定为42
+2026-06-08 22:10:19,679 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:19,679 - generate_paper_figures - INFO - 输出目录: figures
+2026-06-08 22:10:19,683 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:19,682 - generate_paper_figures - INFO - 原始数据加载成功，形状: (124, 6)
+2026-06-08 22:10:19,691 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:19,691 - generate_paper_figures - INFO - Pareto数据加载成功，样本数: 1000
+2026-06-08 22:10:19,691 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:19,691 - generate_paper_figures - INFO - 生成数据分布图...
+2026-06-08 22:10:19,693 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:19,692 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:22,274 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:22,274 - generate_paper_figures - INFO - 图表已保存: figures\eda_data_distribution.png
+2026-06-08 22:10:22,274 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:22,274 - generate_paper_figures - INFO - 生成相关性热力图...
+2026-06-08 22:10:22,276 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:22,276 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:24,357 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:24,356 - generate_paper_figures - INFO - 图表已保存: figures\eda_correlation_heatmap.png
+2026-06-08 22:10:24,357 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:24,357 - generate_paper_figures - INFO - 生成Pareto前沿图...
+2026-06-08 22:10:24,358 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:24,358 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:25,368 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:25,367 - generate_paper_figures - INFO - 图表已保存: figures\eda_pareto_frontier.png
+2026-06-08 22:10:25,368 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:25,367 - generate_paper_figures - INFO - 生成散点矩阵图...
+2026-06-08 22:10:25,369 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:25,369 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:32,451 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:32,451 - generate_paper_figures - INFO - 图表已保存: figures\eda_scatter_matrix.png
+2026-06-08 22:10:32,451 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:32,451 - generate_paper_figures - INFO - 生成数据箱线图...
+2026-06-08 22:10:32,453 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:32,452 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:33,192 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:33,192 - generate_paper_figures - INFO - 图表已保存: figures\eda_boxplots.png
+2026-06-08 22:10:33,193 - INFO - [generate_paper_figures.py] 2026-06-08 22:10:33,193 - generate_paper_figures - INFO - 说明文档已保存: figures\eda_figures_description.txt
+2026-06-08 22:10:33,194 - INFO - [generate_paper_figures.py] ============================================================
+2026-06-08 22:10:33,194 - INFO - [generate_paper_figures.py] EDA可视化完成!
+2026-06-08 22:10:33,194 - INFO - [generate_paper_figures.py] 输出目录: figures
+2026-06-08 22:10:33,194 - INFO - [generate_paper_figures.py] 生成图表数量: 5
+2026-06-08 22:10:33,195 - INFO - [generate_paper_figures.py] ============================================================
+2026-06-08 22:10:33,195 - INFO - [generate_paper_figures.py] 
+2026-06-08 22:10:33,195 - INFO - [generate_paper_figures.py] 成功生成 5 个图表文件。
+2026-06-08 22:10:33,526 - INFO - 脚本 generate_paper_figures.py 执行成功
+2026-06-08 22:10:33,526 - INFO - 开始运行: plot_pl_me_structure_dual_axis.py (超时=300)
+2026-06-08 22:10:35,714 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-08 22:10:35,713 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:10:35,715 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-06-08 22:10:35,715 - INFO - [plot_pl_me_structure_dual_axis.py] MLP结构对比双轴可视化: plot_pl_me_structure_dual_axis.py (最终优化版)
+2026-06-08 22:10:35,715 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-06-08 22:10:35,717 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-08 22:10:35,716 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:35,717 - INFO - [plot_pl_me_structure_dual_axis.py] [1/4] 随机种子已固定为42
+2026-06-08 22:10:35,717 - INFO - [plot_pl_me_structure_dual_axis.py] [2/4] 正在创建输出目录...
+2026-06-08 22:10:35,717 - INFO - [plot_pl_me_structure_dual_axis.py] [3/4] 正在加载模型对比数据...
+2026-06-08 22:10:35,721 - INFO - [plot_pl_me_structure_dual_axis.py]       已加载 21 组 MLP 结构对比数据
+2026-06-08 22:10:35,723 - INFO - [plot_pl_me_structure_dual_axis.py]       最优模型结构: (10, 3)
+2026-06-08 22:10:35,723 - INFO - [plot_pl_me_structure_dual_axis.py] [4/4] 正在绘制双轴对比图表...
+2026-06-08 22:10:35,724 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-08 22:10:35,724 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:36,786 - INFO - [plot_pl_me_structure_dual_axis.py]       图表已保存: figures\mlp_comparison_pressure_loss.png
+2026-06-08 22:10:36,821 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-08 22:10:36,821 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:38,060 - INFO - [plot_pl_me_structure_dual_axis.py]       图表已保存: figures\mlp_comparison_measurement_error.png
+2026-06-08 22:10:38,106 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-08 22:10:38,106 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:39,868 - INFO - [plot_pl_me_structure_dual_axis.py]       图表已保存: figures\mlp_comparison_combined_objectives.png
+2026-06-08 22:10:39,896 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-06-08 22:10:39,897 - INFO - [plot_pl_me_structure_dual_axis.py] MLP结构对比可视化完成!
+2026-06-08 22:10:39,897 - INFO - [plot_pl_me_structure_dual_axis.py] 输出目录: figures
+2026-06-08 22:10:39,897 - INFO - [plot_pl_me_structure_dual_axis.py] 
+2026-06-08 22:10:39,897 - INFO - [plot_pl_me_structure_dual_axis.py] 生成图表:
+2026-06-08 22:10:39,897 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_pressure_loss.png
+2026-06-08 22:10:39,897 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_measurement_error.png
+2026-06-08 22:10:39,897 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_combined_objectives.png
+2026-06-08 22:10:39,897 - INFO - [plot_pl_me_structure_dual_axis.py] 
+2026-06-08 22:10:39,897 - INFO - [plot_pl_me_structure_dual_axis.py] 数据文件:
+2026-06-08 22:10:39,898 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_chart_data.json
+2026-06-08 22:10:39,898 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-06-08 22:10:39,898 - INFO - [plot_pl_me_structure_dual_axis.py] 
+2026-06-08 22:10:39,898 - INFO - [plot_pl_me_structure_dual_axis.py] 可视化摘要:
+2026-06-08 22:10:39,898 - INFO - [plot_pl_me_structure_dual_axis.py]   结构数量: 21
+2026-06-08 22:10:39,898 - INFO - [plot_pl_me_structure_dual_axis.py]   最优结构: (10, 3)
+2026-06-08 22:10:40,194 - INFO - 脚本 plot_pl_me_structure_dual_axis.py 执行成功
+2026-06-08 22:10:40,194 - INFO - 开始运行: plot_mlp_bar_charts.py (超时=300)
+2026-06-08 22:10:42,397 - INFO - [plot_mlp_bar_charts.py] 2026-06-08 22:10:42,397 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-08 22:10:42,398 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-06-08 22:10:42,398 - INFO - [plot_mlp_bar_charts.py] MLP结构对比柱状图: plot_mlp_bar_charts.py (优先使用单调性过滤后数据)
+2026-06-08 22:10:42,398 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-06-08 22:10:42,399 - INFO - [plot_mlp_bar_charts.py] 2026-06-08 22:10:42,399 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:42,399 - INFO - [plot_mlp_bar_charts.py] [1/2] 随机种子已固定为42
+2026-06-08 22:10:42,399 - INFO - [plot_mlp_bar_charts.py] [2/2] 正在加载模型对比数据...
+2026-06-08 22:10:42,403 - INFO - [plot_mlp_bar_charts.py]       已加载单调性过滤后数据: model_training\model_comparison_filtered.csv (4 个结构)
+2026-06-08 22:10:42,403 - INFO - [plot_mlp_bar_charts.py]       已加载 4 组 MLP 结构对比数据
+2026-06-08 22:10:42,403 - INFO - [plot_mlp_bar_charts.py]       最优模型结构: 4-10-3-2
+2026-06-08 22:10:42,403 - INFO - [plot_mlp_bar_charts.py] 
+2026-06-08 22:10:42,403 - INFO - [plot_mlp_bar_charts.py]     生成综合对比子图（基于过滤后数据）...
+2026-06-08 22:10:42,405 - INFO - [plot_mlp_bar_charts.py] 2026-06-08 22:10:42,405 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:44,142 - INFO - [plot_mlp_bar_charts.py]       图表已保存: figures\mlp_comparison_combined_objectives_bar.png
+2026-06-08 22:10:44,179 - INFO - [plot_mlp_bar_charts.py]     生成简洁R²对比图（基于过滤后数据）...
+2026-06-08 22:10:44,181 - INFO - [plot_mlp_bar_charts.py] 2026-06-08 22:10:44,181 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:45,109 - INFO - [plot_mlp_bar_charts.py]       图表已保存: figures\mlp_comparison_r2_only_bar.png
+2026-06-08 22:10:45,140 - INFO - [plot_mlp_bar_charts.py]     生成简洁RMSE对比图（基于过滤后数据）...
+2026-06-08 22:10:45,142 - INFO - [plot_mlp_bar_charts.py] 2026-06-08 22:10:45,142 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-08 22:10:46,034 - INFO - [plot_mlp_bar_charts.py]       图表已保存: figures\mlp_comparison_rmse_only_bar.png
+2026-06-08 22:10:46,057 - INFO - [plot_mlp_bar_charts.py] 
+2026-06-08 22:10:46,058 - INFO - [plot_mlp_bar_charts.py]     生成原始全量数据（全部候选结构）柱状图...
+2026-06-08 22:10:46,060 - INFO - [plot_mlp_bar_charts.py]       提示: 原始数据缺少 total_params 列，将按结构字符串排序
+2026-06-08 22:10:47,102 - INFO - [plot_mlp_bar_charts.py]       原始全量 R² 柱状图已保存: figures\raw_all_structures_r2.png
+2026-06-08 22:10:48,246 - INFO - [plot_mlp_bar_charts.py]       原始全量 RMSE 柱状图已保存: figures\raw_all_structures_rmse.png
+2026-06-08 22:10:48,288 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-06-08 22:10:48,288 - INFO - [plot_mlp_bar_charts.py] MLP结构对比柱状图生成完成!
+2026-06-08 22:10:48,288 - INFO - [plot_mlp_bar_charts.py] 输出目录: figures
+2026-06-08 22:10:48,288 - INFO - [plot_mlp_bar_charts.py] 
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py] 生成柱状图:
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py]   - mlp_comparison_combined_objectives_bar.png (综合子图，基于过滤后数据)
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py]   - mlp_comparison_r2_only_bar.png (R²并列图，基于过滤后数据)
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py]   - mlp_comparison_rmse_only_bar.png (RMSE并列图，基于过滤后数据)
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py]   - raw_all_structures_r2.png (原始全量21个结构R²对比图)
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py]   - raw_all_structures_rmse.png (原始全量21个结构RMSE对比图)
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py] 
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py] 柱状图生成摘要:
+2026-06-08 22:10:48,289 - INFO - [plot_mlp_bar_charts.py]   结构数量: 4
+2026-06-08 22:10:48,290 - INFO - [plot_mlp_bar_charts.py]   最优结构: 4-10-3-2
+2026-06-08 22:10:48,537 - INFO - 脚本 plot_mlp_bar_charts.py 执行成功
+2026-06-08 22:10:48,537 - INFO - 
+======================================================================
+2026-06-08 22:10:48,537 - INFO - 执行摘要
+2026-06-08 22:10:48,537 - INFO - ======================================================================
+2026-06-08 22:10:48,537 - INFO -   ✓ prepare_data.py
+2026-06-08 22:10:48,538 - INFO -   ✓ preprocess_data.py
+2026-06-08 22:10:48,538 - INFO -   ✓ train_mlp_compare.py
+2026-06-08 22:10:48,538 - INFO -   ✓ mlp_prediction_analysis.py
+2026-06-08 22:10:48,538 - INFO -   ✓ mopso_optimize.py
+2026-06-08 22:10:48,538 - INFO -   ✓ exp_fit_pl_me.py
+2026-06-08 22:10:48,538 - INFO -   ✓ export_chart_data_to_excel.py
+2026-06-08 22:10:48,538 - INFO -   ✓ generate_paper_figures.py
+2026-06-08 22:10:48,538 - INFO -   ✓ plot_pl_me_structure_dual_axis.py
+2026-06-08 22:10:48,538 - INFO -   ✓ plot_mlp_bar_charts.py
+2026-06-08 22:10:48,538 - INFO - ----------------------------------------------------------------------
+2026-06-08 22:10:48,539 - INFO - 总计: 10 | 成功: 10 | 失败: 0
+2026-06-08 22:10:48,539 - INFO - 🎉 所有脚本执行成功！
+2026-06-08 22:10:48,539 - INFO - ======================================================================
+2026-06-30 22:02:51,390 - INFO - 工作目录: D:\A-pdf\Windsurf_30
+2026-06-30 22:02:51,392 - INFO - 开始运行: prepare_data.py (超时=300)
+2026-06-30 22:02:53,684 - INFO - [prepare_data.py] 2026-06-30 22:02:53,684 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:02:53,686 - INFO - [prepare_data.py] 未指定输入文件，自动使用: data.txt
+2026-06-30 22:02:53,686 - INFO - [prepare_data.py] ============================================================
+2026-06-30 22:02:53,686 - INFO - [prepare_data.py] 数据预处理入口: prepare_data.py (优化版)
+2026-06-30 22:02:53,686 - INFO - [prepare_data.py] ============================================================
+2026-06-30 22:02:53,687 - INFO - [prepare_data.py] 2026-06-30 22:02:53,687 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:02:53,687 - INFO - [prepare_data.py] [1/6] 随机种子已固定为42
+2026-06-30 22:02:53,687 - INFO - [prepare_data.py] [2/6] 输出目录已存在，将强制覆盖: prepared_data
+2026-06-30 22:02:53,690 - INFO - [prepare_data.py] [3/6] 正在加载原始数据: data.txt
+2026-06-30 22:02:53,695 - INFO - [prepare_data.py] 2026-06-30 22:02:53,695 - data_utils - WARNING - 检测到无列名数据，已自动分配标准列名
+2026-06-30 22:02:53,695 - INFO - [prepare_data.py] 2026-06-30 22:02:53,695 - data_utils - INFO - 数据加载完成：124行 × 6列
+2026-06-30 22:02:53,695 - INFO - [prepare_data.py]       成功加载 124 条样本，6 列数据
+2026-06-30 22:02:53,695 - INFO - [prepare_data.py] [4/6] 正在校验数据格式...
+2026-06-30 22:02:53,696 - INFO - [prepare_data.py]       数据格式校验通过
+2026-06-30 22:02:53,696 - INFO - [prepare_data.py]       特征维度: 4, 目标维度: 2
+2026-06-30 22:02:53,696 - INFO - [prepare_data.py] [5/6] 正在执行数据质量排查...
+2026-06-30 22:02:53,700 - INFO - [prepare_data.py]       总样本数: 124
+2026-06-30 22:02:53,700 - INFO - [prepare_data.py]       缺失值: {'pitch': 0, 'yaw': 0, 'T': 0, 'Re': 0, 'PL': 0, 'ME': 0} (缺失率: 0.00%)
+2026-06-30 22:02:53,701 - INFO - [prepare_data.py]       无穷值: {'pitch': 0, 'yaw': 0, 'T': 0, 'Re': 0, 'PL': 0, 'ME': 0} (无穷率: 0.00%)
+2026-06-30 22:02:53,702 - INFO - [prepare_data.py] 数据清洗报告:
+2026-06-30 22:02:53,702 - INFO - [prepare_data.py]   原始样本数: 124
+2026-06-30 22:02:53,702 - INFO - [prepare_data.py]   删除缺失值后: 124 (删除 0 个)
+2026-06-30 22:02:53,703 - INFO - [prepare_data.py]   删除无穷值后: 124 (删除 0 个)
+2026-06-30 22:02:53,703 - INFO - [prepare_data.py]   删除重复值后: 124 (删除 0 个)
+2026-06-30 22:02:53,703 - INFO - [prepare_data.py]   最终有效样本数: 124
+2026-06-30 22:02:53,703 - INFO - [prepare_data.py]       输入特征X形状: (124, 4)
+2026-06-30 22:02:53,704 - INFO - [prepare_data.py]       目标变量Y形状: (124, 2)
+2026-06-30 22:02:53,704 - INFO - [prepare_data.py]       正在生成分层标签...
+2026-06-30 22:02:53,708 - INFO - [prepare_data.py] 2026-06-30 22:02:53,708 - data_utils - INFO - 分层标签生成完成：共9个分层
+2026-06-30 22:02:53,708 - INFO - [prepare_data.py]       分层标签类别数: 9
+2026-06-30 22:02:53,708 - INFO - [prepare_data.py] [6/6] 正在生成统计报告...
+2026-06-30 22:02:53,716 - INFO - [prepare_data.py]       正在保存处理后的数据...
+2026-06-30 22:02:53,727 - INFO - [prepare_data.py] ============================================================
+2026-06-30 22:02:53,727 - INFO - [prepare_data.py] 数据预处理完成!
+2026-06-30 22:02:53,727 - INFO - [prepare_data.py] 输出目录: prepared_data
+2026-06-30 22:02:53,727 - INFO - [prepare_data.py] 保存文件:
+2026-06-30 22:02:53,727 - INFO - [prepare_data.py]   - X_prepared.npy (输入特征)
+2026-06-30 22:02:53,727 - INFO - [prepare_data.py]   - Y_prepared.npy (目标变量)
+2026-06-30 22:02:53,727 - INFO - [prepare_data.py]   - stratified_labels.npy (分层标签)
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py]   - data_prepared.csv (完整数据CSV)
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py]   - statistics_report.csv (统计报告)
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py]   - preparation_summary.json (处理摘要)
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py] ============================================================
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py] 
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py] 预处理摘要:
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py]   原始样本数: 124
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py]   清洗后样本数: 124
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py]   删除样本数: 0
+2026-06-30 22:02:53,728 - INFO - [prepare_data.py]   输出目录: prepared_data
+2026-06-30 22:02:53,924 - INFO - 脚本 prepare_data.py 执行成功
+2026-06-30 22:02:53,925 - INFO - 开始运行: preprocess_data.py (超时=300)
+2026-06-30 22:02:56,121 - INFO - [preprocess_data.py] 2026-06-30 22:02:56,121 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:02:56,122 - INFO - [preprocess_data.py] ============================================================
+2026-06-30 22:02:56,123 - INFO - [preprocess_data.py] 数据净化与标准化（最终优化版）
+2026-06-30 22:02:56,123 - INFO - [preprocess_data.py] ============================================================
+2026-06-30 22:02:56,124 - INFO - [preprocess_data.py] 2026-06-30 22:02:56,124 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:02:56,125 - INFO - [preprocess_data.py] [1/7] 随机种子已固定为42
+2026-06-30 22:02:56,125 - INFO - [preprocess_data.py] [2/7] 输出目录: preprocessed_data
+2026-06-30 22:02:56,125 - INFO - [preprocess_data.py] [3/7] 正在加载数据: ./prepared_data
+2026-06-30 22:02:56,126 - INFO - [preprocess_data.py]       原始数据: X(124, 4), Y(124, 2)
+2026-06-30 22:02:56,126 - INFO - [preprocess_data.py] 
+2026-06-30 22:02:56,126 - INFO - [preprocess_data.py] [4/7] 指数特征检测与过滤...
+2026-06-30 22:02:56,126 - INFO - [preprocess_data.py] 
+2026-06-30 22:02:56,126 - INFO - [preprocess_data.py]     [指数特征分析] PL-ME 单一指数衰减模型全局拟合
+2026-06-30 22:02:56,132 - INFO - [preprocess_data.py]     残差均值: 0.0393, 标准差: 0.0294
+2026-06-30 22:02:56,133 - INFO - [preprocess_data.py]     残差阈值 = 0.1274 (基于 3.0σ 原则)
+2026-06-30 22:02:56,133 - INFO - [preprocess_data.py]     保留样本：124 / 124 (100.0%)
+2026-06-30 22:02:57,640 - INFO - [preprocess_data.py]     图表已保存: preprocessed_data\figures\pl_me_exponential_check.png
+2026-06-30 22:02:57,640 - INFO - [preprocess_data.py]       指数过滤后: 124 / 124 (剔除 0 个)
+2026-06-30 22:02:57,640 - INFO - [preprocess_data.py] 
+2026-06-30 22:02:57,640 - INFO - [preprocess_data.py] [5/7] 双重异常过滤...
+2026-06-30 22:02:57,640 - INFO - [preprocess_data.py] 2026-06-30 22:02:57,640 - data_utils - INFO - 3σ检测完成：发现2个异常值
+2026-06-30 22:02:57,641 - INFO - [preprocess_data.py] 2026-06-30 22:02:57,641 - data_utils - INFO - IQR检测完成：发现0个异常值
+2026-06-30 22:02:57,641 - INFO - [preprocess_data.py]       输入特征异常(3σ): 2 个
+2026-06-30 22:02:57,641 - INFO - [preprocess_data.py]       目标变量异常(IQR): 0 个
+2026-06-30 22:02:57,641 - INFO - [preprocess_data.py]       异常剔除后: 122 / 124 (剔除 2 个)
+2026-06-30 22:02:57,641 - INFO - [preprocess_data.py]       总保留样本: 122 / 124 (98.4%)
+2026-06-30 22:02:57,641 - INFO - [preprocess_data.py] 
+2026-06-30 22:02:57,641 - INFO - [preprocess_data.py] [6/7] 分层划分训练/测试集...
+2026-06-30 22:02:57,642 - INFO - [preprocess_data.py]       训练集: 85 样本 (69.7%)
+2026-06-30 22:02:57,642 - INFO - [preprocess_data.py]       测试集: 37 样本 (30.3%)
+2026-06-30 22:02:57,643 - INFO - [preprocess_data.py] 
+2026-06-30 22:02:57,643 - INFO - [preprocess_data.py] [7/7] 独立标准化...
+2026-06-30 22:02:57,645 - INFO - [preprocess_data.py]       输入标准化完成: 均值=[2.13529000e+01 9.88200000e-01 3.06909100e+02 1.45744605e+04], 标准差=[16.9669 26.021   2.3558 46.1554]
+2026-06-30 22:02:57,645 - INFO - [preprocess_data.py]       输出标准化完成: 均值=[5.899223e+02 3.522000e-01], 标准差=[175.8714   0.2726]
+2026-06-30 22:02:57,645 - INFO - [preprocess_data.py] 
+2026-06-30 22:02:57,646 - INFO - [preprocess_data.py]       标准化后极端值检查:
+2026-06-30 22:02:57,646 - INFO - [preprocess_data.py] 
+2026-06-30 22:02:57,646 - INFO - [preprocess_data.py]       保存数据文件...
+2026-06-30 22:02:57,663 - INFO - [preprocess_data.py]     预处理报告已保存: preprocessed_data\preprocessing_report.json
+2026-06-30 22:02:57,663 - INFO - [preprocess_data.py] 
+2026-06-30 22:02:57,663 - INFO - [preprocess_data.py] ============================================================
+2026-06-30 22:02:57,663 - INFO - [preprocess_data.py] ✅ 数据净化与标准化完成!
+2026-06-30 22:02:57,663 - INFO - [preprocess_data.py]    输出目录: preprocessed_data
+2026-06-30 22:02:57,664 - INFO - [preprocess_data.py] ============================================================
+2026-06-30 22:02:57,664 - INFO - [preprocess_data.py] 
+2026-06-30 22:02:57,664 - INFO - [preprocess_data.py] 最终结果: 训练集 85 样本, 测试集 37 样本
+2026-06-30 22:02:57,921 - INFO - 脚本 preprocess_data.py 执行成功
+2026-06-30 22:02:57,922 - INFO - 开始运行: train_mlp_compare.py (超时=300)
+2026-06-30 22:03:00,206 - INFO - [train_mlp_compare.py] 2026-06-30 22:03:00,205 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:03:00,212 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-30 22:03:00,212 - INFO - [train_mlp_compare.py] MLP模型训练与筛选: train_mlp_compare.py (改进版 - 取消样本量限制)
+2026-06-30 22:03:00,213 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-30 22:03:00,214 - INFO - [train_mlp_compare.py] 2026-06-30 22:03:00,214 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:03:00,214 - INFO - [train_mlp_compare.py] [1/7] 随机种子已固定为42
+2026-06-30 22:03:00,214 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:00,214 - INFO - [train_mlp_compare.py] [2/7] 正在加载预处理数据...
+2026-06-30 22:03:00,218 - INFO - [train_mlp_compare.py]       训练集: (85, 4) (85 samples)
+2026-06-30 22:03:00,218 - INFO - [train_mlp_compare.py]       测试集: (37, 4) (37 samples)
+2026-06-30 22:03:00,218 - INFO - [train_mlp_compare.py]       输入维度: 4, 输出维度: 2
+2026-06-30 22:03:00,218 - INFO - [train_mlp_compare.py]       使用全部候选结构：21 个（已取消样本量限制）
+2026-06-30 22:03:00,218 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:00,218 - INFO - [train_mlp_compare.py] [3/7] 自适应网络结构选择...
+2026-06-30 22:03:00,218 - INFO - [train_mlp_compare.py]       训练样本数: 85
+2026-06-30 22:03:00,218 - INFO - [train_mlp_compare.py]       候选结构数: 21
+2026-06-30 22:03:00,218 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:00,219 - INFO - [train_mlp_compare.py] [4/7] 批量训练21组MLP模型...
+2026-06-30 22:03:00,219 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:00,219 - INFO - [train_mlp_compare.py]     模型 1/21: 结构 (2, 2)
+2026-06-30 22:03:00,767 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 209
+2026-06-30 22:03:00,767 - INFO - [train_mlp_compare.py]       训练R²: PL=0.5242, ME=0.5938
+2026-06-30 22:03:00,767 - INFO - [train_mlp_compare.py]       测试R²: PL=0.5859, ME=0.5776
+2026-06-30 22:03:00,767 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:00,767 - INFO - [train_mlp_compare.py]     模型 2/21: 结构 (2, 3)
+2026-06-30 22:03:03,291 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1163
+2026-06-30 22:03:03,291 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9603, ME=0.9630
+2026-06-30 22:03:03,292 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9691, ME=0.9529
+2026-06-30 22:03:03,292 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:03,292 - INFO - [train_mlp_compare.py]     模型 3/21: 结构 (2, 4)
+2026-06-30 22:03:05,432 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 904
+2026-06-30 22:03:05,432 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9534, ME=0.9609
+2026-06-30 22:03:05,432 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9675, ME=0.9589
+2026-06-30 22:03:05,432 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:05,432 - INFO - [train_mlp_compare.py]     模型 4/21: 结构 (4, 2)
+2026-06-30 22:03:08,092 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1173
+2026-06-30 22:03:08,092 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9710, ME=0.9320
+2026-06-30 22:03:08,092 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9748, ME=0.9148
+2026-06-30 22:03:08,092 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:08,092 - INFO - [train_mlp_compare.py]     模型 5/21: 结构 (4, 3)
+2026-06-30 22:03:09,810 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 746
+2026-06-30 22:03:09,811 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9593, ME=0.9518
+2026-06-30 22:03:09,811 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9729, ME=0.9456
+2026-06-30 22:03:09,811 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:09,811 - INFO - [train_mlp_compare.py]     模型 6/21: 结构 (4, 4)
+2026-06-30 22:03:12,192 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1036
+2026-06-30 22:03:12,192 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9841, ME=0.9862
+2026-06-30 22:03:12,193 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9840, ME=0.9777
+2026-06-30 22:03:12,193 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:12,193 - INFO - [train_mlp_compare.py]     模型 7/21: 结构 (6, 2)
+2026-06-30 22:03:12,446 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 97
+2026-06-30 22:03:12,446 - INFO - [train_mlp_compare.py]       训练R²: PL=0.5247, ME=0.5973
+2026-06-30 22:03:12,446 - INFO - [train_mlp_compare.py]       测试R²: PL=0.5519, ME=0.5083
+2026-06-30 22:03:12,447 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:12,447 - INFO - [train_mlp_compare.py]     模型 8/21: 结构 (6, 3)
+2026-06-30 22:03:14,151 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 747
+2026-06-30 22:03:14,151 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9771, ME=0.9740
+2026-06-30 22:03:14,152 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9700, ME=0.9584
+2026-06-30 22:03:14,152 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:14,152 - INFO - [train_mlp_compare.py]     模型 9/21: 结构 (6, 4)
+2026-06-30 22:03:15,412 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 543
+2026-06-30 22:03:15,412 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9766, ME=0.9730
+2026-06-30 22:03:15,413 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9848, ME=0.9700
+2026-06-30 22:03:15,413 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:15,413 - INFO - [train_mlp_compare.py]     模型 10/21: 结构 (8, 2)
+2026-06-30 22:03:17,126 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 735
+2026-06-30 22:03:17,126 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9635, ME=0.9690
+2026-06-30 22:03:17,126 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9706, ME=0.9676
+2026-06-30 22:03:17,127 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:17,127 - INFO - [train_mlp_compare.py]     模型 11/21: 结构 (8, 3)
+2026-06-30 22:03:19,170 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 925
+2026-06-30 22:03:19,170 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9872, ME=0.9771
+2026-06-30 22:03:19,170 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9830, ME=0.9727
+2026-06-30 22:03:19,170 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:19,170 - INFO - [train_mlp_compare.py]     模型 12/21: 结构 (8, 4)
+2026-06-30 22:03:21,447 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1021
+2026-06-30 22:03:21,447 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9849, ME=0.9699
+2026-06-30 22:03:21,447 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9824, ME=0.9302
+2026-06-30 22:03:21,447 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:21,448 - INFO - [train_mlp_compare.py]     模型 13/21: 结构 (10, 2)
+2026-06-30 22:03:23,126 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 693
+2026-06-30 22:03:23,127 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9795, ME=0.9786
+2026-06-30 22:03:23,127 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9861, ME=0.9659
+2026-06-30 22:03:23,127 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:23,127 - INFO - [train_mlp_compare.py]     模型 14/21: 结构 (10, 3)
+2026-06-30 22:03:25,255 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 889
+2026-06-30 22:03:25,256 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9904, ME=0.9886
+2026-06-30 22:03:25,256 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9871, ME=0.9811
+2026-06-30 22:03:25,256 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:25,256 - INFO - [train_mlp_compare.py]     模型 15/21: 结构 (10, 4)
+2026-06-30 22:03:25,795 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 221
+2026-06-30 22:03:25,795 - INFO - [train_mlp_compare.py]       训练R²: PL=0.8949, ME=0.9299
+2026-06-30 22:03:25,795 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9212, ME=0.9081
+2026-06-30 22:03:25,796 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:25,796 - INFO - [train_mlp_compare.py]     模型 16/21: 结构 (12, 2)
+2026-06-30 22:03:27,466 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 531
+2026-06-30 22:03:27,466 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9836, ME=0.9795
+2026-06-30 22:03:27,466 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9644, ME=0.9468
+2026-06-30 22:03:27,466 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:27,466 - INFO - [train_mlp_compare.py]     模型 17/21: 结构 (12, 3)
+2026-06-30 22:03:31,270 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1358
+2026-06-30 22:03:31,271 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9824, ME=0.9821
+2026-06-30 22:03:31,271 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9797, ME=0.9774
+2026-06-30 22:03:31,271 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:31,271 - INFO - [train_mlp_compare.py]     模型 18/21: 结构 (12, 4)
+2026-06-30 22:03:33,789 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 1060
+2026-06-30 22:03:33,790 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9717, ME=0.9739
+2026-06-30 22:03:33,790 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9792, ME=0.9688
+2026-06-30 22:03:33,790 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:33,791 - INFO - [train_mlp_compare.py]     模型 19/21: 结构 (14, 2)
+2026-06-30 22:03:34,032 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 86
+2026-06-30 22:03:34,033 - INFO - [train_mlp_compare.py]       训练R²: PL=0.3621, ME=0.4646
+2026-06-30 22:03:34,033 - INFO - [train_mlp_compare.py]       测试R²: PL=0.5358, ME=0.4143
+2026-06-30 22:03:34,033 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:34,033 - INFO - [train_mlp_compare.py]     模型 20/21: 结构 (14, 3)
+2026-06-30 22:03:35,024 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 375
+2026-06-30 22:03:35,024 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9671, ME=0.9689
+2026-06-30 22:03:35,024 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9677, ME=0.9530
+2026-06-30 22:03:35,024 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:35,025 - INFO - [train_mlp_compare.py]     模型 21/21: 结构 (14, 4)
+2026-06-30 22:03:36,038 - INFO - [train_mlp_compare.py]       状态: ✓收敛, 迭代: 451
+2026-06-30 22:03:36,038 - INFO - [train_mlp_compare.py]       训练R²: PL=0.9852, ME=0.9768
+2026-06-30 22:03:36,038 - INFO - [train_mlp_compare.py]       测试R²: PL=0.9810, ME=0.9345
+2026-06-30 22:03:36,038 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:36,039 - INFO - [train_mlp_compare.py] [5/7] 单调性过滤 + 三级筛选最优模型...
+2026-06-30 22:03:36,039 - INFO - [train_mlp_compare.py]       [第0级] 应用单调性约束（R²↑, RMSE↓）...
+2026-06-30 22:03:36,045 - INFO - [train_mlp_compare.py]       单调性过滤前: 21 个结构
+2026-06-30 22:03:36,045 - INFO - [train_mlp_compare.py]       单调性过滤后: 4 个结构
+2026-06-30 22:03:36,046 - INFO - [train_mlp_compare.py]       移除的结构: {'(2, 4)', '(8, 2)', '(14, 3)', '(10, 4)', '(10, 2)', '(14, 2)', '(12, 4)', '(8, 4)', '(8, 3)', '(6, 4)', '(6, 3)', '(4, 2)', '(4, 3)', '(12, 2)', '(14, 4)', '(6, 2)', '(12, 3)'}
+2026-06-30 22:03:36,047 - INFO - [train_mlp_compare.py]       [第1级] PL测试R²最高的前3个模型:
+2026-06-30 22:03:36,048 - INFO - [train_mlp_compare.py]         - 结构(10, 3): PL_R²=0.9871, ME_R²=0.9811, 收敛=True
+2026-06-30 22:03:36,048 - INFO - [train_mlp_compare.py]         - 结构(4, 4): PL_R²=0.9840, ME_R²=0.9777, 收敛=True
+2026-06-30 22:03:36,048 - INFO - [train_mlp_compare.py]         - 结构(2, 3): PL_R²=0.9691, ME_R²=0.9529, 收敛=True
+2026-06-30 22:03:36,048 - INFO - [train_mlp_compare.py]       [第2级] 其中已收敛模型: 3个
+2026-06-30 22:03:36,048 - INFO - [train_mlp_compare.py]       [第3级] 最终选择ME预测最好的模型: 结构(10, 3)
+2026-06-30 22:03:36,049 - INFO - [train_mlp_compare.py]         → PL测试R²=0.9871, ME测试R²=0.9811
+2026-06-30 22:03:36,049 - INFO - [train_mlp_compare.py]       ✓ 最优模型结构: (10, 3)
+2026-06-30 22:03:36,049 - INFO - [train_mlp_compare.py]       ✓ PL测试R²: 0.9871
+2026-06-30 22:03:36,049 - INFO - [train_mlp_compare.py]       ✓ ME测试R²: 0.9811
+2026-06-30 22:03:36,049 - INFO - [train_mlp_compare.py]       ✓ 收敛状态: 已收敛
+2026-06-30 22:03:36,049 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:36,049 - INFO - [train_mlp_compare.py] [6/7] 正在保存模型和对比数据...
+2026-06-30 22:03:36,051 - INFO - [train_mlp_compare.py]       ✓ 原始模型对比表: model_training\model_comparison.csv (包含成功训练的 21 个结构)
+2026-06-30 22:03:36,053 - INFO - [train_mlp_compare.py]       ✓ 单调性过滤后对比表: model_training\model_comparison_filtered.csv
+2026-06-30 22:03:36,069 - INFO - [train_mlp_compare.py]       ✓ 最优模型: model_training\best_mlp_model.pkl
+2026-06-30 22:03:36,069 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:36,069 - INFO - [train_mlp_compare.py] [附加] 绘制单调性曲线...
+2026-06-30 22:03:36,072 - INFO - [train_mlp_compare.py]       将标注被排除的最后一个结构: (14, 4) (参数量 140)
+2026-06-30 22:03:38,081 - INFO - [train_mlp_compare.py]       原始单调性曲线已保存至: figures
+2026-06-30 22:03:40,057 - INFO - [train_mlp_compare.py]       含末点标注的单调性曲线已保存至: figures (文件名含 _with_excluded)
+2026-06-30 22:03:40,057 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:40,057 - INFO - [train_mlp_compare.py] [7/7] 正在生成训练总结...
+2026-06-30 22:03:40,060 - INFO - [train_mlp_compare.py]       ✓ 训练总结: model_training\training_summary.json
+2026-06-30 22:03:40,061 - INFO - [train_mlp_compare.py]       ✓ 全局最优结构已导出: model_training\optimal_structure.json
+2026-06-30 22:03:40,061 - INFO - [train_mlp_compare.py]         结构: 4-10-3-2, 参数量: 91
+2026-06-30 22:03:40,061 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:40,061 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-30 22:03:40,062 - INFO - [train_mlp_compare.py] MLP模型训练与筛选完成!
+2026-06-30 22:03:40,062 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-30 22:03:40,062 - INFO - [train_mlp_compare.py] 输出目录: model_training
+2026-06-30 22:03:40,062 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:40,063 - INFO - [train_mlp_compare.py] 核心输出文件:
+2026-06-30 22:03:40,063 - INFO - [train_mlp_compare.py]   ✓ optimal_structure.json
+2026-06-30 22:03:40,063 - INFO - [train_mlp_compare.py]   ✓ best_mlp_model.pkl
+2026-06-30 22:03:40,063 - INFO - [train_mlp_compare.py]   ✓ model_comparison.csv (成功训练的模型)
+2026-06-30 22:03:40,063 - INFO - [train_mlp_compare.py]   ✓ model_comparison_filtered.csv (单调过滤后)
+2026-06-30 22:03:40,063 - INFO - [train_mlp_compare.py]   ✓ training_summary.json
+2026-06-30 22:03:40,063 - INFO - [train_mlp_compare.py]   ✓ best_model_loss_curve.npy
+2026-06-30 22:03:40,063 - INFO - [train_mlp_compare.py]   ✓ paper_description.txt
+2026-06-30 22:03:40,063 - INFO - [train_mlp_compare.py]   ✓ figures/monotonicity_curve_*.png
+2026-06-30 22:03:40,064 - INFO - [train_mlp_compare.py]   ✓ figures/monotonicity_curve_*_with_excluded.png (若存在被排除末点)
+2026-06-30 22:03:40,064 - INFO - [train_mlp_compare.py] ======================================================================
+2026-06-30 22:03:40,064 - INFO - [train_mlp_compare.py] 
+2026-06-30 22:03:40,064 - INFO - [train_mlp_compare.py] 最优模型摘要:
+2026-06-30 22:03:40,064 - INFO - [train_mlp_compare.py]   结构: (10, 3)
+2026-06-30 22:03:40,064 - INFO - [train_mlp_compare.py]   测试R²(PL): 0.9871
+2026-06-30 22:03:40,064 - INFO - [train_mlp_compare.py]   测试R²(ME): 0.9811
+2026-06-30 22:03:40,064 - INFO - [train_mlp_compare.py]   收敛: True
+2026-06-30 22:03:40,353 - INFO - 脚本 train_mlp_compare.py 执行成功
+2026-06-30 22:03:40,353 - INFO - 开始运行: mlp_prediction_analysis.py (超时=300)
+2026-06-30 22:03:42,554 - INFO - [mlp_prediction_analysis.py] 2026-06-30 22:03:42,554 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:03:42,555 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-06-30 22:03:42,555 - INFO - [mlp_prediction_analysis.py] MLP模型性能验证: mlp_prediction_analysis.py (优化版)
+2026-06-30 22:03:42,556 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-06-30 22:03:42,557 - INFO - [mlp_prediction_analysis.py] 2026-06-30 22:03:42,557 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:03:42,557 - INFO - [mlp_prediction_analysis.py] [1/7] 随机种子已固定为42
+2026-06-30 22:03:42,557 - INFO - [mlp_prediction_analysis.py]       最优模型结构: 4-10-3-2 (参数量 91)
+2026-06-30 22:03:42,557 - INFO - [mlp_prediction_analysis.py] [2/7] 正在加载模型和数据...
+2026-06-30 22:03:42,575 - INFO - [mlp_prediction_analysis.py]       训练样本: 85
+2026-06-30 22:03:42,575 - INFO - [mlp_prediction_analysis.py]       测试样本: 37
+2026-06-30 22:03:42,575 - INFO - [mlp_prediction_analysis.py]       检查数据有效性...
+2026-06-30 22:03:42,575 - INFO - [mlp_prediction_analysis.py] [3/7] 正在执行模型预测...
+2026-06-30 22:03:42,576 - INFO - [mlp_prediction_analysis.py]       预测完成，已反归一化
+2026-06-30 22:03:42,577 - INFO - [mlp_prediction_analysis.py] [4/7] 正在计算评估指标...
+2026-06-30 22:03:42,587 - INFO - [mlp_prediction_analysis.py]       训练集 R² (PL/ME): 0.9904/0.9886
+2026-06-30 22:03:42,587 - INFO - [mlp_prediction_analysis.py]       测试集 R² (PL/ME): 0.9871/0.9811
+2026-06-30 22:03:42,587 - INFO - [mlp_prediction_analysis.py] [5/7] 正在执行分层误差分析...
+2026-06-30 22:03:42,647 - INFO - [mlp_prediction_analysis.py]       训练集有效分层: 9
+2026-06-30 22:03:42,648 - INFO - [mlp_prediction_analysis.py]       测试集有效分层: 8
+2026-06-30 22:03:42,648 - INFO - [mlp_prediction_analysis.py] [6/7] 正在生成验证图表...
+2026-06-30 22:03:42,649 - INFO - [mlp_prediction_analysis.py] 2026-06-30 22:03:42,649 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:03:42,874 - INFO - [mlp_prediction_analysis.py]       PL: 训练集剔除0个异常点，测试集剔除1个异常点
+2026-06-30 22:03:42,882 - INFO - [mlp_prediction_analysis.py]       ME: 训练集剔除37个异常点，测试集剔除15个异常点
+2026-06-30 22:03:44,025 - INFO - [mlp_prediction_analysis.py]       图表已保存: validation_results\figures\prediction_comparison.png
+2026-06-30 22:03:44,457 - INFO - [mlp_prediction_analysis.py]       有效数据已导出Excel: validation_results\figures\prediction_comparison_valid_data.xlsx
+2026-06-30 22:03:44,458 - INFO - [mlp_prediction_analysis.py] 2026-06-30 22:03:44,458 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:03:46,397 - INFO - [mlp_prediction_analysis.py]       图表已保存: validation_results\figures\residual_analysis.png
+2026-06-30 22:03:46,424 - INFO - [mlp_prediction_analysis.py] [7/7] 正在保存验证结果...
+2026-06-30 22:03:46,434 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-06-30 22:03:46,434 - INFO - [mlp_prediction_analysis.py] MLP模型验证完成!
+2026-06-30 22:03:46,434 - INFO - [mlp_prediction_analysis.py] 输出目录: validation_results
+2026-06-30 22:03:46,434 - INFO - [mlp_prediction_analysis.py] ============================================================
+2026-06-30 22:03:46,434 - INFO - [mlp_prediction_analysis.py] 
+2026-06-30 22:03:46,434 - INFO - [mlp_prediction_analysis.py] 验证摘要:
+2026-06-30 22:03:46,434 - INFO - [mlp_prediction_analysis.py]   训练集 R² (PL): 0.9904
+2026-06-30 22:03:46,435 - INFO - [mlp_prediction_analysis.py]   测试集 R² (PL): 0.9871
+2026-06-30 22:03:46,435 - INFO - [mlp_prediction_analysis.py]   训练集 R² (ME): 0.9886
+2026-06-30 22:03:46,435 - INFO - [mlp_prediction_analysis.py]   测试集 R² (ME): 0.9811
+2026-06-30 22:03:46,830 - INFO - 脚本 mlp_prediction_analysis.py 执行成功
+2026-06-30 22:03:46,831 - INFO - 开始运行: mopso_optimize.py (超时=300)
+2026-06-30 22:03:49,221 - INFO - [mopso_optimize.py] 2026-06-30 22:03:49,221 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:03:49,222 - INFO - [mopso_optimize.py] ============================================================
+2026-06-30 22:03:49,222 - INFO - [mopso_optimize.py] 双目标MOPSO优化：PL & ME 最小化（ME允许负值，符合测量残差定义）
+2026-06-30 22:03:49,222 - INFO - [mopso_optimize.py] ============================================================
+2026-06-30 22:03:49,223 - INFO - [mopso_optimize.py] 2026-06-30 22:03:49,223 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:03:49,223 - INFO - [mopso_optimize.py] [1/7] 随机种子已固定
+2026-06-30 22:03:49,223 - INFO - [mopso_optimize.py] [2/7] 加载模型、标准化器、干净数据
+2026-06-30 22:03:49,253 - INFO - [mopso_optimize.py]       干净工况数量：122
+2026-06-30 22:03:49,256 - INFO - [mopso_optimize.py]       标准化器已保存至 optimization_results
+2026-06-30 22:03:49,256 - INFO - [mopso_optimize.py] [3/7] 设置优化边界
+2026-06-30 22:03:49,256 - INFO - [mopso_optimize.py]       边界方法: 基于极值扩展 5.0%
+2026-06-30 22:03:49,257 - INFO - [mopso_optimize.py]         pitch : [-2.25, 47.25]
+2026-06-30 22:03:49,257 - INFO - [mopso_optimize.py]         yaw   : [-49.50, 49.50]
+2026-06-30 22:03:49,258 - INFO - [mopso_optimize.py]         T     : [302.65, 310.05]
+2026-06-30 22:03:49,258 - INFO - [mopso_optimize.py]         Re    : [14470.93, 14748.57]
+2026-06-30 22:03:49,258 - INFO - [mopso_optimize.py] [4/7] 定义批量目标函数（高速预测，ME保留原始值）
+2026-06-30 22:03:49,258 - INFO - [mopso_optimize.py] [5/7] 启动MOPSO优化
+2026-06-30 22:03:49,258 - INFO - [mopso_optimize.py]       粒子数: 100, 最大迭代: 200
+2026-06-30 22:03:49,258 - INFO - [mopso_optimize.py]       自适应权重: 0.9 → 0.4
+2026-06-30 22:03:49,259 - INFO - [mopso_optimize.py]       自适应变异率: 0.2 → 0.05
+2026-06-30 22:03:49,259 - INFO - [mopso_optimize.py]       档案最大容量: 1000
+2026-06-30 22:03:49,259 - INFO - [mopso_optimize.py]       早停耐心: 30 代, 容忍度: 0.0001
+2026-06-30 22:03:50,004 - INFO - [mopso_optimize.py]         迭代  10 | 档案大小= 122 | avg PL=531.21 avg ME=0.3705
+2026-06-30 22:03:51,249 - INFO - [mopso_optimize.py]         迭代  20 | 档案大小= 216 | avg PL=421.70 avg ME=0.5146
+2026-06-30 22:03:53,182 - INFO - [mopso_optimize.py]         迭代  30 | 档案大小= 318 | avg PL=434.36 avg ME=0.5044
+2026-06-30 22:03:55,618 - INFO - [mopso_optimize.py]         迭代  40 | 档案大小= 437 | avg PL=410.70 avg ME=0.5351
+2026-06-30 22:03:58,578 - INFO - [mopso_optimize.py]         迭代  50 | 档案大小= 529 | avg PL=389.64 avg ME=0.5626
+2026-06-30 22:04:02,367 - INFO - [mopso_optimize.py]         迭代  60 | 档案大小= 644 | avg PL=381.03 avg ME=0.5741
+2026-06-30 22:04:06,437 - INFO - [mopso_optimize.py]         迭代  70 | 档案大小= 744 | avg PL=375.14 avg ME=0.5831
+2026-06-30 22:04:11,052 - INFO - [mopso_optimize.py]         迭代  80 | 档案大小= 844 | avg PL=383.66 avg ME=0.5739
+2026-06-30 22:04:16,473 - INFO - [mopso_optimize.py]         迭代  90 | 档案大小= 954 | avg PL=386.88 avg ME=0.5714
+2026-06-30 22:04:23,001 - INFO - [mopso_optimize.py]         ⏹ 早停触发：连续30代档案平均适应度无明显改进
+2026-06-30 22:04:23,001 - INFO - [mopso_optimize.py]         🔚 优化完成，最终Pareto解数量：1000
+2026-06-30 22:04:23,002 - INFO - [mopso_optimize.py] [6/7] 可选数据清洗
+2026-06-30 22:04:23,003 - INFO - [mopso_optimize.py]       跳过异常值清洗（clean_outliers=False）
+2026-06-30 22:04:23,003 - INFO - [mopso_optimize.py]       最终解集：1000个
+2026-06-30 22:04:23,003 - INFO - [mopso_optimize.py]       PL范围：-74.54 ~ 858.01
+2026-06-30 22:04:23,003 - INFO - [mopso_optimize.py]       ME范围：0.0047 ~ 1.1996
+2026-06-30 22:04:23,003 - INFO - [mopso_optimize.py]       ME含负值：否
+2026-06-30 22:04:23,003 - INFO - [mopso_optimize.py] [7/7] Pareto决策（LINMAP + TOPSIS）
+2026-06-30 22:04:23,003 - INFO - [mopso_optimize.py]       LINMAP 推荐：PL=-74.54  ME=1.1996
+2026-06-30 22:04:23,004 - INFO - [mopso_optimize.py]       TOPSIS 推荐：PL=412.34  ME=0.3652
+2026-06-30 22:04:23,004 - INFO - [mopso_optimize.py]       正在保存结果...
+2026-06-30 22:04:23,031 - INFO - [mopso_optimize.py] ============================================================
+2026-06-30 22:04:23,031 - INFO - [mopso_optimize.py] ✅ MOPSO 优化完成！
+2026-06-30 22:04:23,031 - INFO - [mopso_optimize.py] 📊 Pareto 解数量：1000
+2026-06-30 22:04:23,031 - INFO - [mopso_optimize.py] 📉 PL 范围：-74.54 ~ 858.01
+2026-06-30 22:04:23,032 - INFO - [mopso_optimize.py] 📉 ME 范围：0.0047 ~ 1.1996
+2026-06-30 22:04:23,032 - INFO - [mopso_optimize.py] ============================================================
+2026-06-30 22:04:23,032 - INFO - [mopso_optimize.py] 
+2026-06-30 22:04:23,032 - INFO - [mopso_optimize.py] 优化完成！Pareto解集：1000个
+2026-06-30 22:04:23,258 - INFO - 脚本 mopso_optimize.py 执行成功
+2026-06-30 22:04:23,259 - INFO - 开始运行: exp_fit_pl_me.py (超时=300)
+2026-06-30 22:04:25,549 - INFO - [exp_fit_pl_me.py] 2026-06-30 22:04:25,549 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:04:25,551 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-06-30 22:04:25,551 - INFO - [exp_fit_pl_me.py] 双目标关联量化: 优化指数拟合（支持稳健模式）
+2026-06-30 22:04:25,552 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-06-30 22:04:25,553 - INFO - [exp_fit_pl_me.py] 2026-06-30 22:04:25,553 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:25,553 - INFO - [exp_fit_pl_me.py] [1/7] 随机种子已固定为42
+2026-06-30 22:04:25,553 - INFO - [exp_fit_pl_me.py] [2/7] 正在加载拟合数据...
+2026-06-30 22:04:25,558 - INFO - [exp_fit_pl_me.py]       数据样本数: 1000, 来源: Pareto前沿
+2026-06-30 22:04:25,558 - INFO - [exp_fit_pl_me.py] [3/7] 数据净化（可选）...
+2026-06-30 22:04:25,558 - INFO - [exp_fit_pl_me.py]       跳过异常剔除 (clean_outliers=False)
+2026-06-30 22:04:25,558 - INFO - [exp_fit_pl_me.py] [4/7] 正在执行指数拟合（改进算法）...
+2026-06-30 22:04:25,625 - INFO - [exp_fit_pl_me.py]       正向拟合 R² = 0.9993 (合格阈值 0.8)
+2026-06-30 22:04:25,625 - INFO - [exp_fit_pl_me.py]       反向拟合 R² = 0.9970
+2026-06-30 22:04:25,625 - INFO - [exp_fit_pl_me.py] [5/7] 正在生成拟合图表...
+2026-06-30 22:04:25,626 - INFO - [exp_fit_pl_me.py] 2026-06-30 22:04:25,626 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:26,477 - INFO - [exp_fit_pl_me.py]       图表已保存: fitting_results\figures\pl_me_fitting_curve_pl_x_me_y.png
+2026-06-30 22:04:26,479 - INFO - [exp_fit_pl_me.py] 2026-06-30 22:04:26,478 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:27,275 - INFO - [exp_fit_pl_me.py]       图表已保存: fitting_results\figures\pl_me_fitting_curve_me_x_pl_y.png
+2026-06-30 22:04:27,275 - INFO - [exp_fit_pl_me.py] [6/7] 正在保存拟合结果...
+2026-06-30 22:04:27,275 - INFO - [exp_fit_pl_me.py]       拟合参数已保存: fitting_results\fitting_parameters.json
+2026-06-30 22:04:27,282 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-06-30 22:04:27,282 - INFO - [exp_fit_pl_me.py] ✅ 双目标关联量化完成（优化版）
+2026-06-30 22:04:27,284 - INFO - [exp_fit_pl_me.py] ============================================================
+2026-06-30 22:04:27,284 - INFO - [exp_fit_pl_me.py] 
+2026-06-30 22:04:27,284 - INFO - [exp_fit_pl_me.py] 正向拟合 R² = 0.9993
+2026-06-30 22:04:27,507 - INFO - 脚本 exp_fit_pl_me.py 执行成功
+2026-06-30 22:04:27,508 - INFO - 开始运行: export_chart_data_to_excel.py (超时=300)
+2026-06-30 22:04:29,648 - INFO - [export_chart_data_to_excel.py] 2026-06-30 22:04:29,647 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:04:29,648 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-06-30 22:04:29,648 - INFO - [export_chart_data_to_excel.py] 数据汇总导出: export_chart_data_to_excel.py (最终优化版)
+2026-06-30 22:04:29,649 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-06-30 22:04:29,649 - INFO - [export_chart_data_to_excel.py] 2026-06-30 22:04:29,649 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:29,650 - INFO - [export_chart_data_to_excel.py] [1/2] 随机种子已固定为42
+2026-06-30 22:04:29,650 - INFO - [export_chart_data_to_excel.py] [2/2] 正在收集项目数据...
+2026-06-30 22:04:29,650 - INFO - [export_chart_data_to_excel.py]     收集MLP模型对比数据...
+2026-06-30 22:04:29,653 - INFO - [export_chart_data_to_excel.py]     收集训练总结数据...
+2026-06-30 22:04:29,656 - INFO - [export_chart_data_to_excel.py]     收集验证指标数据...
+2026-06-30 22:04:29,657 - INFO - [export_chart_data_to_excel.py]     收集Pareto最优解集...
+2026-06-30 22:04:29,661 - INFO - [export_chart_data_to_excel.py]     收集推荐工况数据...
+2026-06-30 22:04:29,662 - INFO - [export_chart_data_to_excel.py]     收集PL-ME拟合数据...
+2026-06-30 22:04:29,665 - INFO - [export_chart_data_to_excel.py]     收集预处理统计数据...
+2026-06-30 22:04:29,667 - INFO - [export_chart_data_to_excel.py]     收集最优模型结构...
+2026-06-30 22:04:29,668 - INFO - [export_chart_data_to_excel.py] 
+2026-06-30 22:04:29,668 - INFO - [export_chart_data_to_excel.py] 数据收集汇总:
+2026-06-30 22:04:29,668 - INFO - [export_chart_data_to_excel.py]   - MLP模型对比: 21行
+2026-06-30 22:04:29,668 - INFO - [export_chart_data_to_excel.py]   - 训练_best_model: 1行
+2026-06-30 22:04:29,668 - INFO - [export_chart_data_to_excel.py]   - 训练_training_config: 1行
+2026-06-30 22:04:29,668 - INFO - [export_chart_data_to_excel.py]   - 训练_selection_criteria: 1行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 训练_all_models_top10: 4行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 验证_train_metrics: 1行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 验证_test_metrics: 1行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 验证_train_stratified: 9行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 验证_test_stratified: 8行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - Pareto最优解: 1000行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 推荐工况: 2行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 拟合_forward_fit_details: 1行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 拟合_reverse_fit_details: 1行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 拟合_fitting_data: 1000行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 预处理_basic_stats: 1行
+2026-06-30 22:04:29,669 - INFO - [export_chart_data_to_excel.py]   - 预处理_exponential_analysis: 1行
+2026-06-30 22:04:29,670 - INFO - [export_chart_data_to_excel.py]   - 预处理_outlier_statistics: 1行
+2026-06-30 22:04:29,670 - INFO - [export_chart_data_to_excel.py]   - 预处理_standardization: 6行
+2026-06-30 22:04:29,670 - INFO - [export_chart_data_to_excel.py]   - 预处理_used_parameters: 1行
+2026-06-30 22:04:29,670 - INFO - [export_chart_data_to_excel.py]   - 最优结构: 1行
+2026-06-30 22:04:29,670 - INFO - [export_chart_data_to_excel.py] 
+2026-06-30 22:04:29,670 - INFO - [export_chart_data_to_excel.py] 正在生成Excel文件: project_summary.xlsx...
+2026-06-30 22:04:29,947 - INFO - [export_chart_data_to_excel.py]       已创建工作表: MLP模型对比
+2026-06-30 22:04:29,949 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_best_model
+2026-06-30 22:04:29,953 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_training_config
+2026-06-30 22:04:29,954 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_selection_criteria
+2026-06-30 22:04:29,958 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 训练_all_models_top10
+2026-06-30 22:04:29,960 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_train_metrics
+2026-06-30 22:04:29,962 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_test_metrics
+2026-06-30 22:04:29,965 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_train_stratified
+2026-06-30 22:04:29,967 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 验证_test_stratified
+2026-06-30 22:04:30,004 - INFO - [export_chart_data_to_excel.py]       已创建工作表: Pareto最优解
+2026-06-30 22:04:30,006 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 推荐工况
+2026-06-30 22:04:30,008 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 拟合_forward_fit_details
+2026-06-30 22:04:30,009 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 拟合_reverse_fit_details
+2026-06-30 22:04:30,022 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 拟合_fitting_data
+2026-06-30 22:04:30,025 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_basic_stats
+2026-06-30 22:04:30,028 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_exponential_analysis
+2026-06-30 22:04:30,028 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_outlier_statistics
+2026-06-30 22:04:30,030 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_standardization
+2026-06-30 22:04:30,031 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 预处理_used_parameters
+2026-06-30 22:04:30,034 - INFO - [export_chart_data_to_excel.py]       已创建工作表: 最优结构
+2026-06-30 22:04:30,272 - INFO - [export_chart_data_to_excel.py] 说明文件已保存: excel_description.txt
+2026-06-30 22:04:30,273 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-06-30 22:04:30,273 - INFO - [export_chart_data_to_excel.py] 数据汇总导出完成!
+2026-06-30 22:04:30,273 - INFO - [export_chart_data_to_excel.py] 输出文件: project_summary.xlsx
+2026-06-30 22:04:30,273 - INFO - [export_chart_data_to_excel.py] 工作表数量: 20
+2026-06-30 22:04:30,273 - INFO - [export_chart_data_to_excel.py] ============================================================
+2026-06-30 22:04:30,274 - INFO - [export_chart_data_to_excel.py] 
+2026-06-30 22:04:30,274 - INFO - [export_chart_data_to_excel.py] 导出完成: project_summary.xlsx
+2026-06-30 22:04:30,508 - INFO - 脚本 export_chart_data_to_excel.py 执行成功
+2026-06-30 22:04:30,508 - INFO - 开始运行: generate_paper_figures.py (超时=300)
+2026-06-30 22:04:32,669 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:32,669 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:04:32,671 - INFO - [generate_paper_figures.py] ============================================================
+2026-06-30 22:04:32,672 - INFO - [generate_paper_figures.py] EDA可视化: generate_paper_figures.py (优化版)
+2026-06-30 22:04:32,672 - INFO - [generate_paper_figures.py] ============================================================
+2026-06-30 22:04:32,673 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:32,673 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:32,673 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:32,673 - generate_paper_figures - INFO - 随机种子已固定为42
+2026-06-30 22:04:32,673 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:32,673 - generate_paper_figures - INFO - 输出目录: figures
+2026-06-30 22:04:32,677 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:32,677 - generate_paper_figures - INFO - 原始数据加载成功，形状: (124, 6)
+2026-06-30 22:04:32,684 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:32,684 - generate_paper_figures - INFO - Pareto数据加载成功，样本数: 1000
+2026-06-30 22:04:32,684 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:32,684 - generate_paper_figures - INFO - 生成数据分布图...
+2026-06-30 22:04:32,685 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:32,685 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:35,616 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:35,616 - generate_paper_figures - INFO - 图表已保存: figures\eda_data_distribution.png
+2026-06-30 22:04:35,616 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:35,616 - generate_paper_figures - INFO - 生成相关性热力图...
+2026-06-30 22:04:35,618 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:35,618 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:37,292 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:37,291 - generate_paper_figures - INFO - 图表已保存: figures\eda_correlation_heatmap.png
+2026-06-30 22:04:37,292 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:37,292 - generate_paper_figures - INFO - 生成Pareto前沿图...
+2026-06-30 22:04:37,293 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:37,293 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:38,772 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:38,772 - generate_paper_figures - INFO - 图表已保存: figures\eda_pareto_frontier.png
+2026-06-30 22:04:38,772 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:38,772 - generate_paper_figures - INFO - 生成散点矩阵图...
+2026-06-30 22:04:38,774 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:38,774 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:46,110 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:46,110 - generate_paper_figures - INFO - 图表已保存: figures\eda_scatter_matrix.png
+2026-06-30 22:04:46,110 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:46,110 - generate_paper_figures - INFO - 生成数据箱线图...
+2026-06-30 22:04:46,111 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:46,111 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:46,832 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:46,832 - generate_paper_figures - INFO - 图表已保存: figures\eda_boxplots.png
+2026-06-30 22:04:46,833 - INFO - [generate_paper_figures.py] 2026-06-30 22:04:46,833 - generate_paper_figures - INFO - 说明文档已保存: figures\eda_figures_description.txt
+2026-06-30 22:04:46,833 - INFO - [generate_paper_figures.py] ============================================================
+2026-06-30 22:04:46,833 - INFO - [generate_paper_figures.py] EDA可视化完成!
+2026-06-30 22:04:46,833 - INFO - [generate_paper_figures.py] 输出目录: figures
+2026-06-30 22:04:46,833 - INFO - [generate_paper_figures.py] 生成图表数量: 5
+2026-06-30 22:04:46,833 - INFO - [generate_paper_figures.py] ============================================================
+2026-06-30 22:04:46,833 - INFO - [generate_paper_figures.py] 
+2026-06-30 22:04:46,833 - INFO - [generate_paper_figures.py] 成功生成 5 个图表文件。
+2026-06-30 22:04:47,192 - INFO - 脚本 generate_paper_figures.py 执行成功
+2026-06-30 22:04:47,192 - INFO - 开始运行: plot_pl_me_structure_dual_axis.py (超时=300)
+2026-06-30 22:04:49,418 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-30 22:04:49,418 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:04:49,419 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-06-30 22:04:49,419 - INFO - [plot_pl_me_structure_dual_axis.py] MLP结构对比双轴可视化: plot_pl_me_structure_dual_axis.py (最终优化版)
+2026-06-30 22:04:49,420 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-06-30 22:04:49,420 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-30 22:04:49,420 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:49,421 - INFO - [plot_pl_me_structure_dual_axis.py] [1/4] 随机种子已固定为42
+2026-06-30 22:04:49,421 - INFO - [plot_pl_me_structure_dual_axis.py] [2/4] 正在创建输出目录...
+2026-06-30 22:04:49,421 - INFO - [plot_pl_me_structure_dual_axis.py] [3/4] 正在加载模型对比数据...
+2026-06-30 22:04:49,426 - INFO - [plot_pl_me_structure_dual_axis.py]       已加载 21 组 MLP 结构对比数据
+2026-06-30 22:04:49,427 - INFO - [plot_pl_me_structure_dual_axis.py]       最优模型结构: (10, 3)
+2026-06-30 22:04:49,427 - INFO - [plot_pl_me_structure_dual_axis.py] [4/4] 正在绘制双轴对比图表...
+2026-06-30 22:04:49,428 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-30 22:04:49,428 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:50,485 - INFO - [plot_pl_me_structure_dual_axis.py]       图表已保存: figures\mlp_comparison_pressure_loss.png
+2026-06-30 22:04:50,518 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-30 22:04:50,518 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:51,494 - INFO - [plot_pl_me_structure_dual_axis.py]       图表已保存: figures\mlp_comparison_measurement_error.png
+2026-06-30 22:04:51,524 - INFO - [plot_pl_me_structure_dual_axis.py] 2026-06-30 22:04:51,524 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:53,254 - INFO - [plot_pl_me_structure_dual_axis.py]       图表已保存: figures\mlp_comparison_combined_objectives.png
+2026-06-30 22:04:53,287 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py] MLP结构对比可视化完成!
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py] 输出目录: figures
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py] 
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py] 生成图表:
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_pressure_loss.png
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_measurement_error.png
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_combined_objectives.png
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py] 
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py] 数据文件:
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py]   - mlp_comparison_chart_data.json
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py] ============================================================
+2026-06-30 22:04:53,288 - INFO - [plot_pl_me_structure_dual_axis.py] 
+2026-06-30 22:04:53,289 - INFO - [plot_pl_me_structure_dual_axis.py] 可视化摘要:
+2026-06-30 22:04:53,289 - INFO - [plot_pl_me_structure_dual_axis.py]   结构数量: 21
+2026-06-30 22:04:53,289 - INFO - [plot_pl_me_structure_dual_axis.py]   最优结构: (10, 3)
+2026-06-30 22:04:53,521 - INFO - 脚本 plot_pl_me_structure_dual_axis.py 执行成功
+2026-06-30 22:04:53,521 - INFO - 开始运行: plot_mlp_bar_charts.py (超时=300)
+2026-06-30 22:04:56,197 - INFO - [plot_mlp_bar_charts.py] 2026-06-30 22:04:56,196 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:04:56,197 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-06-30 22:04:56,197 - INFO - [plot_mlp_bar_charts.py] MLP结构对比柱状图: plot_mlp_bar_charts.py (优先使用单调性过滤后数据)
+2026-06-30 22:04:56,197 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-06-30 22:04:56,198 - INFO - [plot_mlp_bar_charts.py] 2026-06-30 22:04:56,198 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:56,199 - INFO - [plot_mlp_bar_charts.py] [1/2] 随机种子已固定为42
+2026-06-30 22:04:56,199 - INFO - [plot_mlp_bar_charts.py] [2/2] 正在加载模型对比数据...
+2026-06-30 22:04:56,202 - INFO - [plot_mlp_bar_charts.py]       已加载单调性过滤后数据: model_training\model_comparison_filtered.csv (4 个结构)
+2026-06-30 22:04:56,203 - INFO - [plot_mlp_bar_charts.py]       已加载 4 组 MLP 结构对比数据
+2026-06-30 22:04:56,203 - INFO - [plot_mlp_bar_charts.py]       最优模型结构: 4-10-3-2
+2026-06-30 22:04:56,203 - INFO - [plot_mlp_bar_charts.py] 
+2026-06-30 22:04:56,203 - INFO - [plot_mlp_bar_charts.py]     生成综合对比子图（基于过滤后数据）...
+2026-06-30 22:04:56,204 - INFO - [plot_mlp_bar_charts.py] 2026-06-30 22:04:56,204 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:57,915 - INFO - [plot_mlp_bar_charts.py]       图表已保存: figures\mlp_comparison_combined_objectives_bar.png
+2026-06-30 22:04:57,936 - INFO - [plot_mlp_bar_charts.py]     生成简洁R²对比图（基于过滤后数据）...
+2026-06-30 22:04:57,937 - INFO - [plot_mlp_bar_charts.py] 2026-06-30 22:04:57,937 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:58,694 - INFO - [plot_mlp_bar_charts.py]       图表已保存: figures\mlp_comparison_r2_only_bar.png
+2026-06-30 22:04:58,716 - INFO - [plot_mlp_bar_charts.py]     生成简洁RMSE对比图（基于过滤后数据）...
+2026-06-30 22:04:58,718 - INFO - [plot_mlp_bar_charts.py] 2026-06-30 22:04:58,718 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:04:59,494 - INFO - [plot_mlp_bar_charts.py]       图表已保存: figures\mlp_comparison_rmse_only_bar.png
+2026-06-30 22:04:59,516 - INFO - [plot_mlp_bar_charts.py] 
+2026-06-30 22:04:59,516 - INFO - [plot_mlp_bar_charts.py]     生成原始全量数据（全部候选结构）柱状图...
+2026-06-30 22:04:59,519 - INFO - [plot_mlp_bar_charts.py]       提示: 原始数据缺少 total_params 列，将按结构字符串排序
+2026-06-30 22:05:00,635 - INFO - [plot_mlp_bar_charts.py]       原始全量 R² 柱状图已保存: figures\raw_all_structures_r2.png
+2026-06-30 22:05:01,815 - INFO - [plot_mlp_bar_charts.py]       原始全量 RMSE 柱状图已保存: figures\raw_all_structures_rmse.png
+2026-06-30 22:05:01,850 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-06-30 22:05:01,850 - INFO - [plot_mlp_bar_charts.py] MLP结构对比柱状图生成完成!
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py] 输出目录: figures
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py] 
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py] 生成柱状图:
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py]   - mlp_comparison_combined_objectives_bar.png (综合子图，基于过滤后数据)
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py]   - mlp_comparison_r2_only_bar.png (R²并列图，基于过滤后数据)
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py]   - mlp_comparison_rmse_only_bar.png (RMSE并列图，基于过滤后数据)
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py]   - raw_all_structures_r2.png (原始全量21个结构R²对比图)
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py]   - raw_all_structures_rmse.png (原始全量21个结构RMSE对比图)
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py] ============================================================
+2026-06-30 22:05:01,851 - INFO - [plot_mlp_bar_charts.py] 
+2026-06-30 22:05:01,852 - INFO - [plot_mlp_bar_charts.py] 柱状图生成摘要:
+2026-06-30 22:05:01,852 - INFO - [plot_mlp_bar_charts.py]   结构数量: 4
+2026-06-30 22:05:01,852 - INFO - [plot_mlp_bar_charts.py]   最优结构: 4-10-3-2
+2026-06-30 22:05:02,088 - INFO - 脚本 plot_mlp_bar_charts.py 执行成功
+2026-06-30 22:05:02,088 - INFO - 
+======================================================================
+2026-06-30 22:05:02,089 - INFO - 执行摘要
+2026-06-30 22:05:02,089 - INFO - ======================================================================
+2026-06-30 22:05:02,089 - INFO -   ✓ prepare_data.py
+2026-06-30 22:05:02,089 - INFO -   ✓ preprocess_data.py
+2026-06-30 22:05:02,089 - INFO -   ✓ train_mlp_compare.py
+2026-06-30 22:05:02,089 - INFO -   ✓ mlp_prediction_analysis.py
+2026-06-30 22:05:02,089 - INFO -   ✓ mopso_optimize.py
+2026-06-30 22:05:02,089 - INFO -   ✓ exp_fit_pl_me.py
+2026-06-30 22:05:02,089 - INFO -   ✓ export_chart_data_to_excel.py
+2026-06-30 22:05:02,090 - INFO -   ✓ generate_paper_figures.py
+2026-06-30 22:05:02,090 - INFO -   ✓ plot_pl_me_structure_dual_axis.py
+2026-06-30 22:05:02,090 - INFO -   ✓ plot_mlp_bar_charts.py
+2026-06-30 22:05:02,090 - INFO - ----------------------------------------------------------------------
+2026-06-30 22:05:02,090 - INFO - 总计: 10 | 成功: 10 | 失败: 0
+2026-06-30 22:05:02,090 - INFO - 🎉 所有脚本执行成功！
+2026-06-30 22:05:02,090 - INFO - ======================================================================
+2026-06-30 22:40:49,694 - INFO - 工作目录: D:\A-pdf\Windsurf_30
+2026-06-30 22:40:49,695 - INFO - 开始运行: prepare_data.py (超时=300)
+2026-06-30 22:40:52,103 - INFO - [prepare_data.py] 2026-06-30 22:40:52,103 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:40:52,105 - INFO - [prepare_data.py] 未指定输入文件，自动使用: data.txt
+2026-06-30 22:40:52,105 - INFO - [prepare_data.py] ============================================================
+2026-06-30 22:40:52,106 - INFO - [prepare_data.py] 数据预处理入口: prepare_data.py (优化版)
+2026-06-30 22:40:52,106 - INFO - [prepare_data.py] ============================================================
+2026-06-30 22:40:52,106 - INFO - [prepare_data.py] 2026-06-30 22:40:52,106 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:40:52,106 - INFO - [prepare_data.py] [1/6] 随机种子已固定为42
+2026-06-30 22:40:52,107 - INFO - [prepare_data.py] [2/6] 输出目录已存在，将强制覆盖: prepared_data
+2026-06-30 22:40:52,108 - INFO - [prepare_data.py] [3/6] 正在加载原始数据: data.txt
+2026-06-30 22:40:52,112 - INFO - [prepare_data.py] 2026-06-30 22:40:52,112 - data_utils - WARNING - 检测到无列名数据，已自动分配标准列名
+2026-06-30 22:40:52,112 - INFO - [prepare_data.py] 2026-06-30 22:40:52,112 - data_utils - INFO - 数据加载完成：124行 × 6列
+2026-06-30 22:40:52,112 - INFO - [prepare_data.py]       成功加载 124 条样本，6 列数据
+2026-06-30 22:40:52,112 - INFO - [prepare_data.py] [4/6] 正在校验数据格式...
+2026-06-30 22:40:52,113 - INFO - [prepare_data.py]       数据格式校验通过
+2026-06-30 22:40:52,113 - INFO - [prepare_data.py]       特征维度: 4, 目标维度: 2
+2026-06-30 22:40:52,113 - INFO - [prepare_data.py] [5/6] 正在执行数据质量排查...
+2026-06-30 22:40:52,117 - INFO - [prepare_data.py]       总样本数: 124
+2026-06-30 22:40:52,117 - INFO - [prepare_data.py]       缺失值: {'pitch': 0, 'yaw': 0, 'T': 0, 'Re': 0, 'PL': 0, 'ME': 0} (缺失率: 0.00%)
+2026-06-30 22:40:52,117 - INFO - [prepare_data.py]       无穷值: {'pitch': 0, 'yaw': 0, 'T': 0, 'Re': 0, 'PL': 0, 'ME': 0} (无穷率: 0.00%)
+2026-06-30 22:40:52,119 - INFO - [prepare_data.py] 数据清洗报告:
+2026-06-30 22:40:52,119 - INFO - [prepare_data.py]   原始样本数: 124
+2026-06-30 22:40:52,119 - INFO - [prepare_data.py]   删除缺失值后: 124 (删除 0 个)
+2026-06-30 22:40:52,120 - INFO - [prepare_data.py]   删除无穷值后: 124 (删除 0 个)
+2026-06-30 22:40:52,120 - INFO - [prepare_data.py]   删除重复值后: 124 (删除 0 个)
+2026-06-30 22:40:52,120 - INFO - [prepare_data.py]   最终有效样本数: 124
+2026-06-30 22:40:52,120 - INFO - [prepare_data.py]       输入特征X形状: (124, 4)
+2026-06-30 22:40:52,120 - INFO - [prepare_data.py]       目标变量Y形状: (124, 2)
+2026-06-30 22:40:52,120 - INFO - [prepare_data.py]       正在生成分层标签...
+2026-06-30 22:40:52,124 - INFO - [prepare_data.py] 2026-06-30 22:40:52,124 - data_utils - INFO - 分层标签生成完成：共9个分层
+2026-06-30 22:40:52,124 - INFO - [prepare_data.py]       分层标签类别数: 9
+2026-06-30 22:40:52,124 - INFO - [prepare_data.py] [6/6] 正在生成统计报告...
+2026-06-30 22:40:52,128 - INFO - [prepare_data.py]       正在保存处理后的数据...
+2026-06-30 22:40:52,136 - INFO - [prepare_data.py] ============================================================
+2026-06-30 22:40:52,136 - INFO - [prepare_data.py] 数据预处理完成!
+2026-06-30 22:40:52,136 - INFO - [prepare_data.py] 输出目录: prepared_data
+2026-06-30 22:40:52,136 - INFO - [prepare_data.py] 保存文件:
+2026-06-30 22:40:52,137 - INFO - [prepare_data.py]   - X_prepared.npy (输入特征)
+2026-06-30 22:40:52,137 - INFO - [prepare_data.py]   - Y_prepared.npy (目标变量)
+2026-06-30 22:40:52,137 - INFO - [prepare_data.py]   - stratified_labels.npy (分层标签)
+2026-06-30 22:40:52,137 - INFO - [prepare_data.py]   - data_prepared.csv (完整数据CSV)
+2026-06-30 22:40:52,137 - INFO - [prepare_data.py]   - statistics_report.csv (统计报告)
+2026-06-30 22:40:52,137 - INFO - [prepare_data.py]   - preparation_summary.json (处理摘要)
+2026-06-30 22:40:52,137 - INFO - [prepare_data.py] ============================================================
+2026-06-30 22:40:52,137 - INFO - [prepare_data.py] 
+2026-06-30 22:40:52,137 - INFO - [prepare_data.py] 预处理摘要:
+2026-06-30 22:40:52,138 - INFO - [prepare_data.py]   原始样本数: 124
+2026-06-30 22:40:52,138 - INFO - [prepare_data.py]   清洗后样本数: 124
+2026-06-30 22:40:52,138 - INFO - [prepare_data.py]   删除样本数: 0
+2026-06-30 22:40:52,138 - INFO - [prepare_data.py]   输出目录: prepared_data
+2026-06-30 22:40:52,387 - INFO - 脚本 prepare_data.py 执行成功
+2026-06-30 22:40:52,388 - INFO - 开始运行: preprocess_data.py (超时=300)
+2026-06-30 22:40:54,797 - INFO - [preprocess_data.py] 2026-06-30 22:40:54,797 - data_utils - INFO - 缓存目录已启用: ./.data_cache
+2026-06-30 22:40:54,799 - INFO - [preprocess_data.py] ============================================================
+2026-06-30 22:40:54,799 - INFO - [preprocess_data.py] 数据净化与标准化（最终优化版）
+2026-06-30 22:40:54,799 - INFO - [preprocess_data.py] ============================================================
+2026-06-30 22:40:54,800 - INFO - [preprocess_data.py] 2026-06-30 22:40:54,800 - data_utils - INFO - 全局随机种子已固定：42
+2026-06-30 22:40:54,800 - INFO - [preprocess_data.py] [1/7] 随机种子已固定为42
+2026-06-30 22:40:54,801 - INFO - [preprocess_data.py] [2/7] 输出目录: preprocessed_data
+2026-06-30 22:40:54,801 - INFO - [preprocess_data.py] [3/7] 正在加载数据: ./prepared_data
+2026-06-30 22:40:54,801 - INFO - [preprocess_data.py]       原始数据: X(124, 4), Y(124, 2)
+2026-06-30 22:40:54,802 - INFO - [preprocess_data.py] 
+2026-06-30 22:40:54,802 - INFO - [preprocess_data.py] [4/7] 指数特征检测与过滤...
+2026-06-30 22:40:54,802 - INFO - [preprocess_data.py] 
+2026-06-30 22:40:54,802 - INFO - [preprocess_data.py]     [指数特征分析] PL-ME 单一指数衰减模型全局拟合
+2026-06-30 22:40:54,807 - INFO - [preprocess_data.py]     残差均值: 0.0393, 标准差: 0.0294
+2026-06-30 22:40:54,807 - INFO - [preprocess_data.py]     残差阈值 = 0.1274 (基于 3.0σ 原则)
+2026-06-30 22:40:54,807 - INFO - [preprocess_data.py]     保留样本：124 / 124 (100.0%)
+2026-06-30 22:40:55,914 - INFO - [preprocess_data.py]     图表已保存: preprocessed_data\figures\pl_me_exponential_check.png
+2026-06-30 22:40:55,914 - INFO - [preprocess_data.py]       指数过滤后: 124 / 124 (剔除 0 个)
+2026-06-30 22:40:55,915 - INFO - [preprocess_data.py] 
+2026-06-30 22:40:55,915 - INFO - [preprocess_data.py] [5/7] 双重异常过滤...
+2026-06-30 22:40:55,915 - INFO - [preprocess_data.py] 2026-06-30 22:40:55,914 - data_utils - INFO - 3σ检测完成：发现2个异常值
+2026-06-30 22:40:55,915 - INFO - [preprocess_data.py] 2026-06-30 22:40:55,915 - data_utils - INFO - IQR检测完成：发现0个异常值
+2026-06-30 22:40:55,915 - INFO - [preprocess_data.py]       输入特征异常(3σ): 2 个
+2026-06-30 22:40:55,916 - INFO - [preprocess_data.py]       目标变量异常(IQR): 0 个
+2026-06-30 22:40:55,916 - INFO - [preprocess_data.py]       异常剔除后: 122 / 124 (剔除 2 个)
+2026-06-30 22:40:55,916 - INFO - [preprocess_data.py]       总保留样本: 122 / 124 (98.4%)
+2026-06-30 22:40:55,916 - INFO - [preprocess_data.py] 
+2026-06-30 22:40:55,916 - INFO - [preprocess_data.py] [6/7] 分层划分训练/测试集...
+2026-06-30 22:40:55,917 - INFO - [preprocess_data.py]       训练集: 85 样本 (69.7%)
+2026-06-30 22:40:55,917 - INFO - [preprocess_data.py]       测试集: 37 样本 (30.3%)
+2026-06-30 22:40:55,917 - INFO - [preprocess_data.py] 
+2026-06-30 22:40:55,917 - INFO - [preprocess_data.py] [7/7] 独立标准化...
+2026-06-30 22:40:55,918 - INFO - [preprocess_data.py]       输入标准化完成: 均值=[2.13529000e+01 9.88200000e-01 3.06909100e+02 1.45744605e+04], 标准差=[16.9669 26.021   2.3558 46.1554]
+2026-06-30 22:40:55,918 - INFO - [preprocess_data.py]       输出标准化完成: 均值=[5.899223e+02 3.522000e-01], 标准差=[175.8714   0.2726]
+2026-06-30 22:40:55,919 - INFO - [preprocess_data.py] 
+2026-06-30 22:40:55,919 - INFO - [preprocess_data.py]       标准化后极端值检查:
+2026-06-30 22:40:55,919 - INFO - [preprocess_data.py] 
+2026-06-30 22:40:55,919 - INFO - [preprocess_data.py]       保存数据文件...
+2026-06-30 22:40:55,947 - INFO - [preprocess_data.py]     预处理报告已保存: preprocessed_data\preprocessing_report.json
+2026-06-30 22:40:55,947 - INFO - [preprocess_data.py] 
+2026-06-30 22:40:55,947 - INFO - [preprocess_data.py] ============================================================
+2026-06-30 22:40:55,947 - INFO - [preprocess_data.py] ✅ 数据净化与标准化完成!
+2026-06-30 22:40:55,948 - INFO - [preprocess_data.py]    输出目录: preprocessed_data
+2026-06-30 22:40:55,948 - INFO - [preprocess_data.py] ============================================================
+2026-06-30 22:40:55,948 - INFO - [preprocess_data.py] 
+2026-06-30 22:40:55,948 - INFO - [preprocess_data.py] 最终结果: 训练集 85 样本, 测试集 37 样本
+2026-06-30 22:40:56,228 - INFO - 脚本 preprocess_data.py 执行成功
+2026-06-30 22:40:56,228 - INFO - 开始运行: train_mlp_compare.py (超时=300)
+2026-06-30 22:40:57,240 - WARNING - 
+收到中断信号，正在终止当前脚本...
+2026-06-30 22:40:58,513 - INFO - 工作目录: D:\A-pdf\Windsurf_30
+2026-06-30 22:40:58,514 - INFO - 开始运行: prepare_data.py (超时=300)
+2026-06-30 22:40:59,602 - WARNING - 
+收到中断信号，正在终止当前脚本...

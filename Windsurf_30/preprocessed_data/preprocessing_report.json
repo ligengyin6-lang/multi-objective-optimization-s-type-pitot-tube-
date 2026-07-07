@@ -1,0 +1,94 @@
+{
+  "preprocessing_date": "2026-06-30T14:41:12",
+  "input_directory": "prepared_data",
+  "output_directory": "preprocessed_data",
+  "random_seed": 42,
+  "test_size": 0.3,
+  "std_threshold": 5.0,
+  "sample_counts": {
+    "original_samples": 124,
+    "after_exp_filter": 124,
+    "exp_removed": 0,
+    "after_outlier_filter": 122,
+    "outlier_removed": 2,
+    "total_removed": 2,
+    "final_samples": 122,
+    "train_samples": 85,
+    "test_samples": 37
+  },
+  "exponential_analysis": {
+    "exponential_fit": {
+      "success": true,
+      "qualified": true,
+      "params": {
+        "a": 2.5538843429072378,
+        "b": 0.0026041784528554393,
+        "c": -0.250809128615496
+      },
+      "r2": 0.9736532217744915,
+      "error": null
+    },
+    "filtering": {
+      "method": "3.0σ (mean + 3.0*std)",
+      "residual_mean": 0.03926165138254661,
+      "residual_std": 0.02937684663794572,
+      "threshold": 0.12739219129638377,
+      "valid_samples": 124,
+      "removed_samples": 0,
+      "removed_ratio": 0.0
+    }
+  },
+  "outlier_statistics": {
+    "input_3sigma_count": 2,
+    "target_iqr_count": 0
+  },
+  "standardization": {
+    "X_mean": [
+      21.352941176470587,
+      0.9882352941176471,
+      306.9090588235293,
+      14574.460470588243
+    ],
+    "X_std": [
+      16.966892247136823,
+      26.021029557624246,
+      2.3558301264681796,
+      46.15544900355457
+    ],
+    "Y_mean": [
+      589.9222588235295,
+      0.3521635294117646
+    ],
+    "Y_std": [
+      175.87141059021457,
+      0.27257573317695577
+    ]
+  },
+  "extreme_value_check": [
+    {
+      "name": "X_train",
+      "count": 0,
+      "ratio": 0.0
+    },
+    {
+      "name": "X_test",
+      "count": 0,
+      "ratio": 0.0
+    },
+    {
+      "name": "Y_train",
+      "count": 0,
+      "ratio": 0.0
+    },
+    {
+      "name": "Y_test",
+      "count": 0,
+      "ratio": 0.0
+    }
+  ],
+  "parameters_used": {
+    "r2_threshold": 0.6,
+    "residual_sigma": 3.0,
+    "keep_on_fail": false
+  }
+}
